@@ -13,7 +13,7 @@ Built with **pure HTML, CSS, vanilla ES-module JavaScript, and JSON data**—no 
 ├── services.html              # Services
 ├── portfolio.html             # Filterable & searchable Project Portfolio
 ├── project.html               # Dynamic Case Study page (?slug=<slug>)
-├── workshop.html              # Interactive Workshops & Learning Series
+├── events.html                # Ongoing & Past Events (auto-shown on homepage only while active)
 ├── contact.html               # Contact Us & Map
 ├── 404.html                   # Static 404 page
 ├── css/styles.css             # Responsive editorial design system
@@ -24,7 +24,7 @@ Built with **pure HTML, CSS, vanilla ES-module JavaScript, and JSON data**—no 
 │   ├── site.json              # Brand, nav, contact, homepage & about copy
 │   ├── services.json          # 4 service categories & 16 services
 │   ├── portfolio.json         # All portfolio items (single source of truth)
-│   └── workshops.json         # Workshops, curricula, facilitators & pricing
+│   └── events.json            # Events with ISO endDate (homepage highlights only non-expired events)
 ├── assets/
 │   ├── images/                # Local self-contained brand, partner & portfolio images
 │   └── docs/                  # Official Company Profile PDF

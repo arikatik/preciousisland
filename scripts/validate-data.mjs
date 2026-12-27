@@ -33,7 +33,7 @@ function readJson(relPath) {
 const site = readJson('data/site.json');
 const services = readJson('data/services.json');
 const portfolio = readJson('data/portfolio.json');
-const workshops = readJson('data/workshops.json');
+const events = readJson('data/events.json');
 
 if (site) {
   checkFileExists(site.brand?.logoDefault, 'site.brand.logoDefault');
@@ -104,11 +104,19 @@ if (portfolio) {
   }
 }
 
-if (workshops) {
-  for (const w of workshops.workshops || []) {
-    checkFileExists(w.image, `workshops (${w.slug}).image`);
-    for (const f of w.facilitators || []) {
-      checkFileExists(f.photo, `workshops (${w.slug}).facilitators (${f.name})`);
+if (events) {
+  const isoDateRe = /^\d{4}-\d{2}-\d{2}$/;
+  for (const [idx, ev] of (events.events || []).entries()) {
+    const ctx = `events.events[${idx}] (${ev.slug || 'unnamed'})`;
+    if (!ev.endDate || !isoDateRe.test(ev.endDate)) {
+      errors.push(`Invalid or missing "endDate" (expected YYYY-MM-DD) in ${ctx}`);
+    }
+    if (ev.startDate && !isoDateRe.test(ev.startDate)) {
+      errors.push(`Invalid "startDate" (expected YYYY-MM-DD) in ${ctx}`);
+    }
+    checkFileExists(ev.image, `${ctx}.image`);
+    for (const f of ev.facilitators || []) {
+      checkFileExists(f.photo, `${ctx}.facilitators (${f.name})`);
     }
   }
 }
@@ -119,4 +127,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`Validation PASSED (${portfolio.items.length} portfolio items, all JSON schemas & assets verified).`);
+console.log(`Validation PASSED (${portfolio.items.length} portfolio items, ${(events?.events || []).length} events, all JSON schemas & assets verified).`);

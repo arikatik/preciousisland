@@ -51,7 +51,7 @@
   "navigation": [
     { "label": "Home", "href": "index.html", "id": "home" },
     { "label": "About", "href": "about.html", "id": "about" },
-    { "label": "Workshop", "href": "workshop.html", "id": "workshop" },
+    { "label": "Events", "href": "events.html", "id": "events" },
     { "label": "Services", "href": "services.html", "id": "services" },
     { "label": "Portfolio", "href": "portfolio.html", "id": "portfolio" },
     { "label": "Contact Us", "href": "contact.html", "id": "contact" }
@@ -60,7 +60,7 @@
     { "label": "Services", "href": "services.html" },
     { "label": "Our Portfolio", "href": "portfolio.html" },
     { "label": "About Us", "href": "about.html" },
-    { "label": "Workshops", "href": "workshop.html" },
+    { "label": "Events", "href": "events.html" },
     { "label": "GYC on SDGs", "href": "https://globalyouthconference.org/", "external": true },
     { "label": "Contact Us", "href": "contact.html" }
   ],

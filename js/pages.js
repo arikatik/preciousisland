@@ -11,7 +11,21 @@ import {
   renderPortfolioCard,
 } from './app.js';
 
-function renderHome(site, portfolio) {
+function getTodayBaliISO() {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Makassar',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date());
+}
+
+function isEventOngoing(ev) {
+  if (!ev || !ev.endDate) return false;
+  return String(ev.endDate) >= getTodayBaliISO();
+}
+
+function renderHome(site, portfolio, eventsData) {
   const { home } = site;
 
   // Hero
@@ -115,6 +129,63 @@ function renderHome(site, portfolio) {
         <div class="service-pillars">${pillarsHtml}</div>
       </div>
     `;
+  }
+
+  // Conditional Ongoing Events (ONLY shown on homepage when >= 1 non-expired event exists)
+  const eventsSlot = document.getElementById('home-events');
+  if (eventsSlot) {
+    const ongoingEvents = (eventsData?.events || []).filter(isEventOngoing);
+    if (ongoingEvents.length > 0) {
+      const eventCards = ongoingEvents
+        .map(
+          (ev) => `
+            <article class="case-card">
+              <a class="case-card__media" href="events.html#${encodeURIComponent(ev.slug)}" aria-label="${esc(ev.title)}">
+                <img src="${esc(ev.image)}" alt="${esc(ev.title)}" loading="lazy" width="720" height="450">
+              </a>
+              <div class="case-card__body">
+                <div class="tag-row">
+                  <span class="badge badge--teal">Ongoing / Upcoming</span>
+                  ${ev.badge ? `<span class="badge badge--neutral">${esc(ev.badge)}</span>` : ''}
+                </div>
+                <h3 class="case-card__title">
+                  <a href="events.html#${encodeURIComponent(ev.slug)}">${esc(ev.title)}</a>
+                </h3>
+                ${ev.subtitle ? `<p style="font-weight:600;color:var(--color-primary);font-size:0.94rem;margin-bottom:0.55rem">${esc(ev.subtitle)}</p>` : ''}
+                <p class="case-card__summary">${esc(ev.description)}</p>
+                <div class="case-card__meta">
+                  <span class="meta-item">${ICONS.calendar}<span>${esc(ev.dateDisplay)}${ev.time ? ` &middot; ${esc(ev.time)}` : ''}</span></span>
+                  <span class="meta-item">${ICONS.pin}<span>${esc(ev.venue)}</span></span>
+                </div>
+                <div class="btn-group">
+                  <a class="btn btn--primary" href="events.html#${encodeURIComponent(ev.slug)}">
+                    View Details &amp; Register ${ICONS.arrowRight}
+                  </a>
+                </div>
+              </div>
+            </article>
+          `
+        )
+        .join('');
+
+      eventsSlot.innerHTML = `
+        <div class="container">
+          <div class="section-header--split">
+            <div>
+              <span class="eyebrow">Happening Soon</span>
+              <h2 class="section-title">Ongoing &amp; Upcoming Events</h2>
+              <p class="section-lead">Join our active public sessions and collaborative learning programs.</p>
+            </div>
+            <a class="btn btn--outline" href="events.html">All Events ${ICONS.arrowRight}</a>
+          </div>
+          <div class="${ongoingEvents.length === 1 ? 'case-grid' : 'case-grid'}">${eventCards}</div>
+        </div>
+      `;
+      eventsSlot.hidden = false;
+    } else {
+      eventsSlot.innerHTML = '';
+      eventsSlot.hidden = true;
+    }
   }
 
   // Featured Case Studies + Latest Portfolio Items (all from JSON)
@@ -560,11 +631,11 @@ function renderProjectDetail(site, portfolioData) {
   }
 }
 
-function renderWorkshops(site, data) {
-  const hero = document.getElementById('workshop-hero');
+function renderEvents(site, data) {
+  const hero = document.getElementById('events-hero');
   if (hero) {
     hero.innerHTML = `
-      <img class="page-hero__bg" src="assets/images/workshops/couple-backdrop.png" alt="" fetchpriority="high" width="1400" height="600">
+      <img class="page-hero__bg" src="assets/images/events/couple-backdrop.png" alt="" fetchpriority="high" width="1400" height="600">
       <div class="container page-hero__inner">
         <span class="eyebrow">${esc(data.hero.eyebrow)}</span>
         <h1>${esc(data.hero.heading)}</h1>
@@ -573,149 +644,200 @@ function renderWorkshops(site, data) {
     `;
   }
 
-  const featured = data.workshops.find((w) => w.slug === data.featuredSlug) || data.workshops[0];
-  const others = data.workshops.filter((w) => w.slug !== featured.slug);
+  const allEvents = data.events || [];
+  const ongoing = allEvents.filter(isEventOngoing);
+  const past = allEvents.filter((ev) => !isEventOngoing(ev));
 
-  const featuredSlot = document.getElementById('workshop-featured');
-  if (featuredSlot && featured) {
-    const sessionsHtml = (featured.sessions || [])
-      .map(
-        (s) => `
-          <article class="session-card">
-            <div class="session-card__num">${esc(s.number)}</div>
-            <h4>${esc(s.title)}</h4>
-            <p>${esc(s.description)}</p>
-          </article>
-        `
-      )
-      .join('');
+  const ongoingSlot = document.getElementById('events-ongoing');
+  if (ongoingSlot) {
+    if (ongoing.length > 0) {
+      const blocksHtml = ongoing
+        .map((ev, index) => {
+          const formId = `event-reg-form-${index}`;
+          const statusId = `event-form-status-${index}`;
+          const sessionsHtml = (ev.sessions || [])
+            .map(
+              (s) => `
+                <article class="session-card">
+                  <div class="session-card__num">${esc(s.number)}</div>
+                  <h4>${esc(s.title)}</h4>
+                  <p>${esc(s.description)}</p>
+                </article>
+              `
+            )
+            .join('');
 
-    const toolsHtml = (featured.tools || []).map((t) => `<li>${esc(t)}</li>`).join('');
+          const toolsHtml = (ev.tools || []).map((t) => `<li>${esc(t)}</li>`).join('');
 
-    const facilitatorsHtml = (featured.facilitators || [])
-      .map(
-        (f) => `
-          <div class="speaker-card">
-            <img src="${esc(f.photo)}" alt="${esc(f.name)}" loading="lazy" width="60" height="60">
+          const facilitatorsHtml = (ev.facilitators || [])
+            .map(
+              (f) => `
+                <div class="speaker-card">
+                  <img src="${esc(f.photo)}" alt="${esc(f.name)}" loading="lazy" width="60" height="60">
+                  <div>
+                    <strong>${esc(f.name)}</strong>
+                    <span>${esc(f.role)}</span>
+                  </div>
+                </div>
+              `
+            )
+            .join('');
+
+          const pricingHtml = (ev.pricing || [])
+            .map(
+              (p) => `
+                <article class="pricing-card ${p.highlighted ? 'pricing-card--featured' : ''}">
+                  <span class="badge ${p.highlighted ? 'badge--teal' : ''}">${esc(p.tier)}</span>
+                  <div class="pricing-card__price">${esc(p.price)}</div>
+                  <div class="pricing-card__unit">${esc(p.unit)}</div>
+                  <p style="font-size:0.9rem">${esc(p.note)}</p>
+                </article>
+              `
+            )
+            .join('');
+
+          return `
+            <article id="${esc(ev.slug)}" style="${index > 0 ? 'margin-top:4rem;padding-top:4rem;border-top:1px solid var(--color-border)' : ''}">
+              <div class="split-grid" style="margin-bottom:2.5rem">
+                <div>
+                  <div class="tag-row" style="margin-bottom:0.85rem">
+                    <span class="badge badge--teal">Ongoing / Upcoming</span>
+                    ${ev.badge ? `<span class="badge">${esc(ev.badge)}</span>` : ''}
+                  </div>
+                  <h2 class="section-title">${esc(ev.title)}</h2>
+                  ${ev.subtitle ? `<p style="font-family:var(--font-display);font-weight:600;color:var(--color-primary);font-size:1.1rem;margin-bottom:0.85rem">${esc(ev.subtitle)}</p>` : ''}
+                  <p style="margin-bottom:1.25rem">${esc(ev.description)}</p>
+                  ${ev.promoNote ? `<p class="form-note" style="margin-bottom:1.5rem">${esc(ev.promoNote)}</p>` : ''}
+                  <div class="project-meta-grid" style="margin-bottom:1.5rem">
+                    <div>
+                      <div class="project-meta__label">Schedule</div>
+                      <div class="project-meta__value">${esc(ev.dateDisplay)}${ev.time ? `<br>${esc(ev.time)}` : ''}</div>
+                    </div>
+                    <div>
+                      <div class="project-meta__label">Venue</div>
+                      <div class="project-meta__value">${esc(ev.venue)}${ev.address ? `<br><span style="font-weight:400;color:var(--color-muted)">${esc(ev.address)}</span>` : ''}</div>
+                    </div>
+                  </div>
+                  ${facilitatorsHtml ? `<div class="speakers-row">${facilitatorsHtml}</div>` : ''}
+                </div>
+                <div class="editorial-image">
+                  <img src="${esc(ev.image)}" alt="${esc(ev.title)}" loading="lazy" width="800" height="533">
+                </div>
+              </div>
+
+              ${
+                sessionsHtml
+                  ? `
+                    <div style="margin-bottom:2.5rem">
+                      <span class="eyebrow">Program Sessions</span>
+                      <h3 class="section-title" style="font-size:1.65rem">Agenda &amp; Curriculum</h3>
+                      <div class="session-grid">${sessionsHtml}</div>
+                    </div>
+                  `
+                  : ''
+              }
+
+              <div class="split-grid" style="align-items:start">
+                <div>
+                  ${
+                    toolsHtml
+                      ? `
+                        <span class="eyebrow">Included Materials</span>
+                        <h3 style="font-size:1.45rem;margin-bottom:0.85rem">What You’ll Receive</h3>
+                        <ul class="prose-list" style="margin-bottom:2rem">${toolsHtml}</ul>
+                      `
+                      : ''
+                  }
+                  ${pricingHtml ? `<div class="pricing-grid">${pricingHtml}</div>` : ''}
+                </div>
+
+                <div class="form-card">
+                  <h3 style="font-size:1.35rem;margin-bottom:0.4rem">Register via WhatsApp</h3>
+                  <p class="form-note" style="margin-bottom:1.25rem">Fill in your details below to send a pre-filled registration message directly to Admin Precious Island.</p>
+                  <form id="${formId}" data-event-title="${esc(ev.title)}" class="form-grid">
+                    <div class="field">
+                      <label for="${formId}-type">Registration Type</label>
+                      <select id="${formId}-type" name="type" required>
+                        <option value="Individual (1 pax)">Individual (1 pax)</option>
+                        <option value="Couple / Pair (2 pax)">Couple / Pair (2 pax)</option>
+                        <option value="Group (3+ pax)">Group (3+ pax)</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="${formId}-name">Full Name</label>
+                      <input id="${formId}-name" name="name" type="text" required autocomplete="name" placeholder="Your full name">
+                    </div>
+                    <div class="field">
+                      <label for="${formId}-phone">Phone / WhatsApp Number</label>
+                      <input id="${formId}-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+62 8xx xxxx xxxx">
+                    </div>
+                    <div class="field">
+                      <label for="${formId}-email">Email</label>
+                      <input id="${formId}-email" name="email" type="email" required autocomplete="email" placeholder="name@email.com">
+                    </div>
+                    <button class="btn btn--primary" type="submit">Register via WhatsApp ${ICONS.arrowRight}</button>
+                    <div id="${statusId}" class="status-banner" role="status" hidden></div>
+                  </form>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+
+      ongoingSlot.innerHTML = `<div class="container">${blocksHtml}</div>`;
+
+      ongoing.forEach((ev, index) => {
+        const form = document.getElementById(`event-reg-form-${index}`);
+        const status = document.getElementById(`event-form-status-${index}`);
+        form?.addEventListener('submit', (event) => {
+          event.preventDefault();
+          const fd = new FormData(form);
+          const msg = [
+            `Hello Admin Precious Island, I would like to register for "${ev.title}":`,
+            `- Category: ${fd.get('type')}`,
+            `- Name: ${fd.get('name')}`,
+            `- WhatsApp: ${fd.get('phone')}`,
+            `- Email: ${fd.get('email')}`,
+          ].join('\n');
+          window.open(`${site.contact.whatsappUrl}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+          if (status) {
+            status.textContent = 'Opening WhatsApp with your pre-filled registration message.';
+            status.hidden = false;
+          }
+        });
+      });
+    } else {
+      ongoingSlot.innerHTML = `
+        <div class="container">
+          <div class="cta-band">
             <div>
-              <strong>${esc(f.name)}</strong>
-              <span>${esc(f.role)}</span>
+              <span class="eyebrow">Current Schedule</span>
+              <h2>No Upcoming Public Events Right Now</h2>
+              <p>We currently focus on partner-led sustainability programs and bespoke corporate or institutional trainings. Reach out if you’d like Precious Island to design or organize a custom event in Indonesia.</p>
+            </div>
+            <div class="btn-group">
+              <a class="btn btn--primary" href="${esc(site.contact.whatsappUrl)}?text=${encodeURIComponent('Hello Precious Island, I would like to inquire about organizing an event or training with your team.')}" target="_blank" rel="noopener noreferrer">
+                Request a Custom Event ${ICONS.arrowRight}
+              </a>
+              <a class="btn btn--outline" href="services.html#conference-event-organizing">Event Services</a>
             </div>
           </div>
-        `
-      )
-      .join('');
-
-    const pricingHtml = (featured.pricing || [])
-      .map(
-        (p) => `
-          <article class="pricing-card ${p.highlighted ? 'pricing-card--featured' : ''}">
-            <span class="badge ${p.highlighted ? 'badge--teal' : ''}">${esc(p.tier)}</span>
-            <div class="pricing-card__price">${esc(p.price)}</div>
-            <div class="pricing-card__unit">${esc(p.unit)}</div>
-            <p style="font-size:0.9rem">${esc(p.note)}</p>
-          </article>
-        `
-      )
-      .join('');
-
-    featuredSlot.innerHTML = `
-      <div class="container">
-        <div class="split-grid" style="margin-bottom:3rem">
-          <div>
-            <span class="eyebrow">${esc(featured.badge)}</span>
-            <h2 class="section-title">${esc(featured.title)}</h2>
-            <p style="font-family:var(--font-display);font-weight:600;color:var(--color-primary);font-size:1.1rem;margin-bottom:0.85rem">${esc(featured.subtitle)}</p>
-            <p style="margin-bottom:1.25rem">${esc(featured.description)}</p>
-            ${featured.promoNote ? `<p class="form-note" style="margin-bottom:1.5rem">${esc(featured.promoNote)}</p>` : ''}
-            <div class="project-meta-grid" style="margin-bottom:1.5rem">
-              <div>
-                <div class="project-meta__label">Schedule</div>
-                <div class="project-meta__value">${esc(featured.date)}<br>${esc(featured.time)}</div>
-              </div>
-              <div>
-                <div class="project-meta__label">Venue</div>
-                <div class="project-meta__value">${esc(featured.venue)}<br><span style="font-weight:400;color:var(--color-muted)">${esc(featured.address)}</span></div>
-              </div>
-            </div>
-            <div class="speakers-row">${facilitatorsHtml}</div>
-          </div>
-          <div class="editorial-image">
-            <img src="${esc(featured.image)}" alt="${esc(featured.title)}" loading="lazy" width="800" height="533">
-          </div>
         </div>
-
-        <div style="margin-bottom:3rem">
-          <span class="eyebrow">Curriculum</span>
-          <h3 class="section-title" style="font-size:1.65rem">Materi Workshop Utama</h3>
-          <div class="session-grid">${sessionsHtml}</div>
-        </div>
-
-        <div class="split-grid" style="align-items:start">
-          <div>
-            <span class="eyebrow">Included Toolkit &amp; Investment</span>
-            <h3 style="font-size:1.45rem;margin-bottom:0.85rem">Tools Merdeka Finansial</h3>
-            <ul class="prose-list" style="margin-bottom:2rem">${toolsHtml}</ul>
-            <div class="pricing-grid">${pricingHtml}</div>
-          </div>
-
-          <div class="form-card">
-            <h3 style="font-size:1.35rem;margin-bottom:0.4rem">Register Interest via WhatsApp</h3>
-            <p class="form-note" style="margin-bottom:1.25rem">Fill in your details below to send a pre-filled registration inquiry directly to Admin Precious Island.</p>
-            <form id="workshop-reg-form" class="form-grid">
-              <div class="field">
-                <label for="reg-type">Mendaftar Sebagai</label>
-                <select id="reg-type" name="type" required>
-                  <option value="Pasangan (2 pax)">Pasangan (2 pax)</option>
-                  <option value="Individual (1 pax)">Individual (1 pax)</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="reg-name">Nama Lengkap</label>
-                <input id="reg-name" name="name" type="text" required autocomplete="name" placeholder="Nama lengkap Anda">
-              </div>
-              <div class="field">
-                <label for="reg-phone">Nomor Handphone / WhatsApp</label>
-                <input id="reg-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+62 8xx xxxx xxxx">
-              </div>
-              <div class="field">
-                <label for="reg-email">Email</label>
-                <input id="reg-email" name="email" type="email" required autocomplete="email" placeholder="nama@email.com">
-              </div>
-              <button class="btn btn--primary" type="submit">Daftar Sekarang via WhatsApp ${ICONS.arrowRight}</button>
-              <div id="workshop-form-status" class="status-banner" role="status" hidden></div>
-            </form>
-          </div>
-        </div>
-      </div>
-    `;
-
-    const form = document.getElementById('workshop-reg-form');
-    const status = document.getElementById('workshop-form-status');
-    form?.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const fd = new FormData(form);
-      const msg = [
-        `Halo Admin Precious Island, saya ingin mendaftar workshop "${featured.title}":`,
-        `- Kategori: ${fd.get('type')}`,
-        `- Nama: ${fd.get('name')}`,
-        `- WhatsApp: ${fd.get('phone')}`,
-        `- Email: ${fd.get('email')}`,
-      ].join('\n');
-      const waLink = `${site.contact.whatsappUrl}?text=${encodeURIComponent(msg)}`;
-      window.open(waLink, '_blank', 'noopener,noreferrer');
-      if (status) {
-        status.textContent = 'Opening WhatsApp with your pre-filled registration message.';
-        status.hidden = false;
-      }
-    });
+      `;
+    }
   }
 
-  const othersSlot = document.getElementById('workshop-others');
-  if (othersSlot && others.length) {
-    const cardsHtml = others
-      .map((w) => {
-        const speakers = (w.facilitators || [])
+  const pastSlot = document.getElementById('events-past');
+  if (pastSlot) {
+    if (past.length === 0) {
+      pastSlot.hidden = true;
+      return;
+    }
+
+    const cardsHtml = past
+      .map((ev) => {
+        const speakers = (ev.facilitators || [])
           .map(
             (f) => `
               <div class="speaker-card" style="min-width:200px;padding:0.75rem 1rem">
@@ -729,34 +851,26 @@ function renderWorkshops(site, data) {
           )
           .join('');
 
-        const pricing = (w.pricing || [])
-          .map(
-            (p) =>
-              `<li><strong>${esc(p.tier)}:</strong> ${esc(p.price)} ${esc(p.unit)}</li>`
-          )
-          .join('');
-
         return `
-          <article class="case-card">
+          <article class="case-card" id="${esc(ev.slug)}">
             <div class="case-card__media">
-              <img src="${esc(w.image)}" alt="${esc(w.title)}" loading="lazy" width="720" height="450">
+              <img src="${esc(ev.image)}" alt="${esc(ev.title)}" loading="lazy" width="720" height="450">
             </div>
             <div class="case-card__body">
               <div class="tag-row">
-                <span class="badge">${esc(w.badge)}</span>
-                <span class="badge badge--neutral">${esc(w.date)}</span>
+                <span class="badge badge--neutral">Past Event</span>
+                ${ev.badge ? `<span class="badge">${esc(ev.badge)}</span>` : ''}
               </div>
-              <h3 class="case-card__title">${esc(w.title)}</h3>
-              <p style="font-weight:600;color:var(--color-primary);font-size:0.94rem;margin-bottom:0.65rem">${esc(w.subtitle)}</p>
-              <p class="case-card__summary">${esc(w.description)}</p>
+              <h3 class="case-card__title">${esc(ev.title)}</h3>
+              ${ev.subtitle ? `<p style="font-weight:600;color:var(--color-primary);font-size:0.94rem;margin-bottom:0.65rem">${esc(ev.subtitle)}</p>` : ''}
+              <p class="case-card__summary">${esc(ev.description)}</p>
               <div class="case-card__meta">
-                <span class="meta-item">${ICONS.calendar}<span>${esc(w.date)} &middot; ${esc(w.time)}</span></span>
-                <span class="meta-item">${ICONS.pin}<span>${esc(w.venue)}</span></span>
+                <span class="meta-item">${ICONS.calendar}<span>${esc(ev.dateDisplay)}${ev.time ? ` &middot; ${esc(ev.time)}` : ''}</span></span>
+                <span class="meta-item">${ICONS.pin}<span>${esc(ev.venue)}</span></span>
               </div>
-              <ul class="prose-list" style="margin-bottom:1.25rem;font-size:0.92rem">${pricing}</ul>
-              <div class="speakers-row" style="margin-bottom:1.35rem">${speakers}</div>
-              <a class="btn btn--outline" href="${esc(site.contact.whatsappUrl)}?text=${encodeURIComponent(`Halo Precious Island, saya ingin menanyakan tentang ${w.title}.`)}" target="_blank" rel="noopener noreferrer">
-                Inquire About Next Cohort ${ICONS.arrowRight}
+              ${speakers ? `<div class="speakers-row" style="margin-bottom:1.35rem">${speakers}</div>` : ''}
+              <a class="btn btn--outline" href="${esc(site.contact.whatsappUrl)}?text=${encodeURIComponent(`Hello Precious Island, I would like to inquire about a future edition of "${ev.title}".`)}" target="_blank" rel="noopener noreferrer">
+                Inquire About Future Editions ${ICONS.arrowRight}
               </a>
             </div>
           </article>
@@ -764,12 +878,13 @@ function renderWorkshops(site, data) {
       })
       .join('');
 
-    othersSlot.innerHTML = `
+    pastSlot.hidden = false;
+    pastSlot.innerHTML = `
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">HR &amp; Education Series</span>
-          <h2 class="section-title">Industry &amp; Academic Workshops</h2>
-          <p class="section-lead">Explore our specialized Gen Z workforce workshops for hospitality HR leaders and higher-education educators in Bali.</p>
+          <span class="eyebrow">Archive</span>
+          <h2 class="section-title">Past Events</h2>
+          <p class="section-lead">Highlights from previous public events, HR forums, and collaborative learning series hosted by Precious Island.</p>
         </div>
         <div class="case-grid">${cardsHtml}</div>
       </div>
@@ -929,8 +1044,11 @@ async function boot() {
     const site = await initShell(page);
 
     if (page === 'home') {
-      const portfolio = await loadJSON('./data/portfolio.json');
-      renderHome(site, portfolio);
+      const [portfolio, events] = await Promise.all([
+        loadJSON('./data/portfolio.json'),
+        loadJSON('./data/events.json'),
+      ]);
+      renderHome(site, portfolio, events);
     } else if (page === 'about') {
       renderAbout(site);
     } else if (page === 'services') {
@@ -942,9 +1060,9 @@ async function boot() {
     } else if (page === 'project') {
       const portfolio = await loadJSON('./data/portfolio.json');
       renderProjectDetail(site, portfolio);
-    } else if (page === 'workshop') {
-      const workshops = await loadJSON('./data/workshops.json');
-      renderWorkshops(site, workshops);
+    } else if (page === 'events') {
+      const events = await loadJSON('./data/events.json');
+      renderEvents(site, events);
     } else if (page === 'contact') {
       renderContact(site);
     }
