@@ -1,0 +1,199 @@
+{
+  "brand": {
+    "name": "Precious Island",
+    "legalName": "CV Mulya Dwipa",
+    "tagline": "Your Partner for Sustainable Impact in Indonesia",
+    "shortBio": "Precious Island (CV Mulya Dwipa) is a dynamic and versatile sustainability consulting firm with a strong focus on event management, human resources training, and sustainability program implementation across our diverse portfolios.",
+    "logoDefault": "assets/images/brand/logo-default.png",
+    "logoWhite": "assets/images/brand/logo-white.png",
+    "favicon": "assets/images/brand/favicon-32.png",
+    "appleTouchIcon": "assets/images/brand/apple-touch-icon.png",
+    "foundedYear": 2019
+  },
+  "contact": {
+    "location": "Bali, Indonesia",
+    "addressLines": [
+      "CV Mulya Dwipa (Precious Island)",
+      "Jl. Karang Mas",
+      "Jimbaran, Bali 80361",
+      "Indonesia"
+    ],
+    "email": "hello@preciousisland.id",
+    "phoneDisplay": "+62 87 789 789 747",
+    "phoneRaw": "+6287789789747",
+    "whatsappUrl": "https://wa.me/6287789789747",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=Jalan%20Karang%20Mas%2C%20Jimbaran%2C%20Bali&t=m&z=13&output=embed&iwloc=near",
+    "socials": [
+      {
+        "name": "Instagram",
+        "handle": "@preciousisland.id",
+        "url": "https://www.instagram.com/preciousisland.id/"
+      },
+      {
+        "name": "LinkedIn",
+        "handle": "Precious Island",
+        "url": "https://www.linkedin.com/company/precious-island/"
+      },
+      {
+        "name": "YouTube",
+        "handle": "@preciousisland5007",
+        "url": "https://www.youtube.com/@preciousisland5007"
+      }
+    ]
+  },
+  "companyProfile": {
+    "heading": "Download Our Latest Company Profile",
+    "subtitle": "Discover our commitment to sustainability and business innovation. Download our latest company profile now and join us in making a difference.",
+    "buttonLabel": "Download PDF",
+    "pdfUrl": "assets/docs/PI-Profile-Modern.pdf",
+    "coverImage": "assets/images/brand/profile-cover.png"
+  },
+  "navigation": [
+    { "label": "Home", "href": "index.html", "id": "home" },
+    { "label": "About", "href": "about.html", "id": "about" },
+    { "label": "Workshop", "href": "workshop.html", "id": "workshop" },
+    { "label": "Services", "href": "services.html", "id": "services" },
+    { "label": "Portfolio", "href": "portfolio.html", "id": "portfolio" },
+    { "label": "Contact Us", "href": "contact.html", "id": "contact" }
+  ],
+  "footerNavigation": [
+    { "label": "Services", "href": "services.html" },
+    { "label": "Our Portfolio", "href": "portfolio.html" },
+    { "label": "About Us", "href": "about.html" },
+    { "label": "Workshops", "href": "workshop.html" },
+    { "label": "GYC on SDGs", "href": "https://globalyouthconference.org/", "external": true },
+    { "label": "Contact Us", "href": "contact.html" }
+  ],
+  "home": {
+    "hero": {
+      "eyebrow": "Bali-Based Sustainability Consultancy · Since 2019",
+      "headline": "Your Partner for Sustainable Impact in Indonesia",
+      "subheadline": "Comprehensive solutions in Sustainability Consulting, Program Implementation, and Strategic Event Management.",
+      "image": "assets/images/about/hero.jpg",
+      "imageAlt": "Precious Island sustainability facilitation and community collaboration in Indonesia",
+      "primaryCta": {
+        "label": "Partner with Us",
+        "href": "https://wa.me/6287789789747",
+        "external": true
+      },
+      "secondaryCta": {
+        "label": "See Our Impact",
+        "href": "portfolio.html",
+        "external": false
+      },
+      "highlights": [
+        { "value": "2019", "label": "Established in Bali" },
+        { "value": "12+", "label": "Institutional & NGO Partners" },
+        { "value": "20+", "label": "Countries Convened in Conferences" }
+      ]
+    },
+    "partnersHeading": "Trusted by Leading Organizations",
+    "partners": [
+      { "name": "Partner Organization 1", "logo": "assets/images/partners/partner-1.png" },
+      { "name": "Partner Organization 2", "logo": "assets/images/partners/partner-2.png" },
+      { "name": "Partner Organization 3", "logo": "assets/images/partners/partner-3.png" },
+      { "name": "Partner Organization 4", "logo": "assets/images/partners/partner-4.png" },
+      { "name": "Partner Organization 5", "logo": "assets/images/partners/partner-5.png" },
+      { "name": "Partner Organization 6", "logo": "assets/images/partners/partner-6.png" },
+      { "name": "Partner Organization 7", "logo": "assets/images/partners/partner-7.png" },
+      { "name": "Partner Organization 8", "logo": "assets/images/partners/partner-8.png" },
+      { "name": "Partner Organization 9", "logo": "assets/images/partners/partner-9.png" },
+      { "name": "Partner Organization 10", "logo": "assets/images/partners/partner-10.png" },
+      { "name": "Partner Organization 11", "logo": "assets/images/partners/partner-11.png" },
+      { "name": "Partner Organization 12", "logo": "assets/images/partners/partner-12.png" }
+    ],
+    "about": {
+      "eyebrow": "Who We Are",
+      "heading": "About Precious Island",
+      "body": "Precious Island is a team of experts committed to promoting sustainability through tailored consulting, event management, and capacity building services. We believe in creating positive change by partnering with communities and organizations. Since our inception in 2019, we have partnered with various entities, whether it’s non-profit, educational, private, or corporate partners, to build holistic programs with big impact.",
+      "linkLabel": "Learn More About Us",
+      "linkHref": "about.html",
+      "image": "assets/images/home/about-collage.png",
+      "imageAlt": "Precious Island team conducting workshops, coaching, and international conferences across Indonesia"
+    },
+    "serviceHighlights": [
+      {
+        "icon": "leaf",
+        "title": "Sustainability & Impact Consulting",
+        "description": "Navigate complexity with expert guidance on reporting, carbon footprint analysis, supply chain audits, and robust M&E frameworks."
+      },
+      {
+        "icon": "calendar",
+        "title": "Project & Event Management",
+        "description": "From grassroots implementation to international conferences, we deliver flawless execution for projects and events of any scale."
+      },
+      {
+        "icon": "users",
+        "title": "Human Capital Development",
+        "description": "Strengthen your organization from within through leadership training, local talent acquisition, and cross-cultural coaching."
+      },
+      {
+        "icon": "globe",
+        "title": "Digital & Strategic Communications",
+        "description": "Amplify your impact with compelling storytelling, targeted digital campaigns, and professional localization services."
+      }
+    ],
+    "featuredCaseStudies": [
+      {
+        "slug": "ais-forum-rd-conference-2023",
+        "label": "Case Study",
+        "title": "International Research and Development Conference on Marine Conservation and Blue Economy",
+        "summary": "Partnering with a UN agency, we organized a research and development conference for over 100 delegates from 20+ countries, focusing on Blue Economy and Marine Conservation as the main theme. Our role encompassed full-cycle event management, from logistics and proceedings to content curation and delegate liaison services.",
+        "image": "assets/images/portfolio/ais-forum-rd-conference-2023.jpg"
+      },
+      {
+        "slug": "swisscontact-sustour-flores",
+        "label": "Case Study",
+        "title": "Sustainability Coaching for Teachers and Students in Hospitality Vocational School in Flores",
+        "summary": "Partnering with a non-profit project from Swiss, we developed and implemented a capacity-building program to enhance rural vocational schools’ capability to manage waste and develop school gardens in Flores. We provided module development, hands-on training, and post-program coaching.",
+        "image": "assets/images/portfolio/swisscontact-sustour-flores.jpg"
+      }
+    ],
+    "gycBanner": {
+      "eyebrow": "Annual Youth Flagship",
+      "heading": "Learn more about the Global Youth Conference on SDGs",
+      "body": "Our annual youth conference to discuss, highlight, and collaborate youth actions that has impact toward Sustainable Development Goals, including climate actions, social justice, renewable energy, education, digital literacy, and more!",
+      "buttonLabel": "Find Out More",
+      "buttonHref": "https://globalyouthconference.org/",
+      "image": "assets/images/home/gyc-banner.jpg"
+    },
+    "bottomCta": {
+      "heading": "Get in Touch With Us",
+      "body": "Connect with Precious Island to plan your next sustainability program, conference, or capacity-building initiative in Indonesia.",
+      "buttonLabel": "Contact Us Today",
+      "buttonHref": "https://wa.me/6287789789747"
+    }
+  },
+  "aboutPage": {
+    "eyebrow": "About Us",
+    "heading": "About Precious Island",
+    "lead": "We are a Bali based sustainability consulting firm, providing event management, human resources training, and sustainability program implementation services to organizations looking for local expertise and implementation partners in Indonesia.",
+    "heroImage": "assets/images/about/hero.jpg",
+    "expertise": {
+      "heading": "Areas of Expertise",
+      "body": "Our expertise extends to Event Organizing, Capacity Building, Project Management, and Community Engagement specifically tailored for sustainability implementation. By partnering with stakeholders across various industries, we empower their teams to drive sustainable practices, foster environmental consciousness, and create lasting positive impact. Whether it’s enhancing employee engagement or aligning organizational goals with sustainability objectives, we are committed to building capacity and promoting responsible practices across diverse sectors.",
+      "image": "assets/images/about/team-activity.jpg",
+      "imageAlt": "Precious Island team collaborating with partners during a sustainability workshop"
+    },
+    "pillars": [
+      {
+        "title": "Our Values",
+        "body": "We believe in empowering individuals, whether students, employees, or community members, to take ownership of sustainable practices. By building capacity and providing knowledge, we enable positive change at both personal and organizational levels. Acknowledging that sustainability is a collective effort, we ensure our solutions to be collaborative, dynamic, and multi-sectoral."
+      },
+      {
+        "title": "Our Team",
+        "body": "Comprised of experts spanning multiple development sectors, our team has a shared passion to promote sustainability. We have experience working with high profile national and international organizations such as UNDP, AIS Forum, Indonesian Ministry of Tourism and Creative Economy, BAPPENAS RI, Swisscontact, USAID, CTI-CFF, and Pacific Forum."
+      },
+      {
+        "title": "How We Work",
+        "body": "Our goal is to offer skilled, practical, and adaptable experts for our assignments from our local pool of experts in Bali and Indonesia. Additionally, we ensure they receive effective supervision, responsive support, comprehensive local context and robust administrative backing. Depending on the assignment, we can either start from the ground up—handling planning and budgeting—or seamlessly execute the program you envision."
+      }
+    ]
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "heading": "Contact Us",
+    "lead": "Thank you for your interest. Please reach out to us through WhatsApp or email below to inquire about our work.",
+    "heroImage": "assets/images/services/hero.jpg"
+  }
+}

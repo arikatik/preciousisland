@@ -1,0 +1,462 @@
+{
+  "meta": {
+    "eyebrow": "Our Work",
+    "title": "Project Portfolio",
+    "intro": "We believe sustainability isn’t just a concept; it’s about bringing projects to life. Join us in our journey of partnership as we showcase stories from communities and organizations we work with, and the measurable differences we make.",
+    "lastUpdated": "2026-12-27"
+  },
+  "items": [
+    {
+      "slug": "emc4c-migrant-fishers",
+      "title": "Supporting Indonesian Migrant Fishers Engagement and Wi-Fi Installation on Tuna Longline Vessels",
+      "subtitle": "Electronic Monitoring and Connectivity for Crews at Sea (EMC4C)",
+      "category": "Sustainability Consulting",
+      "tags": ["Marine Conservation", "Migrant Welfare", "Interpreting & Translation"],
+      "client": "Conservation International, Ocean Outcomes, The Nature Conservancy, Humanity Research Consultancy",
+      "location": "Marshall Islands, American Samoa, Taiwan, Fiji",
+      "dateRange": "February 2026 – February 2027",
+      "year": 2026,
+      "featured": true,
+      "summary": "Supporting Wi-Fi installation and crew engagement on Distant Water Fishing Vessels across the Pacific to improve migrant fishers’ well-being, labor rights, and access to grievance remedies.",
+      "image": "assets/images/portfolio/emc4c-migrant-fishers.jpg",
+      "imageAlt": "Engagement session with Indonesian migrant fishers on tuna longline vessels under EMC4C",
+      "heroImage": "assets/images/portfolio/emc4c-migrant-fishers.jpg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/emc4c-migrant-fishers-detail.png",
+          "alt": "EMC4C project overview graphic",
+          "caption": "Electronic Monitoring and Connectivity for Crews at Sea (EMC4C) initiative overview."
+        }
+      ],
+      "highlight": "Fishers feel safer with Wi-Fi connectivity on board their vessel, improved their productivity, and experienced less conflict between fellow crew members.",
+      "sections": [
+        {
+          "heading": "Overview",
+          "paragraphs": [
+            "Precious Island supports Conservation International, The Nature Conservancy, Ocean Outcomes, and Humanity Research Consultancy in their effort to install Wi-Fi on Distant Water Fishing Vessels in the Republic of Marshall Islands, Taiwan, American Samoa, and Fiji to improve migrant fishers’ well-being, strengthen labor right conditions, and provide access to remedy.",
+            "Precious Island specifically supports this project by providing interpretation between Indonesian migrant fishers and the project team, translating documents into Bahasa Indonesia, delivering Wi-Fi training, and providing ongoing remote support for crew members."
+          ]
+        },
+        {
+          "heading": "Context",
+          "paragraphs": [
+            "EMC4C is a cross-organizational initiative that equips industrial tuna fishing vessels with Electronic Monitoring (EM) and onboard Wi-Fi systems to advance both environmental transparency and crew welfare at sea. Its core purpose is to combat the severe isolation and labor abuses often faced by migrant fishing crews who spend months at sea without communication while simultaneously improving fisheries data collection.",
+            "By pairing hardware installations with binding owner-crew Wi-Fi agreements, grievance mechanism training, and crew-led committees, the project ensures that monitoring technology strengthens workers’ safety, communication, and dignity alongside sustainable ocean management."
+          ]
+        },
+        {
+          "heading": "Precious Island’s Role",
+          "bullets": [
+            "Bilingual Interpreting (Indonesian ↔ English): Providing interpretation for both English and Indonesian speakers during the project team’s engagement with the crew, both on-site and remotely.",
+            "Remote Training and Support: Delivering Wi-Fi training to crew, helping troubleshoot onboard connectivity issues remotely alongside the project team, and maintaining communication with the crew committee and Indonesian-based migrant worker union.",
+            "Document Translation: Providing professional English and Bahasa Indonesia document translation for crew agreements and training materials."
+          ]
+        },
+        {
+          "heading": "What We Learned",
+          "bullets": [
+            "Translate context, not just words: Technical terms like Electronic Monitoring and grievance mechanisms must be framed in relatable Indonesian concepts so crew members see them as tools for their protection, not surveillance.",
+            "Build psychological safety first: Creating a trusted, judgment-free space during engagements empowers fishers fresh off months at sea to speak candidly about isolation and grievances.",
+            "Connectivity provides a vital safety net: Onboard Wi-Fi allows Indonesian crews to access grievance mechanisms, flag issues, or seek help without waiting months until the next port call."
+          ]
+        }
+      ],
+      "ctaHeading": "Planning an international environmental or labor-welfare initiative in Indonesia? Ensure clear communication and trusted local engagement with Precious Island."
+    },
+    {
+      "slug": "interpreting-fgd-konservasi-indonesia",
+      "title": "Expert Interpreting & Notetaking for Environmental Resilience Projects",
+      "subtitle": "Supporting Critical Dialogue: FGD on Coral Reef Management & Post-Disaster Restoration Plan for Nusa Penida",
+      "category": "Interpreting & Advisory",
+      "tags": ["Coastal Resilience", "Interpreting", "Rapporteur Services"],
+      "client": "Asian Development Bank (ADB), Konservasi Indonesia & Landell Mills Consortium",
+      "location": "Bali",
+      "dateRange": "April 2025",
+      "year": 2025,
+      "featured": false,
+      "summary": "Specialized Indonesian–English interpreting and professional rapporteur notetaking for the ADB-supported Focus Group Discussion on Nusa Penida coral reef management and risk financing.",
+      "image": "assets/images/portfolio/interpreting-fgd-konservasi-indonesia.jpg",
+      "imageAlt": "Stakeholder Focus Group Discussion on Coral Reef Management for Nusa Penida in Bali",
+      "heroImage": "assets/images/portfolio/interpreting-fgd-konservasi-indonesia.jpg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/interpreting-fgd-konservasi-indonesia-detail.png",
+          "alt": "Konservasi Indonesia FGD visual summary",
+          "caption": "TA-6742 REG: Building Coastal Resilience through Nature-Based and Integrated Solutions."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Context",
+          "paragraphs": [
+            "Under the Asian Development Bank (ADB) supported project TA-6742 REG: Building Coastal Resilience through Nature-Based and Integrated Solutions – Risk Financing and Insurance Solutions for Coastal Resilience (implemented by Konservasi Indonesia through a consortium led by Landell Mills), this Focus Group Discussion convened on April 15, 2025.",
+            "The FGD brought together diverse stakeholders—including government agencies (MMAF, provincial and local governments), NGOs (Konservasi Indonesia, CTC, Ocean Gardener), research institutions, private sector operators, and international partners (ADB, Swiss Re)—to discuss preliminary recommendations for managing and restoring Nusa Penida’s vital coral reefs, including innovative risk financing solutions such as coral reef insurance."
+          ]
+        },
+        {
+          "heading": "Precious Island’s Role",
+          "bullets": [
+            "Bilingual Interpreting (Indonesian ↔ English): Providing real-time, accurate interpretation for both English and Indonesian speakers during presentations, Q&A sessions, and open discussions so all participants could fully engage and contribute effectively.",
+            "Professional Notetaking & Summary: Meticulously capturing key points, discussions, action items, and stakeholder inputs throughout the intensive workshop, producing a comprehensive Workshop Summary for project implementers and stakeholders."
+          ]
+        },
+        {
+          "heading": "Services Delivered",
+          "bullets": [
+            "Simultaneous & Consecutive Interpreting (Indonesian ↔ English) for meetings, workshops, conferences, and field visits.",
+            "Professional Notetaking, Minute-Taking, and Rapporteur Services.",
+            "Transcription and Translation of related technical and stakeholder documents."
+          ]
+        }
+      ],
+      "ctaHeading": "Planning a workshop, meeting, or conference on environment or development? Ensure clear communication and accurate documentation with Precious Island."
+    },
+    {
+      "slug": "gen-z-hospitality-survey-bali",
+      "title": "Gen Z Survey in Bali Hospitality Industry: HR Managers, Vocational Schools & University Students",
+      "subtitle": "Envisioning resilient human resources for sustainable, future-proof businesses in the era of Generation Z",
+      "category": "Capacity Building",
+      "tags": ["HR Research", "Hospitality", "Gen Z Workforce"],
+      "client": "Tri Hita Karana Foundation",
+      "location": "Bali",
+      "dateRange": "November 2024 – Present",
+      "year": 2024,
+      "featured": false,
+      "summary": "Partnering with Tri Hita Karana Foundation to research Gen Z workplace expectations in Bali’s hospitality sector and design a trilogy of HR leadership workshops.",
+      "image": "assets/images/portfolio/gen-z-hospitality-survey-bali.jpeg",
+      "imageAlt": "Bali hospitality HR managers and educators discussing Generation Z workforce readiness",
+      "heroImage": "assets/images/portfolio/gen-z-hospitality-survey-bali.jpeg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/gen-z-hospitality-survey-bali-qr.png",
+          "alt": "QR code to participate in the Bali Hospitality Gen Z HR Survey",
+          "caption": "Scan or click the link to participate in the Employer Perspective Survey on Gen Z in Bali."
+        }
+      ],
+      "externalLink": {
+        "label": "Participate in the Survey",
+        "url": "https://forms.gle/A9PiMY1b4MEtpWv49"
+      },
+      "sections": [
+        {
+          "heading": "Overview",
+          "paragraphs": [
+            "Precious Island partnered with Tri Hita Karana Foundation to develop a trilogy of workshops focused on preparing and adapting HR management in Bali for the new era of Generation Z, designed to address real industry demand from corporate and hospitality partners across Bali."
+          ]
+        },
+        {
+          "heading": "The Challenge",
+          "paragraphs": [
+            "Gen Z in Indonesia, including Bali, faces distinct challenges in the workplace, including financial insecurity with many living paycheck-to-paycheck, and a strong desire for work-life balance, often prioritizing personal values alongside job assignments. Mental health stressors are prevalent, while growing concern for environmental sustainability and economic uncertainty increasingly influence career choices and retention."
+          ]
+        },
+        {
+          "heading": "Our Solution",
+          "paragraphs": [
+            "To address these challenges effectively, we gather specific empirical data from both employers and the Gen Z workforce. Using these insights, we collaborate with hotel and hospitality partners to build targeted programs covering financial literacy, mental health support, work-life balance initiatives, sustainability practices, and structured career development—positioning employers of choice for long-term sustainable growth."
+          ]
+        },
+        {
+          "heading": "Who Can Participate in the Survey",
+          "bullets": [
+            "Business owners based in Bali.",
+            "HR managers, staff, or leaders involved in hiring, training, and people development in Bali.",
+            "Executives of organizations operating in Bali."
+          ]
+        },
+        {
+          "heading": "Next Phase",
+          "paragraphs": [
+            "Moving forward, we continue collaborating with business entities in Bali eager to integrate Generation Z talent sustainably and productively. Survey findings and workshop dialogues further refine our cross-generational teamwork frameworks within Indonesia’s and Bali’s cultural context."
+          ]
+        }
+      ],
+      "ctaHeading": "Partner with Precious Island and gain actionable insights to work, connect, and grow together with the future workforce."
+    },
+    {
+      "slug": "ais-forum-rd-conference-2023",
+      "title": "AIS Forum Research & Development Conference 2023",
+      "subtitle": "Advancing the Blue Frontier: Co-organizing the AIS Research & Development Conference",
+      "category": "Event Management",
+      "tags": ["Blue Economy", "Marine Conservation", "International Conference"],
+      "client": "Archipelagic and Island States (AIS) Forum / UNDP",
+      "location": "Bali",
+      "dateRange": "August 2023 – June 2024",
+      "year": 2023,
+      "featured": true,
+      "summary": "Co-organizing an international ocean science and blue economy conference in Bali with UNDP / AIS Forum for over 100 delegates from 20+ countries, spanning logistics, proceedings, and delegate liaison.",
+      "image": "assets/images/portfolio/ais-forum-rd-conference-2023.jpg",
+      "imageAlt": "Delegates attending the AIS Forum Research & Development Conference 2023 in Bali",
+      "heroImage": "assets/images/portfolio/ais-forum-rd-conference-2023-hero.jpg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/ais-forum-rd-conference-2023-detail.png",
+          "alt": "AIS Forum Research & Development Conference highlight visual",
+          "caption": "Connecting international researchers, policymakers, and island-state practitioners for a sustainable blue economy."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Overview",
+          "paragraphs": [
+            "Precious Island co-organized the Archipelagic and Island States (AIS) Research & Development Conference in Bali in 2023. Partnering with UNDP / AIS Forum, this initiative convened over 100 delegates from 20+ countries to advance innovative ocean science, address critical marine challenges, and foster collaboration for a sustainable blue economy."
+          ]
+        },
+        {
+          "heading": "The Challenge",
+          "paragraphs": [
+            "The conference addressed the crucial need to connect global and interdisciplinary research to tangible local impact—presenting findings in ocean sustainability with a focus on innovation and technology for marine conservation and blue economy growth while maintaining a community-centric approach."
+          ]
+        },
+        {
+          "heading": "Our Solution & Role",
+          "paragraphs": [
+            "As co-organizers, Precious Island managed full-cycle event coordination—from logistics, administrative execution, and academic proceedings to content curation and delegate liaison services. We facilitated discussions, strategic presentations, and cross-sector networking among scientists, policymakers, academics, industry partners, and government representatives."
+          ]
+        },
+        {
+          "heading": "Highlights & Next Steps",
+          "bullets": [
+            "Fostered cross-border collaboration and knowledge sharing between scientists, practitioners, policymakers, and government entities working on marine conservation and blue economy innovation.",
+            "Called for ongoing research, supportive policy frameworks, increased investments, and community-led initiatives to scale transformative ocean sustainability solutions."
+          ]
+        }
+      ],
+      "ctaHeading": "Partner with Precious Island to build sustainable, high-impact international conferences and events."
+    },
+    {
+      "slug": "global-youth-conference-sdgs",
+      "title": "Global Youth Conference on SDGs: An Annual Youth Conference",
+      "subtitle": "Amplifying Youth Voices for Sustainable Development Goals",
+      "category": "Event Management",
+      "tags": ["Youth Leadership", "SDGs", "Annual Conference"],
+      "client": "Precious Island Flagship Initiative & Multi-Sector Partners",
+      "location": "Bali & Indonesia-wide",
+      "dateRange": "October 2020 – November 2023",
+      "year": 2023,
+      "featured": false,
+      "summary": "An annual youth-focused flagship conference initiated by Precious Island to connect young leaders across Indonesia and globally for SDG collaboration, mentoring, and local sustainability action.",
+      "image": "assets/images/portfolio/global-youth-conference-sdgs.jpg",
+      "imageAlt": "Young changemakers at the Global Youth Conference on SDGs",
+      "heroImage": "assets/images/home/gyc-banner.jpg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/global-youth-conference-sdgs-detail.png",
+          "alt": "Global Youth Conference on SDGs program summary",
+          "caption": "Empowering youth leadership across climate action, social justice, renewable energy, education, and digital literacy."
+        }
+      ],
+      "externalLink": {
+        "label": "Visit globalyouthconference.org",
+        "url": "https://globalyouthconference.org/"
+      },
+      "sections": [
+        {
+          "heading": "Overview",
+          "paragraphs": [
+            "The Global Youth Conference on Sustainable Development Goals (GYC on SDGs) is an annual event initiated by Precious Island to create a collaborative platform for young leaders to address pressing global challenges and contribute toward achieving the SDGs in Indonesia and globally."
+          ]
+        },
+        {
+          "heading": "The Challenge",
+          "paragraphs": [
+            "Young people in Indonesia are eager to contribute to achieving the SDGs but often lack accessible platforms for collaboration, mentorship, networking, and practical skill-building—a challenge especially compounded during times of national disruption such as the COVID-19 pandemic."
+          ]
+        },
+        {
+          "heading": "Our Solution",
+          "paragraphs": [
+            "Precious Island developed GYC on SDGs as an annual, inclusive, and accessible platform featuring webinars, interactive panels, competitions, hands-on workshops, and community action projects that bring youth together to turn SDG ideas into concrete local impact."
+          ]
+        },
+        {
+          "heading": "Transformative Impact",
+          "bullets": [
+            "Network Expansion: Established a growing network of youth leaders, experts, and institutional stakeholders across provinces in Indonesia alongside international participants.",
+            "Knowledge Enhancement: Provided an open forum for direct dialogue and knowledge transfer with leaders on climate action, ocean conservation, water management, career planning, and sustainable waste management.",
+            "Skills Development: Facilitated practical workshops covering eco-enzyme production, sustainability mentoring, water filtration and sanitation systems, and leadership soft skills.",
+            "Action Implementation: Inspired students to launch grassroots initiatives in water and sanitation, eco-gardening, and sustainability-driven youth entrepreneurship within their own communities."
+          ]
+        },
+        {
+          "heading": "Multi-Sector Collaboration",
+          "paragraphs": [
+            "Through GYC on SDGs, Precious Island brought together government entities, academic institutions, private-sector collaborators, and local communities—building shared ownership that sustains youth-led environmental and social progress well beyond each annual gathering."
+          ]
+        }
+      ],
+      "ctaHeading": "Join our movement and collaborate with us on youth leadership and SDG programs across Indonesia."
+    },
+    {
+      "slug": "sustainability-coaching-smkn-3-denpasar",
+      "title": "Sustainability Coaching for SMKN 3 Denpasar",
+      "subtitle": "From Pilot to Ownership: Empowering Students with the One Person One Tree (OnePot) Program",
+      "category": "Capacity Building",
+      "tags": ["Education", "Youth Leadership", "Waste & Composting"],
+      "client": "SMKN 3 Denpasar",
+      "location": "Bali",
+      "dateRange": "July 2020 – December 2022",
+      "year": 2022,
+      "featured": false,
+      "summary": "A two-phase sustainability coaching and student leadership program empowering over 200 vocational high school students in Denpasar to build lasting green habits, eco-enzyme production, and campus policies.",
+      "image": "assets/images/portfolio/sustainability-coaching-smkn-3-denpasar.jpg",
+      "imageAlt": "SMKN 3 Denpasar students participating in the One Person One Tree sustainability program",
+      "heroImage": "assets/images/portfolio/sustainability-coaching-smkn-3-denpasar-hero.jpg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/sustainability-coaching-smkn-3-denpasar-detail.png",
+          "alt": "SMKN 3 Denpasar OnePot program impact summary",
+          "caption": "Two-phase capacity building moving from home-based green action during COVID-19 to a student-led school sustainability task force."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Overview",
+          "paragraphs": [
+            "Precious Island partnered with SMKN 3 Denpasar to develop and implement the ‘One Person One Tree’ (OnePot) program across two phases from 2020 to 2022, empowering students to actively practice sustainability and cultivate a greener environment within the school and at home."
+          ]
+        },
+        {
+          "heading": "The Challenge",
+          "paragraphs": [
+            "During the height of COVID-19 online learning restrictions, students needed practical tools and motivation to engage in environmental action outside traditional classroom settings."
+          ]
+        },
+        {
+          "heading": "Our Solution",
+          "paragraphs": [
+            "Precious Island designed a two-stage learning program for systemic school change. In 2020, the pilot engaged students through interactive online training and hands-on tree planting and care at home. In 2021–2022, the expansion built school-level sustainability policies, teacher collaboration, practical skills, and autonomous student-led environmental initiatives."
+          ]
+        },
+        {
+          "heading": "Key Results & Impact",
+          "bullets": [
+            "Increased Awareness and Knowledge: Delivered hands-on training in tree cultivation, waste reduction, eco-enzyme production, soil fertility, and composting.",
+            "Engaged and Empowered Students: Over 200 students enrolled across the two stages, with 150 active participants sustaining practical green initiatives.",
+            "New Environmental Practices: Facilitated over 100 student-grown plants at home alongside practical workshops producing tangible eco-friendly products.",
+            "Community Leadership: Mentored a 35-student leadership task force equipped with project management skills and institutional support to run ongoing campus sustainability programs independently."
+          ]
+        },
+        {
+          "heading": "Next Phase",
+          "paragraphs": [
+            "Building on these results, the school continues expanding stakeholder engagement across campus operations—including structured waste management, composting programs, and peer-to-peer environmental mentoring for future student cohorts."
+          ]
+        }
+      ],
+      "ctaHeading": "Partner with Precious Island to empower young minds and create a lasting environmental legacy."
+    },
+    {
+      "slug": "swisscontact-sustour-flores",
+      "title": "Swisscontact: SUSTOUR Project with Vocational Schools in Flores",
+      "subtitle": "Empowering Sustainable Practices in Flores Vocational Schools through Capacity Building and Community Engagement",
+      "category": "Capacity Building",
+      "tags": ["Sustainable Tourism", "Vocational Education", "Waste Management"],
+      "client": "Swisscontact / SUSTOUR",
+      "location": "Labuan Bajo & Ruteng, Flores",
+      "dateRange": "April 2021 – September 2022",
+      "year": 2022,
+      "featured": true,
+      "summary": "Designing and implementing a culturally attuned sustainability coaching program for hospitality vocational schools in Flores, covering training modules, waste separation systems, composting, and school gardens.",
+      "image": "assets/images/portfolio/swisscontact-sustour-flores.jpg",
+      "imageAlt": "Teachers and students in Flores participating in the Swisscontact SUSTOUR sustainability program",
+      "heroImage": "assets/images/portfolio/swisscontact-sustour-flores.jpg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/swisscontact-sustour-flores-detail.png",
+          "alt": "Swisscontact SUSTOUR Flores case study graphic",
+          "caption": "Hands-on sustainability coaching across hospitality vocational schools in Labuan Bajo and Ruteng, Flores."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Overview",
+          "paragraphs": [
+            "Precious Island partnered with Swisscontact’s SUSTOUR project to implement a Sustainability Coaching program for teachers and students in hospitality vocational schools in Labuan Bajo and Ruteng, Flores, focusing on building practical environmental capacity and long-term green stewardship."
+          ]
+        },
+        {
+          "heading": "The Challenge",
+          "paragraphs": [
+            "Participating rural vocational schools faced limited formal sustainability education, constrained capacity to tackle local waste challenges, limited internet connectivity for digital learning, and a need to connect local cultural values with practical environmental solutions."
+          ]
+        },
+        {
+          "heading": "Our Solution",
+          "paragraphs": [
+            "Precious Island delivered a culturally driven, multi-tiered capacity-building program combining baseline assessments, custom training module development, interactive workshops, and continuous post-program teacher coaching. Practical modules covered waste separation, composting, eco-enzyme production, and school community gardening."
+          ]
+        },
+        {
+          "heading": "Results & Impact",
+          "bullets": [
+            "Closed the Knowledge-to-Action Gap: Baseline surveys showed 95% of participants expressed strong interest in sustainability while fewer than 50% knew practical methods—addressed directly through hands-on workshops.",
+            "Operational Waste Reduction Systems: Established segregated waste-bin systems and teacher support modules actively operating across both vocational schools.",
+            "Self-Reliant Educators: Equipped teachers to independently lead ongoing sustainability awareness and green campus initiatives.",
+            "Replicable Model Schools: Created model vocational school programs featuring composting, recycling, waste disposal, and eco-gardening designed to scale across the region."
+          ]
+        }
+      ],
+      "ctaHeading": "Partner with Precious Island to create meaningful and measurable sustainability outcomes across Indonesia."
+    },
+    {
+      "slug": "prama-sanur-beach-bali",
+      "title": "Prama Sanur Beach Bali – Enhancing Employee Well-being & Performance",
+      "subtitle": "A comprehensive organizational assessment and action plan to improve employee well-being, communication, and overall performance",
+      "category": "Sustainability Consulting",
+      "tags": ["Hospitality", "Organizational Assessment", "Employee Well-being"],
+      "client": "Prama Sanur Beach Bali",
+      "location": "Bali",
+      "dateRange": "March 2020",
+      "year": 2020,
+      "featured": false,
+      "summary": "Conducted an organization-wide employee well-being assessment and co-designed a practical HR and workplace culture action plan for a premier beachfront hospitality destination in Sanur, Bali.",
+      "image": "assets/images/portfolio/prama-sanur-beach-bali.jpg",
+      "imageAlt": "Workplace assessment and team engagement at Prama Sanur Beach Bali",
+      "heroImage": "assets/images/portfolio/prama-sanur-beach-bali.jpg",
+      "gallery": [
+        {
+          "src": "assets/images/portfolio/prama-sanur-beach-bali-detail.png",
+          "alt": "Prama Sanur Beach Bali employee assessment overview",
+          "caption": "Data-driven employee engagement and organizational well-being roadmap."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Overview",
+          "paragraphs": [
+            "Prama Sanur Beach Bali, a renowned hospitality destination, sought to enhance its workplace environment, boost employee engagement, and improve overall operational efficiency. They partnered with Precious Island to conduct a comprehensive organizational assessment and develop a tailored, actionable roadmap."
+          ]
+        },
+        {
+          "heading": "Our Methodology",
+          "bullets": [
+            "In-depth Employee Surveys: Gathering detailed feedback across all staff levels on job satisfaction, communication, resources, management practices, and personal career aspirations.",
+            "Qualitative Analysis: Utilizing open-ended questions so employees could share candid perspectives.",
+            "Hierarchical Needs Analysis: Applying Maslow’s hierarchy of needs to diagnose and prioritize foundational workplace concerns.",
+            "Data-Driven Insights & Collaborative Solutioning: Working closely with management and HR to translate findings into practical, sustainable workplace improvements."
+          ]
+        },
+        {
+          "heading": "Actionable Solutions & Implementation Plan",
+          "bullets": [
+            "Enhanced Communication: Regular check-ins, an open-door policy, internal communication channels, and feedback forums.",
+            "Transparent Compensation & Fair Labor Practice: Clear guidelines on work hours, overtime compensation, and transparent bonus criteria.",
+            "Employee Recognition & Resource Allocation: Formal and informal milestone recognition alongside targeted facility and operational resource budgets.",
+            "Training, Career & Leadership Development: Structured career pathways, empathetic leadership training across management levels, and team collaboration workshops."
+          ]
+        },
+        {
+          "heading": "Positive Outcomes & Lasting Change",
+          "bullets": [
+            "Higher employee satisfaction scores reported in subsequent internal surveys.",
+            "Increased employee participation in team meetings, problem solving, and workplace initiatives.",
+            "More open, effective, and transparent communication channels with reduced workplace stress and stronger morale.",
+            "Clearer career progression frameworks and concrete steps toward a more sustainable, fair workplace culture."
+          ]
+        }
+      ],
+      "ctaHeading": "Ready to strengthen employee well-being and organizational performance? Connect with Precious Island."
+    }
+  ]
+}

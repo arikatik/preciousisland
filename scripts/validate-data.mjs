@@ -1,0 +1,122 @@
+#!/usr/bin/env node
+/**
+ * Validates all Precious Island JSON data files and ensures every referenced
+ * local asset (images, PDFs) exists on disk.
+ *
+ * Usage: node scripts/validate-data.mjs
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const errors = [];
+
+function checkFileExists(relPath, context) {
+  if (!relPath || /^https?:\/\//i.test(relPath)) return;
+  const full = path.join(ROOT, relPath);
+  if (!fs.existsSync(full)) {
+    errors.push(`Missing asset "${relPath}" referenced in ${context}`);
+  }
+}
+
+function readJson(relPath) {
+  const full = path.join(ROOT, relPath);
+  try {
+    return JSON.parse(fs.readFileSync(full, 'utf8'));
+  } catch (err) {
+    errors.push(`Invalid JSON in ${relPath}: ${err.message}`);
+    return null;
+  }
+}
+
+const site = readJson('data/site.json');
+const services = readJson('data/services.json');
+const portfolio = readJson('data/portfolio.json');
+const workshops = readJson('data/workshops.json');
+
+if (site) {
+  checkFileExists(site.brand?.logoDefault, 'site.brand.logoDefault');
+  checkFileExists(site.brand?.logoWhite, 'site.brand.logoWhite');
+  checkFileExists(site.brand?.favicon, 'site.brand.favicon');
+  checkFileExists(site.brand?.appleTouchIcon, 'site.brand.appleTouchIcon');
+  checkFileExists(site.companyProfile?.pdfUrl, 'site.companyProfile.pdfUrl');
+  checkFileExists(site.companyProfile?.coverImage, 'site.companyProfile.coverImage');
+  checkFileExists(site.home?.hero?.image, 'site.home.hero.image');
+  checkFileExists(site.home?.about?.image, 'site.home.about.image');
+  checkFileExists(site.home?.gycBanner?.image, 'site.home.gycBanner.image');
+  checkFileExists(site.aboutPage?.heroImage, 'site.aboutPage.heroImage');
+  checkFileExists(site.aboutPage?.expertise?.image, 'site.aboutPage.expertise.image');
+  checkFileExists(site.contactPage?.heroImage, 'site.contactPage.heroImage');
+  for (const p of site.home?.partners || []) {
+    checkFileExists(p.logo, `site.home.partners (${p.name})`);
+  }
+  for (const c of site.home?.featuredCaseStudies || []) {
+    checkFileExists(c.image, `site.home.featuredCaseStudies (${c.slug})`);
+  }
+}
+
+if (services) {
+  checkFileExists(services.hero?.image, 'services.hero.image');
+  for (const cat of services.categories || []) {
+    checkFileExists(cat.image, `services.categories (${cat.id})`);
+  }
+}
+
+const VALID_CATEGORIES = new Set([
+  'Sustainability Consulting',
+  'Event Management',
+  'Capacity Building',
+  'Interpreting & Advisory',
+]);
+
+if (portfolio) {
+  if (!Array.isArray(portfolio.items) || portfolio.items.length === 0) {
+    errors.push('portfolio.json must contain a non-empty "items" array');
+  } else {
+    const slugs = new Set();
+    const requiredFields = ['slug', 'title', 'category', 'client', 'location', 'dateRange', 'year', 'summary', 'image'];
+    for (const [idx, item] of portfolio.items.entries()) {
+      const ctx = `portfolio.items[${idx}] (${item.slug || 'unnamed'})`;
+      for (const field of requiredFields) {
+        if (item[field] === undefined || item[field] === null || item[field] === '') {
+          errors.push(`Missing required field "${field}" in ${ctx}`);
+        }
+      }
+      if (item.slug) {
+        if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) {
+          errors.push(`Slug "${item.slug}" in ${ctx} must be lowercase kebab-case`);
+        }
+        if (slugs.has(item.slug)) {
+          errors.push(`Duplicate portfolio slug "${item.slug}"`);
+        }
+        slugs.add(item.slug);
+      }
+      if (item.category && !VALID_CATEGORIES.has(item.category)) {
+        console.warn(`WARN: Non-standard category "${item.category}" in ${ctx}`);
+      }
+      checkFileExists(item.image, `${ctx}.image`);
+      if (item.heroImage) checkFileExists(item.heroImage, `${ctx}.heroImage`);
+      for (const [gIdx, g] of (item.gallery || []).entries()) {
+        checkFileExists(g.src, `${ctx}.gallery[${gIdx}].src`);
+      }
+    }
+  }
+}
+
+if (workshops) {
+  for (const w of workshops.workshops || []) {
+    checkFileExists(w.image, `workshops (${w.slug}).image`);
+    for (const f of w.facilitators || []) {
+      checkFileExists(f.photo, `workshops (${w.slug}).facilitators (${f.name})`);
+    }
+  }
+}
+
+if (errors.length > 0) {
+  console.error('Validation FAILED:');
+  for (const e of errors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+
+console.log(`Validation PASSED (${portfolio.items.length} portfolio items, all JSON schemas & assets verified).`);

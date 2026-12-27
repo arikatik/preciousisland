@@ -1,0 +1,189 @@
+{
+  "hero": {
+    "eyebrow": "Workshops & Public Programs",
+    "heading": "Interactive Workshops & Learning Series",
+    "lead": "Practical, facilitator-led programs designed by Precious Island and expert practitioners to strengthen financial resilience, organizational culture, and future-ready human resources in Bali and Indonesia."
+  },
+  "featuredSlug": "financial-literacy-for-couple-series",
+  "workshops": [
+    {
+      "slug": "financial-literacy-for-couple-series",
+      "badge": "Featured Series",
+      "title": "Financial Literacy for Couple Series",
+      "subtitle": "Merdeka Finansial Bersama Pasangan Anda",
+      "description": "Sebuah workshop full-day interaktif untuk membangun keuangan pasangan yang sehat & harmonis. Karena kita berbeda, tapi bisa kompak.",
+      "promoNote": "Workshop intensif ini dirancang eksklusif hanya untuk 25 pasangan guna memastikan kualitas interaksi.",
+      "date": "Sabtu, 30 Agustus 2025",
+      "time": "09.00 – 16.00 WITA",
+      "venue": "Wyndham Garden Kuta Beach",
+      "address": "Jl. Pantai Kuta No. 99X, Bali",
+      "image": "assets/images/workshops/couple-backdrop.png",
+      "facilitators": [
+        {
+          "name": "Agus Helly, CFP®, IFP®",
+          "role": "Director & Financial Advisor",
+          "photo": "assets/images/workshops/agus-helly.png"
+        }
+      ],
+      "sessions": [
+        {
+          "number": "Sesi 1",
+          "title": "Mengenal Gaya Finansial",
+          "description": "Kita Berbeda, Tapi Bisa Kompak. Memahami gaya finansial masing-masing sebagai fondasi utama."
+        },
+        {
+          "number": "Sesi 2",
+          "title": "Dasar-Dasar Perencanaan",
+          "description": "Mengelola Income, Budget, dan Cashflow sebagai sebuah tim yang solid."
+        },
+        {
+          "number": "Sesi 3",
+          "title": "Uang & Konflik Pasangan",
+          "description": "Strategi praktis untuk mencegah & mengatasi perbedaan pendapat soal keuangan."
+        },
+        {
+          "number": "Sesi 4",
+          "title": "Strategi Jangka Panjang",
+          "description": "Menetapkan tujuan & memulai investasi bersama pasangan untuk masa depan."
+        },
+        {
+          "number": "Sesi 5",
+          "title": "Krisis, Utang & Darurat",
+          "description": "Siap hadapi badai. Membangun pertahanan finansial yang kuat untuk kondisi tak terduga."
+        },
+        {
+          "number": "Sesi 6",
+          "title": "Money & Love",
+          "description": "Menjadikan uang sebagai alat keharmonisan, bukan sebagai ancaman dalam hubungan."
+        }
+      ],
+      "tools": [
+        "Workbook Pasangan",
+        "Checklist “Monthly Financial Ritual”",
+        "Template Budget Bersama Pasangan",
+        "Kuisioner Gaya Keuangan",
+        "E-certificate + Akses Grup WA Follow-up"
+      ],
+      "pricing": [
+        {
+          "tier": "Harga Sendirian",
+          "price": "Rp 1.082.025",
+          "unit": "per Orang",
+          "note": "Termasuk Tiket Workshop, Lunch & Coffee Break, Tools Merdeka Finansial.",
+          "highlighted": false
+        },
+        {
+          "tier": "Promo Berdua",
+          "price": "Rp 891.025",
+          "unit": "per Orang",
+          "note": "Termasuk Tiket Workshop, Lunch & Coffee Break, Tools Merdeka Finansial.",
+          "highlighted": true
+        }
+      ]
+    },
+    {
+      "slug": "workshop-hr-2025",
+      "badge": "HR Leadership Series",
+      "title": "Workshop Financial Policy for HR Managers",
+      "subtitle": "Lebih dari Sekadar Gaji: Apa yang Sebenarnya Dicari Gen Z di Dunia Kerja",
+      "description": "Forum strategis bagi para praktisi dan manajer HR untuk memahami aspirasi Gen Z, data survei terbaru di Bali, serta kebijakan finansial dan workplace well-being yang relevan.",
+      "date": "12 Juni 2025",
+      "time": "12.00 – 16.30 WITA",
+      "venue": "Wyndham Garden Kuta Beach",
+      "address": "Jl. Pantai Kuta No. 99X, Kuta, Bali 80361",
+      "image": "assets/images/portfolio/prama-sanur-beach-bali.jpg",
+      "facilitators": [
+        {
+          "name": "Satria Wei",
+          "role": "Executive Director, JHL Collection",
+          "photo": "assets/images/workshops/satria-wei.png"
+        },
+        {
+          "name": "Agus Helly, CFP®, IFP®",
+          "role": "Financial Advisor at Lintar Financial",
+          "photo": "assets/images/workshops/agus-helly.png"
+        },
+        {
+          "name": "Mercya Soesanto",
+          "role": "Moderator · Precious Island",
+          "photo": "assets/images/workshops/mercya.png"
+        }
+      ],
+      "pricing": [
+        {
+          "tier": "Paket Early Bird",
+          "price": "Rp 950.000",
+          "unit": "per Pax",
+          "note": "Berlaku sampai 5 Juni 2025 · Tiket Workshop, Lunch, Coffee Break, Workshop Kit & Akses Pool Hotel.",
+          "highlighted": false
+        },
+        {
+          "tier": "Paket Group (3+ Pax)",
+          "price": "Rp 1.150.000",
+          "unit": "per Pax",
+          "note": "Untuk pendaftaran 3 orang ke atas · Termasuk paket lengkap workshop.",
+          "highlighted": true
+        },
+        {
+          "tier": "Paket Standard",
+          "price": "Rp 1.450.000",
+          "unit": "per Pax",
+          "note": "Berlaku mulai 6 Juni 2025 · Termasuk paket lengkap workshop.",
+          "highlighted": false
+        }
+      ]
+    },
+    {
+      "slug": "workshop-hr-untuk-akademisi-lldikti",
+      "badge": "Industry & Academia",
+      "title": "Workshop Link and Match HR Industri dengan Edukator Gen Z",
+      "subtitle": "Lebih dari Sekadar Skill: Apa yang Sebenarnya Dicari HR di dalam Gen Z?",
+      "description": "Kolaborasi antara praktisi HR industri perhotelan dan akademisi (didukung sambutan perwakilan LLDIKTI Wilayah VIII) untuk menyelaraskan kurikulum pendidikan tinggi dengan ekspektasi dunia kerja modern.",
+      "date": "13 Juni 2025",
+      "time": "12.00 – 16.30 WITA",
+      "venue": "Wyndham Garden Kuta Beach",
+      "address": "Jl. Pantai Kuta No. 99X, Kuta, Bali 80361",
+      "image": "assets/images/portfolio/gen-z-hospitality-survey-bali.jpeg",
+      "facilitators": [
+        {
+          "name": "Satria Wei",
+          "role": "Independent Hospitality Observer",
+          "photo": "assets/images/workshops/satria-wei.png"
+        },
+        {
+          "name": "Adhi Wistawan",
+          "role": "HR Manager at Wyndham Garden Kuta Beach",
+          "photo": "assets/images/workshops/adhi-wistawan.png"
+        },
+        {
+          "name": "Agus Helly, CFP®, IFP®",
+          "role": "Financial Advisor at Lintar Financial",
+          "photo": "assets/images/workshops/agus-helly.png"
+        }
+      ],
+      "pricing": [
+        {
+          "tier": "Paket Early Bird",
+          "price": "Rp 550.000",
+          "unit": "per Pax",
+          "note": "Berlaku sampai 9 Juni 2025 · Termasuk Tiket Workshop, Lunch, Coffee Break & Workshop Kit.",
+          "highlighted": false
+        },
+        {
+          "tier": "Paket Group (3+ Pax)",
+          "price": "Rp 700.000",
+          "unit": "per Pax",
+          "note": "Untuk pendaftaran 3 orang ke atas.",
+          "highlighted": true
+        },
+        {
+          "tier": "Paket Standard",
+          "price": "Rp 850.000",
+          "unit": "per Pax",
+          "note": "Berlaku mulai 10 Juni 2025.",
+          "highlighted": false
+        }
+      ]
+    }
+  ]
+}

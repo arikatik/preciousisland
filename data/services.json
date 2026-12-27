@@ -1,0 +1,114 @@
+{
+  "hero": {
+    "eyebrow": "What We Do",
+    "heading": "Our Services",
+    "lead": "We provide event management, human resources training, and sustainability program implementation services to organizations looking for local expertise and implementation partners in Indonesia.",
+    "image": "assets/images/services/hero.jpg"
+  },
+  "categories": [
+    {
+      "id": "project-management",
+      "number": "01",
+      "title": "Project Management & Implementation",
+      "intro": "Partner with us to develop your program in Indonesia and deliver the impact with quality execution. We have the resources, the expertise, and the capacity to manage your program and ensure a successful outcome with strong local context and ease of administration.",
+      "image": "assets/images/services/service-1.png",
+      "imageAlt": "Project management and sustainability implementation in Indonesia",
+      "items": [
+        {
+          "title": "Project Management",
+          "description": "We provide administrative support, project planning, budgeting, risk management, report writing, and operational coordination."
+        },
+        {
+          "title": "Technical Implementation",
+          "description": "Work with experienced local specialists to implement your program with strong local context and practical approaches."
+        },
+        {
+          "title": "Monitoring and Evaluation",
+          "description": "Unlock actionable insights with our structured, evidence-based monitoring and evaluation approach."
+        },
+        {
+          "title": "Assessment and Survey",
+          "description": "Experience tailored insights with our human-centric, locally-informed assessments and field surveys."
+        }
+      ]
+    },
+    {
+      "id": "conference-event-organizing",
+      "number": "02",
+      "title": "Conference and Event Organizing",
+      "intro": "Create an engaging event that achieves your goal and leaves a lasting impression among participants. We are experienced in conducting everything from intimate workshops to international-level conferences.",
+      "image": "assets/images/services/service-2.png",
+      "imageAlt": "International conference and event organizing by Precious Island",
+      "items": [
+        {
+          "title": "Conference Organizing",
+          "description": "Trusted by high-profile clients like KEMENPAREKRAF RI and UNDP to deliver engaging, world-class conferences."
+        },
+        {
+          "title": "Workshop Organizing",
+          "description": "Our workshops guarantee engagement, collaboration, and targeted outcomes for every client’s needs, including hybrid setups."
+        },
+        {
+          "title": "Sustainability Field Trip",
+          "description": "Explore sustainability through our eye-opening, community-based tourism field trips—learn through firsthand local experience."
+        },
+        {
+          "title": "Academic Proceeding & Liaison Support",
+          "description": "Facilitating academic proceedings and providing delegates with dedicated liaison services and professional support."
+        }
+      ]
+    },
+    {
+      "id": "training-capacity-building",
+      "number": "03",
+      "title": "Training & Capacity Building",
+      "intro": "We provide training, coaching, and leadership development for youth and professionals to improve the overall strength of your organization. Our programs range from one-on-one mentorship to large workshops for frontline teams through senior management.",
+      "image": "assets/images/services/service-3.png",
+      "imageAlt": "Training, coaching, and capacity building workshops",
+      "items": [
+        {
+          "title": "Teambuilding Activities",
+          "description": "Boost productivity with team-building activities that foster self-discovery, collaboration, and sustainability awareness."
+        },
+        {
+          "title": "Sustainability Coaching",
+          "description": "Empower your team with practical sustainability coaching to drive impactful programs inside your organization."
+        },
+        {
+          "title": "Digital and Financial Literacy",
+          "description": "Build adaptability in the digital era through training on financial goals, social media engagement, web design, and more."
+        },
+        {
+          "title": "Training Module Development",
+          "description": "Developing user-friendly, visually rich training modules through expert collaboration tailored to local learners."
+        }
+      ]
+    },
+    {
+      "id": "other-services",
+      "number": "04",
+      "title": "Other Services",
+      "intro": "Our complementary capabilities include content writing, translation and interpreting services, publishing, branding design, and web and IT support.",
+      "image": "assets/images/services/service-4.png",
+      "imageAlt": "Communications, translation, branding, and IT support services",
+      "items": [
+        {
+          "title": "Web and IT Support",
+          "description": "Offering comprehensive web solutions and IT support, from website creation to remote technical assistance."
+        },
+        {
+          "title": "Design & Branding",
+          "description": "Delivering distinctive design and branding services to elevate your organization’s unique identity."
+        },
+        {
+          "title": "Translation & Interpretation",
+          "description": "Fast document translations and expert English–Bahasa Indonesia interpretation for seamless cross-border communication."
+        },
+        {
+          "title": "Content Writing",
+          "description": "Engaging, sustainability-focused content creation with clear insights for impactful organizational communication."
+        }
+      ]
+    }
+  ]
+}

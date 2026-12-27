@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Portfolio — Precious Island</title>
+  <meta name="description" content="Explore Precious Island’s portfolio of sustainability consulting, international conferences, capacity-building workshops, and environmental resilience projects.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="portfolio">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section id="portfolio-hero" class="page-hero"></section>
+
+    <section class="section" aria-label="Portfolio projects">
+      <div class="container">
+        <div class="filter-bar">
+          <div id="portfolio-filters" class="filter-pills" role="group" aria-label="Filter projects by category"></div>
+          <label class="search-box">
+            <span class="sr-only">Search portfolio projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="M20 20l-3.8-3.8"/></svg>
+            <input id="portfolio-search" type="search" placeholder="Search projects, clients, locations...">
+          </label>
+        </div>
+
+        <p id="portfolio-count" class="portfolio-count" aria-live="polite"></p>
+        <div id="portfolio-grid" class="portfolio-grid"></div>
+      </div>
+    </section>
+
+    <section id="company-profile-slot" class="section section--compact"></section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>

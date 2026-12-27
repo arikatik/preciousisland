@@ -1,0 +1,11 @@
+name: preciousisland
+static_sites:
+  - name: web
+    github:
+      repo: arikatik/preciousisland
+      branch: main
+      deploy_on_push: true
+    source_dir: /
+    output_dir: /
+    index_document: index.html
+    error_document: 404.html
