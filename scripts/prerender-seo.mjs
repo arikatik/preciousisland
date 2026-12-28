@@ -429,16 +429,18 @@ function generateHomePage() {
 
   const partnerTiles = home.partners
     .map(
-      (p) => `<div class="partner-tile">
-          <img src="${esc(p.logo)}" alt="${esc(p.name)}" loading="lazy" width="186" height="94">
+      (p) => `<div class="partner-tile" tabindex="0" title="${esc(p.name)}">
+          <img src="${esc(p.logo)}" alt="${esc(p.name)}" width="184" height="88">
+          <span class="partner-tile__label">${esc(p.name)}</span>
         </div>`
     )
     .join('');
 
   const partnerTilesDecorative = home.partners
     .map(
-      (p) => `<div class="partner-tile">
-          <img src="${esc(p.logo)}" alt="" loading="lazy" width="186" height="94">
+      (p) => `<div class="partner-tile" title="${esc(p.name)}">
+          <img src="${esc(p.logo)}" alt="" width="184" height="88">
+          <span class="partner-tile__label" aria-hidden="true">${esc(p.name)}</span>
         </div>`
     )
     .join('');

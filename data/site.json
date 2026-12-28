@@ -85,24 +85,30 @@
       },
       "highlights": [
         { "value": "2019", "label": "Established in Bali" },
-        { "value": "12+", "label": "UN, Ministry & NGO Partners" },
+        { "value": "18+", "label": "UN, Ministry, NGO & Corporate Partners" },
         { "value": "20+", "label": "Countries Convened & Supported" }
       ]
     },
     "partnersHeading": "Trusted by Leading National & International Organizations",
     "partners": [
-      { "name": "Kemenparekraf RI — Ministry of Tourism and Creative Economy", "logo": "assets/images/partners/partner-1.png" },
-      { "name": "BAPPENAS RI — Ministry of National Development Planning", "logo": "assets/images/partners/partner-2.png" },
-      { "name": "UNDP & International Development Partner", "logo": "assets/images/partners/partner-3.png" },
-      { "name": "AIS Forum — Archipelagic and Island States Forum", "logo": "assets/images/partners/partner-4.png" },
-      { "name": "Swisscontact", "logo": "assets/images/partners/partner-5.png" },
-      { "name": "SUSTOUR Indonesia", "logo": "assets/images/partners/partner-6.png" },
-      { "name": "Conservation International", "logo": "assets/images/partners/partner-7.png" },
-      { "name": "USAID Development Partner", "logo": "assets/images/partners/partner-8.png" },
-      { "name": "CTI-CFF — Coral Triangle Initiative", "logo": "assets/images/partners/partner-9.png" },
-      { "name": "Pacific Forum", "logo": "assets/images/partners/partner-10.png" },
-      { "name": "Konservasi Indonesia & Coastal Resilience Partner", "logo": "assets/images/partners/partner-11.png" },
-      { "name": "Hospitality & Corporate Sustainability Partner", "logo": "assets/images/partners/partner-12.png" }
+      { "name": "Kemenparekraf RI", "logo": "assets/images/partners/partner-1.png" },
+      { "name": "Kementerian PPN / Bappenas", "logo": "assets/images/partners/partner-2.png" },
+      { "name": "Swisscontact", "logo": "assets/images/partners/partner-3.png" },
+      { "name": "SUSTOUR", "logo": "assets/images/partners/partner-4.png" },
+      { "name": "Conservation International", "logo": "assets/images/partners/partner-5.png" },
+      { "name": "UNDP", "logo": "assets/images/partners/partner-6.png" },
+      { "name": "Archipelagic & Island States (AIS) Forum", "logo": "assets/images/partners/partner-7.png" },
+      { "name": "USAID", "logo": "assets/images/partners/partner-8.png" },
+      { "name": "Coral Triangle Initiative (CTI-CFF)", "logo": "assets/images/partners/partner-9.png" },
+      { "name": "Ramada by Wyndham Bali Sunset Road Kuta", "logo": "assets/images/partners/partner-10.png" },
+      { "name": "Swiss-Belresort Watu Jimbar", "logo": "assets/images/partners/partner-11.png" },
+      { "name": "Prama Sanur Beach Bali", "logo": "assets/images/partners/partner-12.png" },
+      { "name": "Pacific Forum", "logo": "assets/images/partners/pacific-forum.png" },
+      { "name": "Yayasan Konservasi Indonesia", "logo": "assets/images/partners/yayasan-konservasi-indonesia.png" },
+      { "name": "Landell Mills", "logo": "assets/images/partners/landell-mills.png" },
+      { "name": "Asian Development Bank (ADB)", "logo": "assets/images/partners/adb.png" },
+      { "name": "MARS Inc.", "logo": "assets/images/partners/mars-inc.png" },
+      { "name": "The University of Queensland", "logo": "assets/images/partners/queensland-university.png" }
     ],
     "about": {
       "eyebrow": "Who We Are",
