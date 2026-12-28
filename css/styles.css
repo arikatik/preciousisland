@@ -754,61 +754,152 @@ ul, ol {
 }
 
 /* ==========================================================================
-   Partners Strip
+   Partners Strip — Large Full-Color Automatic Sliding Carousel
    ========================================================================== */
 .partners-section {
-  padding-block: clamp(2.5rem, 4.5vw, 3.75rem);
+  padding-block: clamp(2.75rem, 5vw, 4rem);
   border-bottom: 1px solid var(--color-border);
   background-color: var(--color-bg);
+  overflow: hidden;
+}
+
+.partners-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1.75rem;
 }
 
 .partners-label {
-  text-align: center;
   font-family: var(--font-display);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--color-muted);
-  margin-bottom: 1.75rem;
+  margin: 0;
 }
 
-.partners-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
-  gap: 1rem;
+.carousel-toggle {
+  display: inline-flex;
   align-items: center;
+  gap: 0.4rem;
+  padding: 0.38rem 0.8rem;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.carousel-toggle:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: #ffffff;
+}
+
+.partners-marquee {
+  position: relative;
+  overflow: hidden;
+  padding-block: 0.35rem;
+  mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+}
+
+.partners-marquee-inner {
+  display: flex;
+  width: max-content;
+}
+
+.partners-track {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding-inline-end: 1.25rem;
+  flex-shrink: 0;
+}
+
+@keyframes partners-marquee-slide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .partners-marquee-inner {
+    animation: partners-marquee-slide 38s linear infinite;
+  }
+
+  .partners-marquee:hover .partners-marquee-inner,
+  .partners-marquee:focus-within .partners-marquee-inner,
+  .partners-marquee.is-paused .partners-marquee-inner {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partners-marquee {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .partners-track[aria-hidden="true"] {
+    display: none;
+  }
+
+  .carousel-toggle {
+    display: none;
+  }
 }
 
 .partner-tile {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 92px;
-  padding: 0.85rem 1rem;
-  background: var(--color-surface);
+  width: 224px;
+  height: 128px;
+  padding: 1rem 1.35rem;
+  flex-shrink: 0;
+  background: #ffffff;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s var(--ease-out);
 }
 
 .partner-tile:hover {
-  background: #ffffff;
-  border-color: var(--color-border-strong);
-  box-shadow: var(--shadow-xs);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .partner-tile:hover {
+    transform: translateY(-2px);
+  }
 }
 
 .partner-tile img {
-  max-height: 62px;
-  max-width: 140px;
+  max-height: 94px;
+  max-width: 186px;
   width: auto;
+  height: auto;
   object-fit: contain;
-  filter: grayscale(100%) opacity(0.82);
-  transition: filter 0.25s ease;
+  opacity: 0.96;
+  transition: opacity 0.2s ease;
 }
 
 .partner-tile:hover img {
-  filter: grayscale(0%) opacity(1);
+  opacity: 1;
 }
 
 /* ==========================================================================

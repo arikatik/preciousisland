@@ -430,7 +430,15 @@ function generateHomePage() {
   const partnerTiles = home.partners
     .map(
       (p) => `<div class="partner-tile">
-          <img src="${esc(p.logo)}" alt="${esc(p.name)}" loading="lazy" width="120" height="48">
+          <img src="${esc(p.logo)}" alt="${esc(p.name)}" loading="lazy" width="186" height="94">
+        </div>`
+    )
+    .join('');
+
+  const partnerTilesDecorative = home.partners
+    .map(
+      (p) => `<div class="partner-tile">
+          <img src="${esc(p.logo)}" alt="" loading="lazy" width="186" height="94">
         </div>`
     )
     .join('');
@@ -496,8 +504,18 @@ function generateHomePage() {
 
     <section id="home-partners" class="partners-section" aria-label="Trusted partner organizations">
       <div class="container">
-        <p class="partners-label">${esc(home.partnersHeading)}</p>
-        <div class="partners-grid">${partnerTiles}</div>
+        <div class="partners-header">
+          <p class="partners-label">${esc(home.partnersHeading)}</p>
+          <button id="partners-carousel-toggle" class="carousel-toggle" type="button" aria-controls="partners-marquee">
+            Pause sliding
+          </button>
+        </div>
+      </div>
+      <div id="partners-marquee" class="partners-marquee" role="region" aria-label="Partner and client logos carousel">
+        <div class="partners-marquee-inner">
+          <div class="partners-track">${partnerTiles}</div>
+          <div class="partners-track" aria-hidden="true">${partnerTilesDecorative}</div>
+        </div>
       </div>
     </section>
 
@@ -525,10 +543,16 @@ function generateHomePage() {
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Specialized Solutions · 2027 Ready</span>
-          <h2 class="section-title">Dedicated Local Expertise for National, Regional &amp; Overseas Programs</h2>
-          <p class="section-lead">Whether you need a travel-ready Indonesian ↔ English interpreter or a registered Bali-based local implementation partner in Indonesia, we mobilize quickly with institutional rigor.</p>
+          <h2 class="section-title">Your Supporting System for National, Regional &amp; Overseas Programs</h2>
+          <p class="section-lead">We stand behind our partners at every step on the ground—handling local implementation, bilingual interpreting, event delivery, and project IT infrastructure so your team can focus on what matters most.</p>
         </div>
         <div class="specialty-grid">
+          <article class="specialty-card">
+            <div class="tag-row"><span class="badge">National, Regional &amp; Donor Programs</span></div>
+            <h3>Bali-Based Consultant &amp; Local Implementation Partner in Indonesia</h3>
+            <p>More than an advisor—Precious Island acts as your trusted supporting system at every step on the ground, handling planning, stakeholder liaison, field surveys, M&amp;E, and local administration so you can stay focused on what matters and achieve greater goals.</p>
+            <a class="text-link" href="local-partner-indonesia.html">Explore Local Partner Solutions ${ICONS.arrowRight}</a>
+          </article>
           <article class="specialty-card">
             <div class="tag-row"><span class="badge badge--teal">Bali, Indonesia &amp; Overseas Travel</span></div>
             <h3>Bahasa Indonesia ↔ English Interpreter Who Can Travel</h3>
@@ -536,10 +560,16 @@ function generateHomePage() {
             <a class="text-link" href="interpreter-bali-indonesia.html">Explore Interpreting Services ${ICONS.arrowRight}</a>
           </article>
           <article class="specialty-card">
-            <div class="tag-row"><span class="badge">National, Regional &amp; Donor Programs</span></div>
-            <h3>Bali-Based Consultant &amp; Local Implementation Partner in Indonesia</h3>
-            <p>Turnkey local program delivery, M&amp;E surveys, ministry and community liaison, vocational coaching, and conference management for UN agencies, multilateral donors, NGOs, and corporate ESG programs in Indonesia.</p>
-            <a class="text-link" href="local-partner-indonesia.html">Explore Local Partner Solutions ${ICONS.arrowRight}</a>
+            <div class="tag-row"><span class="badge">Workshops, Training &amp; Conferences</span></div>
+            <h3>Event Organizing — Workshops, Training &amp; Conferences</h3>
+            <p>End-to-end execution for interactive workshops, multi-day training and capacity-building programs, stakeholder FGDs, and international conferences—including logistics, academic proceedings, and delegate liaison.</p>
+            <a class="text-link" href="services.html#conference-event-organizing">Explore Event &amp; Training Services ${ICONS.arrowRight}</a>
+          </article>
+          <article class="specialty-card">
+            <div class="tag-row"><span class="badge badge--teal">Websites, Field Apps &amp; Cloud</span></div>
+            <h3>Project IT Infrastructure &amp; Digital Services</h3>
+            <p>Practical IT deployment to support live programs—including project websites, rapid custom web apps built from field feedback (such as our Taiwan Wi-Fi credential distribution app), cloud backups, social media management, and technical support.</p>
+            <a class="text-link" href="services.html#other-services">Explore IT &amp; Digital Services ${ICONS.arrowRight}</a>
           </article>
         </div>
       </div>

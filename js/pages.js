@@ -409,12 +409,24 @@ function hydrateContactForm(site) {
   });
 }
 
+function hydratePartnersCarousel() {
+  const marquee = document.getElementById('partners-marquee');
+  const toggleBtn = document.getElementById('partners-carousel-toggle');
+  if (!marquee || !toggleBtn) return;
+
+  toggleBtn.addEventListener('click', () => {
+    const paused = marquee.classList.toggle('is-paused');
+    toggleBtn.textContent = paused ? 'Play sliding' : 'Pause sliding';
+  });
+}
+
 async function boot() {
   const page = document.body.dataset.page || 'home';
   try {
     const site = await initShell(page);
 
     if (page === 'home') {
+      hydratePartnersCarousel();
       const events = await loadJSON('data/events.json');
       hydrateHomeEvents(events);
     } else if (page === 'portfolio') {
