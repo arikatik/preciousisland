@@ -1,0 +1,227 @@
+{
+  "siteUrl": "https://preciousisland.id",
+  "organization": {
+    "name": "Precious Island",
+    "legalName": "CV Mulya Dwipa",
+    "alternateNames": [
+      "Precious Island Bali",
+      "Precious Island Indonesia",
+      "CV Mulya Dwipa"
+    ],
+    "foundingDate": "2019",
+    "description": "Bali-based sustainability consulting firm, travel-ready Bahasa Indonesia to English interpreting team, and local implementation partner in Indonesia for national, regional, and overseas development, environmental, and corporate programs.",
+    "address": {
+      "streetAddress": "Jl. Karang Mas",
+      "addressLocality": "Jimbaran",
+      "addressRegion": "Bali",
+      "postalCode": "80361",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "latitude": -8.7897,
+      "longitude": 115.1628
+    },
+    "email": "hello@preciousisland.id",
+    "telephone": "+6287789789747",
+    "whatsapp": "https://wa.me/6287789789747",
+    "languages": ["Indonesian (Bahasa Indonesia)", "English"],
+    "areasServed": [
+      "Bali, Indonesia",
+      "Indonesia (Nationwide — Java, Bali, Lombok, Flores, NTT, NTB, Sumatra, Kalimantan, Sulawesi, Maluku, Papua)",
+      "Southeast Asia & ASEAN",
+      "Pacific Islands (Marshall Islands, Fiji, American Samoa)",
+      "East Asia (Taiwan) & International Travel Missions"
+    ],
+    "pastInstitutionalPartners": [
+      "UNDP (United Nations Development Programme)",
+      "AIS Forum (Archipelagic and Island States Forum)",
+      "Conservation International",
+      "The Nature Conservancy",
+      "Ocean Outcomes",
+      "Humanity Research Consultancy",
+      "Asian Development Bank (ADB) / Konservasi Indonesia / Landell Mills",
+      "Swisscontact / SUSTOUR",
+      "USAID",
+      "Kemenparekraf RI (Ministry of Tourism and Creative Economy of Indonesia)",
+      "BAPPENAS RI (Ministry of National Development Planning of Indonesia)",
+      "CTI-CFF (Coral Triangle Initiative)",
+      "Pacific Forum",
+      "Tri Hita Karana Foundation",
+      "Prama Sanur Beach Bali"
+    ],
+    "knowsAbout": [
+      "Bahasa Indonesia to English Interpreting",
+      "Travel-Ready Field Interpreting (Indonesia, Pacific & Overseas)",
+      "Simultaneous and Consecutive Interpreting",
+      "Rapporteur Services and Technical Notetaking",
+      "Bali-Based Sustainability Consulting",
+      "Local Implementation Partner in Indonesia",
+      "International NGO and Donor Program Implementation",
+      "Marine Conservation and Blue Economy",
+      "Coastal Resilience and Coral Reef Risk Financing",
+      "Migrant Fisher Welfare and Grievance Mechanism Engagement",
+      "Sustainable Tourism and Hospitality ESG",
+      "Monitoring and Evaluation (M&E) and Baseline Field Surveys",
+      "International Conference and Stakeholder FGD Management",
+      "Vocational Education and Capacity Building",
+      "Cross-Cultural HR Consulting and Gen Z Workforce Research"
+    ]
+  },
+  "homeFaqs": [
+    {
+      "question": "Can Precious Island provide a Bahasa Indonesia to English interpreter who can travel domestically or internationally?",
+      "answer": "Yes. Precious Island provides specialized Indonesian ↔ English consecutive and simultaneous interpreters who travel across Bali, nationwide in Indonesia, and internationally for field engagements, ports, workshops, and conferences. For example, our team supports Conservation International, The Nature Conservancy, Ocean Outcomes, and Humanity Research Consultancy across the Marshall Islands, Taiwan, American Samoa, and Fiji, as well as ADB-backed environmental stakeholder FGDs in Bali."
+    },
+    {
+      "question": "How can international NGOs, UN agencies, or overseas organizations work with Precious Island as a local implementation partner in Bali or Indonesia?",
+      "answer": "Operating as CV Mulya Dwipa in Jimbaran, Bali since 2019, Precious Island serves as a turnkey local implementation partner in Indonesia. We handle project planning, budgeting, local expert mobilization, ministry and community liaison, baseline surveys, monitoring and evaluation (M&E), bilingual facilitation, and administrative execution for national, regional, and overseas-funded programs."
+    },
+    {
+      "question": "What types of 2027 national, regional, and international programs does Precious Island support?",
+      "answer": "For 2027 and beyond, Precious Island is positioned to support marine conservation and blue economy initiatives, fisheries labor welfare and electronic monitoring programs, coastal resilience and climate adaptation projects, sustainable tourism and vocational coaching, hospitality HR and Gen Z workforce studies, and international multilateral conferences or stakeholder FGDs across Bali, Eastern Indonesia (Flores, Lombok, NTT/NTB), and the wider Asia-Pacific."
+    },
+    {
+      "question": "Does Precious Island also offer professional notetaking, rapporteur services, and technical document translation?",
+      "answer": "Yes. Alongside live Indonesian ↔ English interpreting, we deliver bilingual rapporteur services, workshop summary reports, transcription, and accurate English–Bahasa Indonesia translation for technical documents, crew agreements, training modules, and policy briefs."
+    }
+  ],
+  "interpreterPage": {
+    "slug": "interpreter-bali-indonesia.html",
+    "metaTitle": "Bahasa Indonesia to English Interpreter (Bali, Indonesia & Travel-Ready) — Precious Island",
+    "metaDescription": "Hire a travel-ready Bahasa Indonesia ↔ English interpreter based in Bali, Indonesia. Experienced in international field missions (Pacific, Asia, nationwide Indonesia), UN/ADB stakeholder FGDs, marine conservation, rapporteur notetaking, and technical translation.",
+    "eyebrow": "Travel-Ready Bilingual Interpreting · Bali, Indonesia & Overseas",
+    "heading": "Bahasa Indonesia ↔ English Interpreter Who Can Travel",
+    "lead": "Specialized Indonesian–English interpreting, bilingual facilitation, rapporteur notetaking, and document translation—based in Bali and ready to travel across Indonesia, ASEAN, the Pacific, and overseas field sites.",
+    "heroImage": "assets/images/portfolio/emc4c-migrant-fishers.jpg",
+    "heroImageAlt": "Precious Island Indonesian to English interpreter facilitating field engagement with crews and international partners",
+    "overviewHeading": "Clear Cross-Cultural Communication — On-Site, Offshore & Worldwide",
+    "overviewParagraphs": [
+      "International organizations, research consortia, NGOs, and corporate teams working with Indonesian stakeholders need more than literal word-for-word translation. They need culturally fluent, domain-literate Bahasa Indonesia ↔ English interpreters who understand environmental science, development policy, fisheries labor rights, hospitality, and community engagement—and who can travel wherever the mission goes.",
+      "Based in Bali (CV Mulya Dwipa), Precious Island deploys travel-ready Indonesian–English interpreters for multi-stakeholder Focus Group Discussions (FGDs), international conferences, remote rural assessments, port visits, and overseas field assignments across the Asia-Pacific."
+    ],
+    "capabilities": [
+      {
+        "title": "Travel-Ready Field & Overseas Interpreting",
+        "description": "Ready for domestic travel across Indonesia (Bali, Jakarta, Flores, Lombok, Eastern Indonesia) and international deployments including the Marshall Islands, Fiji, Taiwan, American Samoa, and ASEAN."
+      },
+      {
+        "title": "Simultaneous & Consecutive Interpreting",
+        "description": "Real-time Indonesian ↔ English interpreting for high-level UN/ministry conferences, technical advisory panels, stakeholder FGDs, Q&A sessions, and confidential one-on-one interviews."
+      },
+      {
+        "title": "Rapporteur, Notetaking & Workshop Summaries",
+        "description": "Structured bilingual minute-taking, action-item tracking, and publication-ready Workshop Summary reports for donor-funded projects (such as ADB technical assistance)."
+      },
+      {
+        "title": "Technical Translation & Remote Crew Support",
+        "description": "Context-accurate English ↔ Bahasa Indonesia translation of SOPs, agreements, survey instruments, and training modules—plus ongoing remote bilingual facilitation and troubleshooting."
+      }
+    ],
+    "sectors": [
+      "Marine Conservation, Fisheries & Blue Economy",
+      "Migrant Worker Welfare & Grievance Mechanisms",
+      "Climate Resilience, Coastal Ecosystems & Risk Financing",
+      "Multilateral Development Banks (ADB, UN / UNDP) & Donor FGDs",
+      "Sustainable Tourism, Hospitality & Vocational Education",
+      "Corporate ESG, Supply Chain Audits & Cross-Cultural HR"
+    ],
+    "proofSlugs": [
+      "emc4c-migrant-fishers",
+      "interpreting-fgd-konservasi-indonesia",
+      "ais-forum-rd-conference-2023"
+    ],
+    "faqs": [
+      {
+        "question": "Can your Bahasa Indonesia to English interpreter travel outside Bali or internationally?",
+        "answer": "Yes. While our team is based in Bali, we regularly travel across Indonesia and overseas for field missions, port engagements, workshops, and international conferences—including deployments to the Marshall Islands, Taiwan, American Samoa, and Fiji."
+      },
+      {
+        "question": "What domains do your Indonesian–English interpreters specialize in?",
+        "answer": "Our interpreters specialize in sustainability, marine conservation, fisheries and labor rights, coastal resilience, coral reef risk financing, sustainable tourism, education, HR, and public-policy dialogues involving ministries, NGOs, scientists, and local communities."
+      },
+      {
+        "question": "Can you combine interpreting with professional notetaking and a written workshop summary?",
+        "answer": "Yes. Many institutional clients book our combined Bilingual Interpreting + Rapporteur package so every presentation, breakout discussion, stakeholder input, and action item is accurately documented in English and/or Bahasa Indonesia."
+      },
+      {
+        "question": "Do you support hybrid or remote Indonesian–English interpreting as well?",
+        "answer": "Yes. We provide remote Zoom/Teams interpreting, remote crew and community facilitation, and bilingual WhatsApp/committee liaison for ongoing multi-country programs."
+      }
+    ]
+  },
+  "localPartnerPage": {
+    "slug": "local-partner-indonesia.html",
+    "metaTitle": "Bali-Based Sustainability Consultant & Local Implementation Partner in Indonesia — Precious Island",
+    "metaDescription": "Looking for a Bali-based consultant or local implementation partner in Indonesia for 2027 national, regional, or overseas programs? Precious Island (CV Mulya Dwipa) delivers field implementation, M&E, stakeholder liaison, capacity building, and event management.",
+    "eyebrow": "Bali-Based Consultancy · Local Implementation Partner in Indonesia",
+    "heading": "Your Bali-Based Consultant & Local Implementation Partner in Indonesia",
+    "lead": "Trusted by UN agencies, multilateral donors, international NGOs, ministries, and private partners since 2019 to plan, manage, and implement sustainability, research, and capacity-building programs across Bali, Indonesia, and the Asia-Pacific.",
+    "heroImage": "assets/images/about/team-activity.jpg",
+    "heroImageAlt": "Precious Island Bali-based consulting team facilitating local implementation with stakeholders in Indonesia",
+    "overviewHeading": "Built for National, Regional & Overseas Programs Entering Indonesia in 2027",
+    "overviewParagraphs": [
+      "Delivering an international or regional program in Indonesia requires deep local context, trusted community and institutional relationships, bilingual execution, and reliable on-the-ground administration. Flying in external consultants alone often leads to slow stakeholder buy-in and logistical friction.",
+      "Precious Island (registered Indonesian legal entity CV Mulya Dwipa, based in Jimbaran, Bali) bridges international standards with local Indonesian execution. Whether your organization is a UN agency, multilateral development bank, international NGO, overseas university, foundation, or corporate sustainability team planning 2027 initiatives, we act as your agile local delivery partner."
+    ],
+    "pillars": [
+      {
+        "title": "Turnkey Field Implementation & Local Administration",
+        "description": "End-to-end project planning, local budgeting, vendor coordination, risk management, compliance-ready reporting, and mobilization of vetted Indonesian domain experts."
+      },
+      {
+        "title": "Stakeholder Liaison & Bilingual Facilitation",
+        "description": "Seamless coordination across Indonesian ministries (Kemenparekraf, BAPPENAS, MMAF), provincial/local governments, vocational schools, civil society, and grassroots communities."
+      },
+      {
+        "title": "Baseline Assessments, Surveys & M&E Frameworks",
+        "description": "Human-centric, culturally adapted qualitative and quantitative field surveys, organizational assessments, and evidence-based Monitoring & Evaluation."
+      },
+      {
+        "title": "Training, Coaching & International Conference Delivery",
+        "description": "Custom Bahasa/English training modules, multi-month post-workshop coaching, delegate liaison, academic proceedings, and full-cycle conference execution in Bali and beyond."
+      }
+    ],
+    "trends2027": [
+      {
+        "title": "Marine Conservation, Blue Economy & Fisheries Welfare",
+        "description": "Supporting international ocean consortia on electronic monitoring, crew connectivity, grievance mechanisms, coral reef restoration, and coastal insurance dialogues."
+      },
+      {
+        "title": "Sustainable Tourism & Green Vocational Workforce",
+        "description": "Helping hospitality operators, destinations, and vocational schools in Bali, Flores, Lombok, and Eastern Indonesia adopt waste reduction, composting, and Gen Z workforce resilience."
+      },
+      {
+        "title": "Regional & Overseas Donor Technical Assistance",
+        "description": "Serving as the Indonesia local partner for consortia funded by UN agencies, ADB, bilateral aid agencies, and international foundations requiring rapid local deployment."
+      },
+      {
+        "title": "High-Impact International Conferences & Stakeholder FGDs",
+        "description": "Delivering multi-country research conferences, policy dialogues, and hybrid workshops in Bali with delegate liaison, interpreting, and rapporteur documentation."
+      }
+    ],
+    "proofSlugs": [
+      "swisscontact-sustour-flores",
+      "ais-forum-rd-conference-2023",
+      "emc4c-migrant-fishers",
+      "prama-sanur-beach-bali"
+    ],
+    "faqs": [
+      {
+        "question": "Is Precious Island a legally registered entity in Indonesia that international organizations can contract?",
+        "answer": "Yes. Precious Island operates as CV Mulya Dwipa, a registered Indonesian firm headquartered in Jimbaran, Bali since 2019, with an established track record contracting with international NGOs, UN-linked initiatives, donor consortia, and corporate partners."
+      },
+      {
+        "question": "Do you only work in Bali, or can you implement programs across other Indonesian islands?",
+        "answer": "While we are based in Bali, we deliver programs across Indonesia—including Labuan Bajo and Ruteng in Flores (NTT), Denpasar and Nusa Penida (Bali), and nationwide virtual/hybrid networks across Indonesian provinces—as well as overseas Asia-Pacific field missions."
+      },
+      {
+        "question": "Can Precious Island join an international bid or consortium for a 2027 Indonesia program?",
+        "answer": "Yes. We regularly partner with international lead consultancies, NGOs, and research institutions (such as Landell Mills, Swisscontact, and Conservation International) as the local Indonesian implementation, facilitation, or interpreting partner."
+      },
+      {
+        "question": "How quickly can we scope a project or request a company profile?",
+        "answer": "You can download our latest Company Profile PDF directly from this website or contact our Bali team via WhatsApp (+62 87 789 789 747) or hello@preciousisland.id to schedule a scoping call."
+      }
+    ]
+  }
+}

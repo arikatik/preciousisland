@@ -12,24 +12,32 @@ Built with **pure HTML, CSS, vanilla ES-module JavaScript, and JSON data**—no 
 ├── about.html                 # About Us
 ├── services.html              # Services
 ├── portfolio.html             # Filterable & searchable Project Portfolio
-├── project.html               # Dynamic Case Study page (?slug=<slug>)
+├── projects/<slug>.html       # Static SEO-indexed Case Study pages (auto-generated)
+├── interpreter-bali-indonesia.html  # Travel-ready Indonesian ↔ English Interpreter landing page
+├── local-partner-indonesia.html     # Bali-based Consultant & 2027 Local Partner landing page
 ├── events.html                # Ongoing & Past Events (auto-shown on homepage only while active)
 ├── contact.html               # Contact Us & Map
 ├── 404.html                   # Static 404 page
+├── robots.txt                 # Search engine & AI crawler allowlist
+├── sitemap.xml                # Full XML sitemap (pages + static case studies)
+├── llms.txt / llms-full.txt   # AI-agent discovery summaries (llmstxt.org format)
+├── ai-profile.json            # Machine-readable capability dossier for AI agents
 ├── css/styles.css             # Responsive editorial design system
 ├── js/
-│   ├── app.js                 # Shared JSON loader, header, mobile drawer, footer
-│   └── pages.js               # Page-specific JSON renderers
+│   ├── app.js                 # Shared progressive hydration, header, mobile drawer, footer
+│   └── pages.js               # Interactive filters, Bali-date Events check & WhatsApp forms
 ├── data/
 │   ├── site.json              # Brand, nav, contact, homepage & about copy
 │   ├── services.json          # 4 service categories & 16 services
 │   ├── portfolio.json         # All portfolio items (single source of truth)
-│   └── events.json            # Events with ISO endDate (homepage highlights only non-expired events)
+│   ├── events.json            # Events with ISO endDate (homepage highlights only non-expired events)
+│   └── seo.json               # Schema.org metadata, FAQs & specialty landing pages
 ├── assets/
 │   ├── images/                # Local self-contained brand, partner & portfolio images
 │   └── docs/                  # Official Company Profile PDF
 ├── scripts/
-│   ├── validate-data.mjs      # Validates JSON schemas & verifies all asset paths exist
+│   ├── prerender-seo.mjs      # Pre-renders HTML, JSON-LD, static project pages, sitemap & llms.txt
+│   ├── validate-data.mjs      # Validates JSON schemas, SEO outputs & asset paths
 │   └── add-portfolio.mjs      # CLI helper to add a portfolio item & copy its image
 ├── .do/app.yaml               # DigitalOcean App Platform Static Site spec
 ├── PORTFOLIO_PROTOCOL.md      # Repeatable workflow for adding new portfolio items
@@ -45,14 +53,17 @@ Built with **pure HTML, CSS, vanilla ES-module JavaScript, and JSON data**—no 
 5. Set **Index Document** to `index.html` and **Error Document** to `404.html`.
 6. Deploy—and later attach `preciousisland.id` under **Settings → Domains**.
 
-## Updating the Portfolio
+## Updating the Portfolio or Site Content
 
 See [`PORTFOLIO_PROTOCOL.md`](./PORTFOLIO_PROTOCOL.md) for the exact step-by-step protocol and prompt template for adding new portfolio items with uploaded images.
 
-## Local Preview & Validation
+## Local Pre-Render, Preview & Validation
 
 ```bash
-# Validate all JSON data files and verify every asset path exists
+# Regenerate pre-rendered HTML, static case study pages, sitemap.xml, llms.txt & ai-profile.json
+node scripts/prerender-seo.mjs
+
+# Validate all JSON data files, SEO outputs, and asset paths
 node scripts/validate-data.mjs
 
 # Preview locally

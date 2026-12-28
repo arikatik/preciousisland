@@ -6,8 +6,10 @@
   - `data/services.json` — full services directory
   - `data/portfolio.json` — all portfolio items (rendered on `index.html`, `portfolio.html`, and `project.html?slug=<slug>`)
   - `data/events.json` — public events with ISO `endDate` (`YYYY-MM-DD`); the homepage `#home-events` section stays hidden unless at least one event has `endDate >= today` (Bali WITA)
+  - `data/seo.json` — Schema.org metadata, FAQs, and dedicated SEO/AI landing page copy (`interpreter-bali-indonesia.html`, `local-partner-indonesia.html`)
+- **Pre-rendering & SEO/AI Discovery:** After ANY edit to `data/*.json`, ALWAYS run `node scripts/prerender-seo.mjs` followed by `node scripts/validate-data.mjs` so pre-rendered HTML pages, `projects/<slug>.html`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, and `ai-profile.json` stay 100% synced.
 - **Adding or updating portfolio items:** Always follow [`PORTFOLIO_PROTOCOL.md`](./PORTFOLIO_PROTOCOL.md) strictly:
   1. Copy uploaded image(s) to `assets/images/portfolio/<slug>.<ext>`.
   2. Prepend/update the item in `data/portfolio.json` and update `meta.lastUpdated`.
-  3. Run `node scripts/validate-data.mjs` and confirm it passes with zero errors.
-  4. Commit and push to `main` so DigitalOcean auto-deploys.
+  3. Run `node scripts/prerender-seo.mjs && node scripts/validate-data.mjs` and confirm zero errors.
+  4. Commit and push to `main` so DigitalOcean / GitHub Pages auto-deploys.

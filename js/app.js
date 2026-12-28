@@ -1,18 +1,24 @@
 /**
  * Precious Island — Core Shared Runtime
- * Loads JSON content, renders global header/drawer/footer, and provides safe DOM helpers.
+ * Supports both pre-rendered static HTML hydration and dynamic JSON rendering,
+ * including nested pages under projects/ via data-base="../".
  */
 
 const cache = new Map();
 
+export function getBasePath() {
+  return document.body?.dataset?.base || '';
+}
+
 export async function loadJSON(path) {
-  if (cache.has(path)) return cache.get(path);
-  const res = await fetch(path, { headers: { Accept: 'application/json' } });
+  const fullPath = path.startsWith('http') || path.startsWith('/') ? path : `${getBasePath()}${path}`;
+  if (cache.has(fullPath)) return cache.get(fullPath);
+  const res = await fetch(fullPath, { headers: { Accept: 'application/json' } });
   if (!res.ok) {
-    throw new Error(`Failed to load ${path} (${res.status})`);
+    throw new Error(`Failed to load ${fullPath} (${res.status})`);
   }
   const data = await res.json();
-  cache.set(path, data);
+  cache.set(fullPath, data);
   return data;
 }
 
@@ -42,43 +48,47 @@ export const ICONS = {
 };
 
 export function renderHeader(site, activePageId) {
+  const base = getBasePath();
   const headerSlot = document.getElementById('site-header');
   if (!headerSlot) return;
 
   const navItems = site.navigation
     .map((item) => {
       const current = item.id === activePageId ? ' aria-current="page"' : '';
-      return `<li><a class="site-nav__link" href="${esc(item.href)}"${current}>${esc(item.label)}</a></li>`;
+      return `<li><a class="site-nav__link" href="${esc(base + item.href)}"${current}>${esc(item.label)}</a></li>`;
     })
     .join('');
 
   const drawerItems = site.navigation
     .map((item) => {
       const current = item.id === activePageId ? ' aria-current="page"' : '';
-      return `<li><a href="${esc(item.href)}"${current}>${esc(item.label)}</a></li>`;
+      return `<li><a href="${esc(base + item.href)}"${current}>${esc(item.label)}</a></li>`;
     })
     .join('');
 
-  headerSlot.className = 'site-header';
-  headerSlot.innerHTML = `
-    <div class="container site-header__inner">
-      <a class="brand-link" href="index.html" aria-label="${esc(site.brand.name)} — Home">
-        <img src="${esc(site.brand.logoDefault)}" alt="${esc(site.brand.name)}" width="160" height="40">
-      </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <ul class="site-nav__list">${navItems}</ul>
-      </nav>
-      <a class="btn btn--primary header-cta" href="${esc(site.contact.whatsappUrl)}" target="_blank" rel="noopener noreferrer">
-        Partner with Us
-      </a>
-      <button id="drawer-open" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
-        ${ICONS.menu}
-      </button>
-    </div>
-  `;
+  if (!headerSlot.innerHTML.trim()) {
+    headerSlot.className = 'site-header';
+    headerSlot.innerHTML = `
+      <div class="container site-header__inner">
+        <a class="brand-link" href="${esc(base)}index.html" aria-label="${esc(site.brand.name)} — Home">
+          <img src="${esc(base + site.brand.logoDefault)}" alt="${esc(site.brand.name)}" width="160" height="40">
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul class="site-nav__list">${navItems}</ul>
+        </nav>
+        <a class="btn btn--primary header-cta" href="${esc(site.contact.whatsappUrl)}" target="_blank" rel="noopener noreferrer">
+          Partner with Us
+        </a>
+        <button id="drawer-open" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          ${ICONS.menu}
+        </button>
+      </div>
+    `;
+  }
 
-  if (!document.getElementById('mobile-drawer')) {
-    const dialog = document.createElement('dialog');
+  let dialog = document.getElementById('mobile-drawer');
+  if (!dialog) {
+    dialog = document.createElement('dialog');
     dialog.id = 'mobile-drawer';
     dialog.className = 'Drawer';
     dialog.setAttribute('aria-label', 'Mobile navigation');
@@ -86,8 +96,8 @@ export function renderHeader(site, activePageId) {
       <div class="Drawer-scroller">
         <div class="Drawer-sheet">
           <div class="Drawer-header">
-            <a class="brand-link" href="index.html">
-              <img src="${esc(site.brand.logoDefault)}" alt="${esc(site.brand.name)}" width="136" height="34">
+            <a class="brand-link" href="${esc(base)}index.html">
+              <img src="${esc(base + site.brand.logoDefault)}" alt="${esc(site.brand.name)}" width="136" height="34">
             </a>
             <button id="drawer-close" class="Drawer-close" type="button" aria-label="Close menu" autofocus>
               ${ICONS.close}
@@ -105,16 +115,18 @@ export function renderHeader(site, activePageId) {
       </div>
     `;
     document.body.appendChild(dialog);
-    initDrawer(dialog);
   }
+  initDrawer(dialog);
 }
 
 function initDrawer(drawer) {
+  if (drawer.dataset.initialized === 'true') return;
   const openBtn = document.getElementById('drawer-open');
   const closeBtn = drawer.querySelector('#drawer-close');
   const scroller = drawer.querySelector('.Drawer-scroller');
   const sheet = drawer.querySelector('.Drawer-sheet');
   if (!openBtn || !closeBtn || !scroller || !sheet) return;
+  drawer.dataset.initialized = 'true';
 
   async function openDrawer() {
     drawer.showModal();
@@ -170,19 +182,20 @@ function initDrawer(drawer) {
 
 export function renderCompanyProfileBanner(site, targetId = 'company-profile-slot') {
   const el = document.getElementById(targetId);
-  if (!el) return;
+  if (!el || el.innerHTML.trim()) return;
+  const base = getBasePath();
   const p = site.companyProfile;
   el.innerHTML = `
     <div class="container">
       <div class="profile-card">
-        <img class="profile-card__cover" src="${esc(p.coverImage)}" alt="Precious Island Company Profile cover" loading="lazy" width="160" height="226">
+        <img class="profile-card__cover" src="${esc(base + p.coverImage)}" alt="Precious Island Company Profile cover" loading="lazy" width="160" height="226">
         <div>
           <span class="eyebrow" style="color:#7ee3d7">Company Profile</span>
           <h3>${esc(p.heading)}</h3>
           <p>${esc(p.subtitle)}</p>
         </div>
         <div>
-          <a class="btn btn--white" href="${esc(p.pdfUrl)}" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn--white" href="${esc(base + p.pdfUrl)}" target="_blank" rel="noopener noreferrer">
             ${ICONS.download}
             ${esc(p.buttonLabel)}
           </a>
@@ -194,12 +207,14 @@ export function renderCompanyProfileBanner(site, targetId = 'company-profile-slo
 
 export function renderFooter(site) {
   const footerSlot = document.getElementById('site-footer');
-  if (!footerSlot) return;
+  if (!footerSlot || footerSlot.innerHTML.trim()) return;
+  const base = getBasePath();
 
   const navLinks = site.footerNavigation
     .map((item) => {
+      const href = item.external ? item.href : `${base}${item.href}`;
       const attrs = item.external ? ' target="_blank" rel="noopener noreferrer"' : '';
-      return `<li><a href="${esc(item.href)}"${attrs}>${esc(item.label)}</a></li>`;
+      return `<li><a href="${esc(href)}"${attrs}>${esc(item.label)}</a></li>`;
     })
     .join('');
 
@@ -217,8 +232,8 @@ export function renderFooter(site) {
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="index.html" aria-label="${esc(site.brand.name)}">
-            <img class="footer-logo" src="${esc(site.brand.logoWhite)}" alt="${esc(site.brand.name)}" loading="lazy" width="152" height="38">
+          <a href="${esc(base)}index.html" aria-label="${esc(site.brand.name)}">
+            <img class="footer-logo" src="${esc(base + site.brand.logoWhite)}" alt="${esc(site.brand.name)}" loading="lazy" width="152" height="38">
           </a>
           <p class="footer-bio">${esc(site.brand.shortBio)}</p>
         </div>
@@ -243,7 +258,7 @@ export function renderFooter(site) {
           <p class="footer-bio" style="margin-bottom:1.1rem">
             Get updates on special events and explore how we can collaborate on sustainability programs across Indonesia.
           </p>
-          <a class="btn btn--primary" href="${esc(site.contact.whatsappUrl)}?text=${encodeURIComponent('Hello Precious Island, I would like to connect and stay updated on your sustainability programs and events.')}" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn--primary" href="${esc(site.contact.whatsappUrl)}?text=${encodeURIComponent('Hello Precious Island, I would like to connect and explore collaboration in Indonesia.')}" target="_blank" rel="noopener noreferrer">
             Connect via WhatsApp
           </a>
         </div>
@@ -251,17 +266,19 @@ export function renderFooter(site) {
 
       <div class="footer-bottom">
         <span>&copy; ${year} ${esc(site.brand.name)} (${esc(site.brand.legalName)}). All rights reserved.</span>
-        <span>Bali, Indonesia &middot; Sustainability Consulting &amp; Implementation</span>
+        <span>Bali, Indonesia &middot; Sustainability Consulting, Interpreting &amp; Local Implementation</span>
       </div>
     </div>
   `;
 }
 
 export function renderPortfolioCard(item) {
+  const base = getBasePath();
+  const href = `${base}projects/${encodeURIComponent(item.slug)}.html`;
   return `
     <article class="case-card">
-      <a class="case-card__media" href="project.html?slug=${encodeURIComponent(item.slug)}" aria-label="Read case study: ${esc(item.title)}">
-        <img src="${esc(item.image)}" alt="${esc(item.imageAlt || item.title)}" loading="lazy" width="640" height="400">
+      <a class="case-card__media" href="${href}" aria-label="Read case study: ${esc(item.title)}">
+        <img src="${esc(base + item.image)}" alt="${esc(item.imageAlt || item.title)}" loading="lazy" width="640" height="400">
       </a>
       <div class="case-card__body">
         <div class="tag-row">
@@ -269,14 +286,14 @@ export function renderPortfolioCard(item) {
           ${item.year ? `<span class="badge badge--neutral">${esc(item.year)}</span>` : ''}
         </div>
         <h3 class="case-card__title">
-          <a href="project.html?slug=${encodeURIComponent(item.slug)}">${esc(item.title)}</a>
+          <a href="${href}">${esc(item.title)}</a>
         </h3>
         <p class="case-card__summary">${esc(item.summary)}</p>
         <div class="case-card__meta">
           <span class="meta-item">${ICONS.pin}<span>${esc(item.location)}</span></span>
           <span class="meta-item">${ICONS.calendar}<span>${esc(item.dateRange)}</span></span>
         </div>
-        <a class="text-link" href="project.html?slug=${encodeURIComponent(item.slug)}">
+        <a class="text-link" href="${href}">
           View Case Study ${ICONS.arrowRight}
         </a>
       </div>
@@ -285,7 +302,7 @@ export function renderPortfolioCard(item) {
 }
 
 export async function initShell(activePageId) {
-  const site = await loadJSON('./data/site.json');
+  const site = await loadJSON('data/site.json');
   renderHeader(site, activePageId);
   renderFooter(site);
   return site;

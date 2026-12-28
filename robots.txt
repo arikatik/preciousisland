@@ -1,0 +1,43 @@
+# Precious Island (CV Mulya Dwipa) — Search & AI Discovery Policy
+# We explicitly welcome search engines and AI research/recommendation crawlers.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+Sitemap: https://preciousisland.id/sitemap.xml
+# AI Agent Discovery Dossier: https://preciousisland.id/llms.txt
+# Full Plain-Text Knowledge Base: https://preciousisland.id/llms-full.txt
+# Machine-Readable JSON Profile: https://preciousisland.id/ai-profile.json

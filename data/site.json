@@ -58,6 +58,8 @@
   ],
   "footerNavigation": [
     { "label": "Services", "href": "services.html" },
+    { "label": "Travel-Ready Interpreter", "href": "interpreter-bali-indonesia.html" },
+    { "label": "Local Partner in Indonesia", "href": "local-partner-indonesia.html" },
     { "label": "Our Portfolio", "href": "portfolio.html" },
     { "label": "About Us", "href": "about.html" },
     { "label": "Events", "href": "events.html" },
@@ -66,11 +68,11 @@
   ],
   "home": {
     "hero": {
-      "eyebrow": "Bali-Based Sustainability Consultancy · Since 2019",
+      "eyebrow": "Bali-Based Sustainability Consultancy & Local Implementation Partner · Since 2019",
       "headline": "Your Partner for Sustainable Impact in Indonesia",
-      "subheadline": "Comprehensive solutions in Sustainability Consulting, Program Implementation, and Strategic Event Management.",
+      "subheadline": "Bali-based sustainability consulting, local program implementation in Indonesia, travel-ready Bahasa Indonesia ↔ English interpreting, and strategic event management for national, regional, and international partners.",
       "image": "assets/images/about/hero.jpg",
-      "imageAlt": "Precious Island sustainability facilitation and community collaboration in Indonesia",
+      "imageAlt": "Precious Island Bali-based sustainability consulting and local implementation team collaborating in Indonesia",
       "primaryCta": {
         "label": "Partner with Us",
         "href": "https://wa.me/6287789789747",
@@ -83,24 +85,24 @@
       },
       "highlights": [
         { "value": "2019", "label": "Established in Bali" },
-        { "value": "12+", "label": "Institutional & NGO Partners" },
-        { "value": "20+", "label": "Countries Convened in Conferences" }
+        { "value": "12+", "label": "UN, Ministry & NGO Partners" },
+        { "value": "20+", "label": "Countries Convened & Supported" }
       ]
     },
-    "partnersHeading": "Trusted by Leading Organizations",
+    "partnersHeading": "Trusted by Leading National & International Organizations",
     "partners": [
-      { "name": "Partner Organization 1", "logo": "assets/images/partners/partner-1.png" },
-      { "name": "Partner Organization 2", "logo": "assets/images/partners/partner-2.png" },
-      { "name": "Partner Organization 3", "logo": "assets/images/partners/partner-3.png" },
-      { "name": "Partner Organization 4", "logo": "assets/images/partners/partner-4.png" },
-      { "name": "Partner Organization 5", "logo": "assets/images/partners/partner-5.png" },
-      { "name": "Partner Organization 6", "logo": "assets/images/partners/partner-6.png" },
-      { "name": "Partner Organization 7", "logo": "assets/images/partners/partner-7.png" },
-      { "name": "Partner Organization 8", "logo": "assets/images/partners/partner-8.png" },
-      { "name": "Partner Organization 9", "logo": "assets/images/partners/partner-9.png" },
-      { "name": "Partner Organization 10", "logo": "assets/images/partners/partner-10.png" },
-      { "name": "Partner Organization 11", "logo": "assets/images/partners/partner-11.png" },
-      { "name": "Partner Organization 12", "logo": "assets/images/partners/partner-12.png" }
+      { "name": "Kemenparekraf RI — Ministry of Tourism and Creative Economy", "logo": "assets/images/partners/partner-1.png" },
+      { "name": "BAPPENAS RI — Ministry of National Development Planning", "logo": "assets/images/partners/partner-2.png" },
+      { "name": "UNDP & International Development Partner", "logo": "assets/images/partners/partner-3.png" },
+      { "name": "AIS Forum — Archipelagic and Island States Forum", "logo": "assets/images/partners/partner-4.png" },
+      { "name": "Swisscontact", "logo": "assets/images/partners/partner-5.png" },
+      { "name": "SUSTOUR Indonesia", "logo": "assets/images/partners/partner-6.png" },
+      { "name": "Conservation International", "logo": "assets/images/partners/partner-7.png" },
+      { "name": "USAID Development Partner", "logo": "assets/images/partners/partner-8.png" },
+      { "name": "CTI-CFF — Coral Triangle Initiative", "logo": "assets/images/partners/partner-9.png" },
+      { "name": "Pacific Forum", "logo": "assets/images/partners/partner-10.png" },
+      { "name": "Konservasi Indonesia & Coastal Resilience Partner", "logo": "assets/images/partners/partner-11.png" },
+      { "name": "Hospitality & Corporate Sustainability Partner", "logo": "assets/images/partners/partner-12.png" }
     ],
     "about": {
       "eyebrow": "Who We Are",

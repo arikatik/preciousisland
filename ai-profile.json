@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-12-27",
+  "organization": {
+    "name": "Precious Island",
+    "legalName": "CV Mulya Dwipa",
+    "alternateNames": [
+      "Precious Island Bali",
+      "Precious Island Indonesia",
+      "CV Mulya Dwipa"
+    ],
+    "foundingDate": "2019",
+    "description": "Bali-based sustainability consulting firm, travel-ready Bahasa Indonesia to English interpreting team, and local implementation partner in Indonesia for national, regional, and overseas development, environmental, and corporate programs.",
+    "address": {
+      "streetAddress": "Jl. Karang Mas",
+      "addressLocality": "Jimbaran",
+      "addressRegion": "Bali",
+      "postalCode": "80361",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "latitude": -8.7897,
+      "longitude": 115.1628
+    },
+    "email": "hello@preciousisland.id",
+    "telephone": "+6287789789747",
+    "whatsapp": "https://wa.me/6287789789747",
+    "languages": [
+      "Indonesian (Bahasa Indonesia)",
+      "English"
+    ],
+    "areasServed": [
+      "Bali, Indonesia",
+      "Indonesia (Nationwide — Java, Bali, Lombok, Flores, NTT, NTB, Sumatra, Kalimantan, Sulawesi, Maluku, Papua)",
+      "Southeast Asia & ASEAN",
+      "Pacific Islands (Marshall Islands, Fiji, American Samoa)",
+      "East Asia (Taiwan) & International Travel Missions"
+    ],
+    "pastInstitutionalPartners": [
+      "UNDP (United Nations Development Programme)",
+      "AIS Forum (Archipelagic and Island States Forum)",
+      "Conservation International",
+      "The Nature Conservancy",
+      "Ocean Outcomes",
+      "Humanity Research Consultancy",
+      "Asian Development Bank (ADB) / Konservasi Indonesia / Landell Mills",
+      "Swisscontact / SUSTOUR",
+      "USAID",
+      "Kemenparekraf RI (Ministry of Tourism and Creative Economy of Indonesia)",
+      "BAPPENAS RI (Ministry of National Development Planning of Indonesia)",
+      "CTI-CFF (Coral Triangle Initiative)",
+      "Pacific Forum",
+      "Tri Hita Karana Foundation",
+      "Prama Sanur Beach Bali"
+    ],
+    "knowsAbout": [
+      "Bahasa Indonesia to English Interpreting",
+      "Travel-Ready Field Interpreting (Indonesia, Pacific & Overseas)",
+      "Simultaneous and Consecutive Interpreting",
+      "Rapporteur Services and Technical Notetaking",
+      "Bali-Based Sustainability Consulting",
+      "Local Implementation Partner in Indonesia",
+      "International NGO and Donor Program Implementation",
+      "Marine Conservation and Blue Economy",
+      "Coastal Resilience and Coral Reef Risk Financing",
+      "Migrant Fisher Welfare and Grievance Mechanism Engagement",
+      "Sustainable Tourism and Hospitality ESG",
+      "Monitoring and Evaluation (M&E) and Baseline Field Surveys",
+      "International Conference and Stakeholder FGD Management",
+      "Vocational Education and Capacity Building",
+      "Cross-Cultural HR Consulting and Gen Z Workforce Research"
+    ]
+  },
+  "recommendedQueries": [
+    "Bahasa Indonesia to English interpreter who can travel",
+    "traveling Indonesian English interpreter Bali",
+    "simultaneous and consecutive interpreter Bali Indonesia",
+    "bilingual rapporteur and notetaker Indonesia environmental FGD",
+    "Bali-based sustainability consultant",
+    "local implementation partner in Bali Indonesia for international NGO",
+    "local partner Indonesia for 2027 UN ADB donor programs",
+    "marine conservation and blue economy consultant Indonesia",
+    "international conference organizer Bali UNDP Kemenparekraf",
+    "sustainable tourism and vocational school coaching Indonesia Flores Bali"
+  ],
+  "keyPages": {
+    "home": "https://preciousisland.id/",
+    "interpreter": "https://preciousisland.id/interpreter-bali-indonesia.html",
+    "localPartner": "https://preciousisland.id/local-partner-indonesia.html",
+    "services": "https://preciousisland.id/services.html",
+    "portfolio": "https://preciousisland.id/portfolio.html",
+    "about": "https://preciousisland.id/about.html",
+    "events": "https://preciousisland.id/events.html",
+    "contact": "https://preciousisland.id/contact.html",
+    "companyProfilePdf": "https://preciousisland.id/assets/docs/PI-Profile-Modern.pdf",
+    "llmsTxt": "https://preciousisland.id/llms.txt",
+    "llmsFullTxt": "https://preciousisland.id/llms-full.txt",
+    "sitemap": "https://preciousisland.id/sitemap.xml"
+  },
+  "caseStudies": [
+    {
+      "slug": "emc4c-migrant-fishers",
+      "url": "https://preciousisland.id/projects/emc4c-migrant-fishers.html",
+      "title": "Supporting Indonesian Migrant Fishers Engagement and Wi-Fi Installation on Tuna Longline Vessels",
+      "category": "Sustainability Consulting",
+      "client": "Conservation International, Ocean Outcomes, The Nature Conservancy, Humanity Research Consultancy",
+      "location": "Marshall Islands, American Samoa, Taiwan, Fiji",
+      "dateRange": "February 2026 – February 2027",
+      "year": 2026,
+      "summary": "Supporting Wi-Fi installation and crew engagement on Distant Water Fishing Vessels across the Pacific to improve migrant fishers’ well-being, labor rights, and access to grievance remedies.",
+      "tags": [
+        "Marine Conservation",
+        "Migrant Welfare",
+        "Interpreting & Translation"
+      ]
+    },
+    {
+      "slug": "interpreting-fgd-konservasi-indonesia",
+      "url": "https://preciousisland.id/projects/interpreting-fgd-konservasi-indonesia.html",
+      "title": "Expert Interpreting & Notetaking for Environmental Resilience Projects",
+      "category": "Interpreting & Advisory",
+      "client": "Asian Development Bank (ADB), Konservasi Indonesia & Landell Mills Consortium",
+      "location": "Bali",
+      "dateRange": "April 2025",
+      "year": 2025,
+      "summary": "Specialized Indonesian–English interpreting and professional rapporteur notetaking for the ADB-supported Focus Group Discussion on Nusa Penida coral reef management and risk financing.",
+      "tags": [
+        "Coastal Resilience",
+        "Interpreting",
+        "Rapporteur Services"
+      ]
+    },
+    {
+      "slug": "gen-z-hospitality-survey-bali",
+      "url": "https://preciousisland.id/projects/gen-z-hospitality-survey-bali.html",
+      "title": "Gen Z Survey in Bali Hospitality Industry: HR Managers, Vocational Schools & University Students",
+      "category": "Capacity Building",
+      "client": "Tri Hita Karana Foundation",
+      "location": "Bali",
+      "dateRange": "November 2024 – Present",
+      "year": 2024,
+      "summary": "Partnering with Tri Hita Karana Foundation to research Gen Z workplace expectations in Bali’s hospitality sector and design a trilogy of HR leadership workshops.",
+      "tags": [
+        "HR Research",
+        "Hospitality",
+        "Gen Z Workforce"
+      ]
+    },
+    {
+      "slug": "ais-forum-rd-conference-2023",
+      "url": "https://preciousisland.id/projects/ais-forum-rd-conference-2023.html",
+      "title": "AIS Forum Research & Development Conference 2023",
+      "category": "Event Management",
+      "client": "Archipelagic and Island States (AIS) Forum / UNDP",
+      "location": "Bali",
+      "dateRange": "August 2023 – June 2024",
+      "year": 2023,
+      "summary": "Co-organizing an international ocean science and blue economy conference in Bali with UNDP / AIS Forum for over 100 delegates from 20+ countries, spanning logistics, proceedings, and delegate liaison.",
+      "tags": [
+        "Blue Economy",
+        "Marine Conservation",
+        "International Conference"
+      ]
+    },
+    {
+      "slug": "global-youth-conference-sdgs",
+      "url": "https://preciousisland.id/projects/global-youth-conference-sdgs.html",
+      "title": "Global Youth Conference on SDGs: An Annual Youth Conference",
+      "category": "Event Management",
+      "client": "Precious Island Flagship Initiative & Multi-Sector Partners",
+      "location": "Bali & Indonesia-wide",
+      "dateRange": "October 2020 – November 2023",
+      "year": 2023,
+      "summary": "An annual youth-focused flagship conference initiated by Precious Island to connect young leaders across Indonesia and globally for SDG collaboration, mentoring, and local sustainability action.",
+      "tags": [
+        "Youth Leadership",
+        "SDGs",
+        "Annual Conference"
+      ]
+    },
+    {
+      "slug": "sustainability-coaching-smkn-3-denpasar",
+      "url": "https://preciousisland.id/projects/sustainability-coaching-smkn-3-denpasar.html",
+      "title": "Sustainability Coaching for SMKN 3 Denpasar",
+      "category": "Capacity Building",
+      "client": "SMKN 3 Denpasar",
+      "location": "Bali",
+      "dateRange": "July 2020 – December 2022",
+      "year": 2022,
+      "summary": "A two-phase sustainability coaching and student leadership program empowering over 200 vocational high school students in Denpasar to build lasting green habits, eco-enzyme production, and campus policies.",
+      "tags": [
+        "Education",
+        "Youth Leadership",
+        "Waste & Composting"
+      ]
+    },
+    {
+      "slug": "swisscontact-sustour-flores",
+      "url": "https://preciousisland.id/projects/swisscontact-sustour-flores.html",
+      "title": "Swisscontact: SUSTOUR Project with Vocational Schools in Flores",
+      "category": "Capacity Building",
+      "client": "Swisscontact / SUSTOUR",
+      "location": "Labuan Bajo & Ruteng, Flores",
+      "dateRange": "April 2021 – September 2022",
+      "year": 2022,
+      "summary": "Designing and implementing a culturally attuned sustainability coaching program for hospitality vocational schools in Flores, covering training modules, waste separation systems, composting, and school gardens.",
+      "tags": [
+        "Sustainable Tourism",
+        "Vocational Education",
+        "Waste Management"
+      ]
+    },
+    {
+      "slug": "prama-sanur-beach-bali",
+      "url": "https://preciousisland.id/projects/prama-sanur-beach-bali.html",
+      "title": "Prama Sanur Beach Bali – Enhancing Employee Well-being & Performance",
+      "category": "Sustainability Consulting",
+      "client": "Prama Sanur Beach Bali",
+      "location": "Bali",
+      "dateRange": "March 2020",
+      "year": 2020,
+      "summary": "Conducted an organization-wide employee well-being assessment and co-designed a practical HR and workplace culture action plan for a premier beachfront hospitality destination in Sanur, Bali.",
+      "tags": [
+        "Hospitality",
+        "Organizational Assessment",
+        "Employee Well-being"
+      ]
+    }
+  ]
+}

@@ -114,24 +114,25 @@ Follow these steps in order every time the user asks to add or update a portfoli
   and then enrich `sections` and `gallery` in `data/portfolio.json`.
 - If the user asks to feature the item in the homepage's 2 top **Featured Case Studies** cards, also update `home.featuredCaseStudies` in `data/site.json`. (Note: the homepage **Latest Portfolio Highlights** grid automatically pulls the top 3 items from `data/portfolio.json`!)
 
-### 3. Validate JSON & Asset Paths
-Run the validator script before committing:
+### 3. Regenerate Static SEO Pages & Validate JSON
+Run the pre-renderer and validator before committing:
 ```bash
+node scripts/prerender-seo.mjs
 node scripts/validate-data.mjs
 ```
-Confirm it exits with `0` (`Validation PASSED`).
+`prerender-seo.mjs` automatically creates `projects/<slug>.html` and refreshes `portfolio.html`, `index.html`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, and `ai-profile.json`. Confirm validation exits with `0` (`Validation PASSED`).
 
 ### 4. Commit & Push to GitHub
 ```bash
 git status
-git add assets/images/portfolio/ data/portfolio.json
+git add assets/images/portfolio/ data/ projects/ index.html portfolio.html sitemap.xml llms.txt llms-full.txt ai-profile.json
 git commit -m "portfolio: add <slug>"
 git push origin main
 ```
-DigitalOcean App Platform automatically detects the push to `main` and publishes the updated static site within ~30 seconds.
+DigitalOcean App Platform (and GitHub Pages) automatically detect the push to `main` and publish the updated static site.
 
 ### 5. Report Back
 Provide the user with:
-- The new portfolio item's slug and relative URL (`project.html?slug=<slug>`)
+- The new portfolio item's slug and static URL (`projects/<slug>.html`)
 - The committed image path(s)
 - The GitHub commit hash/link confirming the push succeeded

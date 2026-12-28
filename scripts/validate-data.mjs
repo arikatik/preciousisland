@@ -121,10 +121,35 @@ if (events) {
   }
 }
 
+const seo = readJson('data/seo.json');
+
+if (seo) {
+  checkFileExists(seo.interpreterPage?.heroImage, 'seo.interpreterPage.heroImage');
+  checkFileExists(seo.localPartnerPage?.heroImage, 'seo.localPartnerPage.heroImage');
+}
+
+const requiredGeneratedFiles = [
+  'robots.txt',
+  'sitemap.xml',
+  'llms.txt',
+  'llms-full.txt',
+  'ai-profile.json',
+  'interpreter-bali-indonesia.html',
+  'local-partner-indonesia.html',
+];
+for (const rel of requiredGeneratedFiles) {
+  checkFileExists(rel, 'generated SEO/AI discovery output (run node scripts/prerender-seo.mjs)');
+}
+if (portfolio?.items) {
+  for (const item of portfolio.items) {
+    checkFileExists(`projects/${item.slug}.html`, `static case study page for ${item.slug}`);
+  }
+}
+
 if (errors.length > 0) {
   console.error('Validation FAILED:');
   for (const e of errors) console.error(`  - ${e}`);
   process.exit(1);
 }
 
-console.log(`Validation PASSED (${portfolio.items.length} portfolio items, ${(events?.events || []).length} events, all JSON schemas & assets verified).`);
+console.log(`Validation PASSED (${portfolio.items.length} portfolio items + static pages, ${(events?.events || []).length} events, SEO/AI discovery files & assets verified).`);
