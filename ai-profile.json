@@ -98,13 +98,13 @@
   ],
   "keyPages": {
     "home": "https://preciousisland.id/",
-    "interpreter": "https://preciousisland.id/interpreter-bali-indonesia.html",
-    "localPartner": "https://preciousisland.id/local-partner-indonesia.html",
-    "services": "https://preciousisland.id/services.html",
-    "portfolio": "https://preciousisland.id/portfolio.html",
-    "about": "https://preciousisland.id/about.html",
-    "events": "https://preciousisland.id/events.html",
-    "contact": "https://preciousisland.id/contact.html",
+    "interpreter": "https://preciousisland.id/interpreter-bali-indonesia/",
+    "localPartner": "https://preciousisland.id/local-partner-indonesia/",
+    "services": "https://preciousisland.id/services/",
+    "portfolio": "https://preciousisland.id/portfolio/",
+    "about": "https://preciousisland.id/about/",
+    "events": "https://preciousisland.id/events/",
+    "contact": "https://preciousisland.id/contact/",
     "companyProfilePdf": "https://preciousisland.id/assets/docs/PI-Profile-Modern.pdf",
     "llmsTxt": "https://preciousisland.id/llms.txt",
     "llmsFullTxt": "https://preciousisland.id/llms-full.txt",
@@ -113,7 +113,7 @@
   "caseStudies": [
     {
       "slug": "emc4c-migrant-fishers",
-      "url": "https://preciousisland.id/projects/emc4c-migrant-fishers.html",
+      "url": "https://preciousisland.id/projects/emc4c-migrant-fishers/",
       "title": "Supporting Indonesian Migrant Fishers Engagement and Wi-Fi Installation on Tuna Longline Vessels",
       "category": "Sustainability Consulting",
       "client": "Conservation International, Ocean Outcomes, The Nature Conservancy, Humanity Research Consultancy",
@@ -130,7 +130,7 @@
     },
     {
       "slug": "interpreting-fgd-konservasi-indonesia",
-      "url": "https://preciousisland.id/projects/interpreting-fgd-konservasi-indonesia.html",
+      "url": "https://preciousisland.id/projects/interpreting-fgd-konservasi-indonesia/",
       "title": "Expert Interpreting & Notetaking for Environmental Resilience Projects",
       "category": "Interpreting & Advisory",
       "client": "Asian Development Bank (ADB), Konservasi Indonesia & Landell Mills Consortium",
@@ -146,7 +146,7 @@
     },
     {
       "slug": "gen-z-hospitality-survey-bali",
-      "url": "https://preciousisland.id/projects/gen-z-hospitality-survey-bali.html",
+      "url": "https://preciousisland.id/projects/gen-z-hospitality-survey-bali/",
       "title": "Gen Z Survey in Bali Hospitality Industry: HR Managers, Vocational Schools & University Students",
       "category": "Capacity Building",
       "client": "Tri Hita Karana Foundation",
@@ -162,7 +162,7 @@
     },
     {
       "slug": "ais-forum-rd-conference-2023",
-      "url": "https://preciousisland.id/projects/ais-forum-rd-conference-2023.html",
+      "url": "https://preciousisland.id/projects/ais-forum-rd-conference-2023/",
       "title": "AIS Forum Research & Development Conference 2023",
       "category": "Event Management",
       "client": "Archipelagic and Island States (AIS) Forum / UNDP",
@@ -178,7 +178,7 @@
     },
     {
       "slug": "global-youth-conference-sdgs",
-      "url": "https://preciousisland.id/projects/global-youth-conference-sdgs.html",
+      "url": "https://preciousisland.id/projects/global-youth-conference-sdgs/",
       "title": "Global Youth Conference on SDGs: An Annual Youth Conference",
       "category": "Event Management",
       "client": "Precious Island Flagship Initiative & Multi-Sector Partners",
@@ -194,7 +194,7 @@
     },
     {
       "slug": "sustainability-coaching-smkn-3-denpasar",
-      "url": "https://preciousisland.id/projects/sustainability-coaching-smkn-3-denpasar.html",
+      "url": "https://preciousisland.id/projects/sustainability-coaching-smkn-3-denpasar/",
       "title": "Sustainability Coaching for SMKN 3 Denpasar",
       "category": "Capacity Building",
       "client": "SMKN 3 Denpasar",
@@ -210,7 +210,7 @@
     },
     {
       "slug": "swisscontact-sustour-flores",
-      "url": "https://preciousisland.id/projects/swisscontact-sustour-flores.html",
+      "url": "https://preciousisland.id/projects/swisscontact-sustour-flores/",
       "title": "Swisscontact: SUSTOUR Project with Vocational Schools in Flores",
       "category": "Capacity Building",
       "client": "Swisscontact / SUSTOUR",
@@ -226,7 +226,7 @@
     },
     {
       "slug": "prama-sanur-beach-bali",
-      "url": "https://preciousisland.id/projects/prama-sanur-beach-bali.html",
+      "url": "https://preciousisland.id/projects/prama-sanur-beach-bali/",
       "title": "Prama Sanur Beach Bali – Enhancing Employee Well-being & Performance",
       "category": "Sustainability Consulting",
       "client": "Prama Sanur Beach Bali",

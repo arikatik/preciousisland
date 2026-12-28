@@ -129,20 +129,26 @@ if (seo) {
 }
 
 const requiredGeneratedFiles = [
+  'index.html',
+  'about/index.html',
+  'services/index.html',
+  'portfolio/index.html',
+  'events/index.html',
+  'contact/index.html',
+  'interpreter-bali-indonesia/index.html',
+  'local-partner-indonesia/index.html',
   'robots.txt',
   'sitemap.xml',
   'llms.txt',
   'llms-full.txt',
   'ai-profile.json',
-  'interpreter-bali-indonesia.html',
-  'local-partner-indonesia.html',
 ];
 for (const rel of requiredGeneratedFiles) {
   checkFileExists(rel, 'generated SEO/AI discovery output (run node scripts/prerender-seo.mjs)');
 }
 if (portfolio?.items) {
   for (const item of portfolio.items) {
-    checkFileExists(`projects/${item.slug}.html`, `static case study page for ${item.slug}`);
+    checkFileExists(`projects/${item.slug}/index.html`, `static case study page for ${item.slug}`);
   }
 }
 

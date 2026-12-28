@@ -49,22 +49,22 @@
     "coverImage": "assets/images/brand/profile-cover.png"
   },
   "navigation": [
-    { "label": "Home", "href": "index.html", "id": "home" },
-    { "label": "About", "href": "about.html", "id": "about" },
-    { "label": "Events", "href": "events.html", "id": "events" },
-    { "label": "Services", "href": "services.html", "id": "services" },
-    { "label": "Portfolio", "href": "portfolio.html", "id": "portfolio" },
-    { "label": "Contact Us", "href": "contact.html", "id": "contact" }
+    { "label": "Home", "href": "", "id": "home" },
+    { "label": "About", "href": "about/", "id": "about" },
+    { "label": "Events", "href": "events/", "id": "events" },
+    { "label": "Services", "href": "services/", "id": "services" },
+    { "label": "Portfolio", "href": "portfolio/", "id": "portfolio" },
+    { "label": "Contact Us", "href": "contact/", "id": "contact" }
   ],
   "footerNavigation": [
-    { "label": "Services", "href": "services.html" },
-    { "label": "Travel-Ready Interpreter", "href": "interpreter-bali-indonesia.html" },
-    { "label": "Local Partner in Indonesia", "href": "local-partner-indonesia.html" },
-    { "label": "Our Portfolio", "href": "portfolio.html" },
-    { "label": "About Us", "href": "about.html" },
-    { "label": "Events", "href": "events.html" },
+    { "label": "Services", "href": "services/" },
+    { "label": "Travel-Ready Interpreter", "href": "interpreter-bali-indonesia/" },
+    { "label": "Local Partner in Indonesia", "href": "local-partner-indonesia/" },
+    { "label": "Our Portfolio", "href": "portfolio/" },
+    { "label": "About Us", "href": "about/" },
+    { "label": "Events", "href": "events/" },
     { "label": "GYC on SDGs", "href": "https://globalyouthconference.org/", "external": true },
-    { "label": "Contact Us", "href": "contact.html" }
+    { "label": "Contact Us", "href": "contact/" }
   ],
   "home": {
     "hero": {
@@ -80,7 +80,7 @@
       },
       "secondaryCta": {
         "label": "See Our Impact",
-        "href": "portfolio.html",
+        "href": "portfolio/",
         "external": false
       },
       "highlights": [
@@ -116,7 +116,7 @@
       "heading": "About Precious Island",
       "body": "Precious Island is a team of experts committed to promoting sustainability through tailored consulting, event management, and capacity building services. We believe in creating positive change by partnering with communities and organizations. Since our inception in 2019, we have partnered with various entities, whether it’s non-profit, educational, private, or corporate partners, to build holistic programs with big impact.",
       "linkLabel": "Learn More About Us",
-      "linkHref": "about.html",
+      "linkHref": "about/",
       "image": "assets/images/home/about-collage.png",
       "imageAlt": "Precious Island team conducting workshops, coaching, and international conferences across Indonesia"
     },

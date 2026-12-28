@@ -8,6 +8,7 @@
 import {
   ICONS,
   esc,
+  getBasePath,
   initShell,
   loadJSON,
   renderPortfolioCard,
@@ -37,7 +38,7 @@ function hydrateHomeEvents(eventsData) {
       .map(
         (ev) => `
           <article class="case-card">
-            <a class="case-card__media" href="events.html#${encodeURIComponent(ev.slug)}" aria-label="${esc(ev.title)}">
+            <a class="case-card__media" href="events/#${encodeURIComponent(ev.slug)}" aria-label="${esc(ev.title)}">
               <img src="${esc(ev.image)}" alt="${esc(ev.title)}" loading="lazy" width="720" height="450">
             </a>
             <div class="case-card__body">
@@ -46,7 +47,7 @@ function hydrateHomeEvents(eventsData) {
                 ${ev.badge ? `<span class="badge badge--neutral">${esc(ev.badge)}</span>` : ''}
               </div>
               <h3 class="case-card__title">
-                <a href="events.html#${encodeURIComponent(ev.slug)}">${esc(ev.title)}</a>
+                <a href="events/#${encodeURIComponent(ev.slug)}">${esc(ev.title)}</a>
               </h3>
               ${ev.subtitle ? `<p style="font-weight:600;color:var(--color-primary);font-size:0.94rem;margin-bottom:0.55rem">${esc(ev.subtitle)}</p>` : ''}
               <p class="case-card__summary">${esc(ev.description)}</p>
@@ -55,7 +56,7 @@ function hydrateHomeEvents(eventsData) {
                 <span class="meta-item">${ICONS.pin}<span>${esc(ev.venue)}</span></span>
               </div>
               <div class="btn-group">
-                <a class="btn btn--primary" href="events.html#${encodeURIComponent(ev.slug)}">
+                <a class="btn btn--primary" href="events/#${encodeURIComponent(ev.slug)}">
                   View Details &amp; Register ${ICONS.arrowRight}
                 </a>
               </div>
@@ -73,7 +74,7 @@ function hydrateHomeEvents(eventsData) {
             <h2 class="section-title">Ongoing &amp; Upcoming Events</h2>
             <p class="section-lead">Join our active public sessions and collaborative learning programs.</p>
           </div>
-          <a class="btn btn--outline" href="events.html">All Events ${ICONS.arrowRight}</a>
+          <a class="btn btn--outline" href="events/">All Events ${ICONS.arrowRight}</a>
         </div>
         <div class="case-grid">${eventCards}</div>
       </div>
@@ -167,16 +168,17 @@ function hydrateProjectFallback(site, portfolioData) {
   const params = new URLSearchParams(window.location.search);
   const slug = params.get('slug');
   if (slug && portfolioData.items.some((p) => p.slug === slug)) {
-    window.location.replace(`projects/${encodeURIComponent(slug)}.html`);
+    window.location.replace(`projects/${encodeURIComponent(slug)}/`);
     return;
   }
   const first = portfolioData.items[0];
   if (first) {
-    window.location.replace(`projects/${encodeURIComponent(first.slug)}.html`);
+    window.location.replace(`projects/${encodeURIComponent(first.slug)}/`);
   }
 }
 
 function hydrateEvents(site, data) {
+  const base = getBasePath();
   const allEvents = data.events || [];
   const ongoing = allEvents.filter(isEventOngoing);
   const past = allEvents.filter((ev) => !isEventOngoing(ev));
@@ -206,7 +208,7 @@ function hydrateEvents(site, data) {
             .map(
               (f) => `
                 <div class="speaker-card">
-                  <img src="${esc(f.photo)}" alt="${esc(f.name)}" loading="lazy" width="60" height="60">
+                  <img src="${esc(base + f.photo)}" alt="${esc(f.name)}" loading="lazy" width="60" height="60">
                   <div>
                     <strong>${esc(f.name)}</strong>
                     <span>${esc(f.role)}</span>
@@ -254,7 +256,7 @@ function hydrateEvents(site, data) {
                   ${facilitatorsHtml ? `<div class="speakers-row">${facilitatorsHtml}</div>` : ''}
                 </div>
                 <div class="editorial-image">
-                  <img src="${esc(ev.image)}" alt="${esc(ev.title)}" loading="lazy" width="800" height="533">
+                  <img src="${esc(base + ev.image)}" alt="${esc(ev.title)}" loading="lazy" width="800" height="533">
                 </div>
               </div>
 
@@ -353,7 +355,7 @@ function hydrateEvents(site, data) {
               <a class="btn btn--primary" href="${esc(site.contact.whatsappUrl)}?text=${encodeURIComponent('Hello Precious Island, I would like to inquire about organizing an event or training with your team.')}" target="_blank" rel="noopener noreferrer">
                 Request a Custom Event ${ICONS.arrowRight}
               </a>
-              <a class="btn btn--outline" href="services.html#conference-event-organizing">Event Services</a>
+              <a class="btn btn--outline" href="${esc(base)}services/#conference-event-organizing">Event Services</a>
             </div>
           </div>
         </div>

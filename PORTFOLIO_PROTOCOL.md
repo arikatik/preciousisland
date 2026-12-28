@@ -120,12 +120,12 @@ Run the pre-renderer and validator before committing:
 node scripts/prerender-seo.mjs
 node scripts/validate-data.mjs
 ```
-`prerender-seo.mjs` automatically creates `projects/<slug>.html` and refreshes `portfolio.html`, `index.html`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, and `ai-profile.json`. Confirm validation exits with `0` (`Validation PASSED`).
+`prerender-seo.mjs` automatically creates `projects/<slug>/index.html` and refreshes `portfolio/index.html`, `index.html`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, and `ai-profile.json`. Confirm validation exits with `0` (`Validation PASSED`).
 
 ### 4. Commit & Push to GitHub
 ```bash
 git status
-git add assets/images/portfolio/ data/ projects/ index.html portfolio.html sitemap.xml llms.txt llms-full.txt ai-profile.json
+git add -A
 git commit -m "portfolio: add <slug>"
 git push origin main
 ```
@@ -133,6 +133,6 @@ DigitalOcean App Platform (and GitHub Pages) automatically detect the push to `m
 
 ### 5. Report Back
 Provide the user with:
-- The new portfolio item's slug and static URL (`projects/<slug>.html`)
+- The new portfolio item's slug and clean URL (`/projects/<slug>/`)
 - The committed image path(s)
 - The GitHub commit hash/link confirming the push succeeded

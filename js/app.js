@@ -47,22 +47,28 @@ export const ICONS = {
   phone: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`
 };
 
+function routeHref(base, href) {
+  if (!href) return base || './';
+  return `${base}${href}`;
+}
+
 export function renderHeader(site, activePageId) {
   const base = getBasePath();
+  const homeHref = routeHref(base, '');
   const headerSlot = document.getElementById('site-header');
   if (!headerSlot) return;
 
   const navItems = site.navigation
     .map((item) => {
       const current = item.id === activePageId ? ' aria-current="page"' : '';
-      return `<li><a class="site-nav__link" href="${esc(base + item.href)}"${current}>${esc(item.label)}</a></li>`;
+      return `<li><a class="site-nav__link" href="${esc(routeHref(base, item.href))}"${current}>${esc(item.label)}</a></li>`;
     })
     .join('');
 
   const drawerItems = site.navigation
     .map((item) => {
       const current = item.id === activePageId ? ' aria-current="page"' : '';
-      return `<li><a href="${esc(base + item.href)}"${current}>${esc(item.label)}</a></li>`;
+      return `<li><a href="${esc(routeHref(base, item.href))}"${current}>${esc(item.label)}</a></li>`;
     })
     .join('');
 
@@ -70,7 +76,7 @@ export function renderHeader(site, activePageId) {
     headerSlot.className = 'site-header';
     headerSlot.innerHTML = `
       <div class="container site-header__inner">
-        <a class="brand-link" href="${esc(base)}index.html" aria-label="${esc(site.brand.name)} — Home">
+        <a class="brand-link" href="${esc(homeHref)}" aria-label="${esc(site.brand.name)} — Home">
           <img src="${esc(base + site.brand.logoDefault)}" alt="${esc(site.brand.name)}" width="160" height="40">
         </a>
         <nav class="site-nav" aria-label="Main navigation">
@@ -96,7 +102,7 @@ export function renderHeader(site, activePageId) {
       <div class="Drawer-scroller">
         <div class="Drawer-sheet">
           <div class="Drawer-header">
-            <a class="brand-link" href="${esc(base)}index.html">
+            <a class="brand-link" href="${esc(homeHref)}">
               <img src="${esc(base + site.brand.logoDefault)}" alt="${esc(site.brand.name)}" width="136" height="34">
             </a>
             <button id="drawer-close" class="Drawer-close" type="button" aria-label="Close menu" autofocus>
@@ -209,10 +215,11 @@ export function renderFooter(site) {
   const footerSlot = document.getElementById('site-footer');
   if (!footerSlot || footerSlot.innerHTML.trim()) return;
   const base = getBasePath();
+  const homeHref = routeHref(base, '');
 
   const navLinks = site.footerNavigation
     .map((item) => {
-      const href = item.external ? item.href : `${base}${item.href}`;
+      const href = item.external ? item.href : routeHref(base, item.href);
       const attrs = item.external ? ' target="_blank" rel="noopener noreferrer"' : '';
       return `<li><a href="${esc(href)}"${attrs}>${esc(item.label)}</a></li>`;
     })
@@ -232,7 +239,7 @@ export function renderFooter(site) {
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="${esc(base)}index.html" aria-label="${esc(site.brand.name)}">
+          <a href="${esc(homeHref)}" aria-label="${esc(site.brand.name)}">
             <img class="footer-logo" src="${esc(base + site.brand.logoWhite)}" alt="${esc(site.brand.name)}" loading="lazy" width="152" height="38">
           </a>
           <p class="footer-bio">${esc(site.brand.shortBio)}</p>
@@ -274,7 +281,7 @@ export function renderFooter(site) {
 
 export function renderPortfolioCard(item) {
   const base = getBasePath();
-  const href = `${base}projects/${encodeURIComponent(item.slug)}.html`;
+  const href = `${base}projects/${encodeURIComponent(item.slug)}/`;
   return `
     <article class="case-card">
       <a class="case-card__media" href="${href}" aria-label="Read case study: ${esc(item.title)}">
