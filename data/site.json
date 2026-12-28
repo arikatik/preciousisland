@@ -108,7 +108,8 @@
       { "name": "Landell Mills", "logo": "assets/images/partners/landell-mills.png" },
       { "name": "Asian Development Bank (ADB)", "logo": "assets/images/partners/adb.png" },
       { "name": "MARS Inc.", "logo": "assets/images/partners/mars-inc.png" },
-      { "name": "The University of Queensland", "logo": "assets/images/partners/queensland-university.png" }
+      { "name": "The University of Queensland", "logo": "assets/images/partners/queensland-university.png" },
+      { "name": "Coral Triangle Center (CTC)", "logo": "assets/images/partners/coral-triangle-center.png" }
     ],
     "about": {
       "eyebrow": "Who We Are",
