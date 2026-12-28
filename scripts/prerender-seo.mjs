@@ -504,12 +504,7 @@ function generateHomePage() {
 
     <section id="home-partners" class="partners-section" aria-label="Trusted partner organizations">
       <div class="container">
-        <div class="partners-header">
-          <p class="partners-label">${esc(home.partnersHeading)}</p>
-          <button id="partners-carousel-toggle" class="carousel-toggle" type="button" aria-controls="partners-marquee">
-            Pause sliding
-          </button>
-        </div>
+        <p class="partners-label">${esc(home.partnersHeading)}</p>
       </div>
       <div id="partners-marquee" class="partners-marquee" role="region" aria-label="Partner and client logos carousel">
         <div class="partners-marquee-inner">
