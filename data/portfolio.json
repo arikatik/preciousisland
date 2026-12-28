@@ -11,13 +11,13 @@
       "title": "Supporting Indonesian Migrant Fishers Engagement and Wi-Fi Installation on Tuna Longline Vessels",
       "subtitle": "Electronic Monitoring and Connectivity for Crews at Sea (EMC4C)",
       "category": "Sustainability Consulting",
-      "tags": ["Marine Conservation", "Migrant Welfare", "Interpreting & Translation"],
+      "tags": ["Marine Conservation", "Migrant Welfare", "Interpreting & Translation", "Field Web App & IT Infrastructure"],
       "client": "Conservation International, Ocean Outcomes, The Nature Conservancy, Humanity Research Consultancy",
       "location": "Marshall Islands, American Samoa, Taiwan, Fiji",
       "dateRange": "February 2026 – February 2027",
       "year": 2026,
       "featured": true,
-      "summary": "Supporting Wi-Fi installation and crew engagement on Distant Water Fishing Vessels across the Pacific to improve migrant fishers’ well-being, labor rights, and access to grievance remedies.",
+      "summary": "Supporting Wi-Fi installation, custom field web-app deployment, and crew engagement on Distant Water Fishing Vessels across the Pacific to improve migrant fishers’ well-being, labor rights, and access to grievance remedies.",
       "image": "assets/images/portfolio/emc4c-migrant-fishers.jpg",
       "imageAlt": "Engagement session with Indonesian migrant fishers on tuna longline vessels under EMC4C",
       "heroImage": "assets/images/portfolio/emc4c-migrant-fishers.jpg",
@@ -34,7 +34,7 @@
           "heading": "Overview",
           "paragraphs": [
             "Precious Island supports Conservation International, The Nature Conservancy, Ocean Outcomes, and Humanity Research Consultancy in their effort to install Wi-Fi on Distant Water Fishing Vessels in the Republic of Marshall Islands, Taiwan, American Samoa, and Fiji to improve migrant fishers’ well-being, strengthen labor right conditions, and provide access to remedy.",
-            "Precious Island specifically supports this project by providing interpretation between Indonesian migrant fishers and the project team, translating documents into Bahasa Indonesia, delivering Wi-Fi training, and providing ongoing remote support for crew members."
+            "Precious Island specifically supports this project by providing interpretation between Indonesian migrant fishers and the project team, translating documents into Bahasa Indonesia, delivering Wi-Fi training, deploying custom web-based IT tools tailored to field needs, and providing ongoing remote support for crew members."
           ]
         },
         {
@@ -48,6 +48,7 @@
           "heading": "Precious Island’s Role",
           "bullets": [
             "Bilingual Interpreting (Indonesian ↔ English): Providing interpretation for both English and Indonesian speakers during the project team’s engagement with the crew, both on-site and remotely.",
+            "Field IT Infrastructure & Custom Web App (Taiwan Deployment): Responding rapidly to operational feedback during the Taiwan deployment, Precious Island built and deployed a custom web-based application enabling the project team to cleanly manage and distribute Wi-Fi user credentials to participating crews.",
             "Remote Training and Support: Delivering Wi-Fi training to crew, helping troubleshoot onboard connectivity issues remotely alongside the project team, and maintaining communication with the crew committee and Indonesian-based migrant worker union.",
             "Document Translation: Providing professional English and Bahasa Indonesia document translation for crew agreements and training materials."
           ]

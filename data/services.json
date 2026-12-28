@@ -87,26 +87,26 @@
     {
       "id": "other-services",
       "number": "04",
-      "title": "Other Services",
-      "intro": "Our complementary capabilities include content writing, translation and interpreting services, publishing, branding design, and web and IT support.",
+      "title": "IT Infrastructure, Communications & Other Services",
+      "intro": "We deploy end-to-end project IT infrastructure—including websites, custom field web apps, cloud services and data backups, and social media management—alongside translation, interpreting, branding, and content writing.",
       "image": "assets/images/services/service-4.png",
-      "imageAlt": "Communications, translation, branding, and IT support services",
+      "imageAlt": "Project IT infrastructure, custom web apps, cloud services, translation, and communications",
       "items": [
         {
-          "title": "Web and IT Support",
-          "description": "Offering comprehensive web solutions and IT support, from website creation to remote technical assistance."
+          "title": "Project IT Infrastructure, Web Apps & Cloud Services",
+          "description": "Establishing project websites, rapidly deploying custom web apps based on field feedback (such as credential-distribution apps for crews), setting up cloud services and automated data backups, and providing remote technical support."
+        },
+        {
+          "title": "Social Media Management & Content Writing",
+          "description": "End-to-end project social media management, campaign execution, and sustainability-focused content writing to amplify stakeholder reach."
         },
         {
           "title": "Design & Branding",
-          "description": "Delivering distinctive design and branding services to elevate your organization’s unique identity."
+          "description": "Delivering distinctive design and branding services to elevate your organization’s and program’s unique identity."
         },
         {
           "title": "Translation & Interpretation",
-          "description": "Fast document translations and expert English–Bahasa Indonesia interpretation for seamless cross-border communication."
-        },
-        {
-          "title": "Content Writing",
-          "description": "Engaging, sustainability-focused content creation with clear insights for impactful organizational communication."
+          "description": "Fast document translations and expert, travel-ready English–Bahasa Indonesia interpretation for seamless cross-border communication."
         }
       ]
     }

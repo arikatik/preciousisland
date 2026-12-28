@@ -64,7 +64,11 @@
       "Monitoring and Evaluation (M&E) and Baseline Field Surveys",
       "International Conference and Stakeholder FGD Management",
       "Vocational Education and Capacity Building",
-      "Cross-Cultural HR Consulting and Gen Z Workforce Research"
+      "Cross-Cultural HR Consulting and Gen Z Workforce Research",
+      "Project IT Infrastructure Deployment",
+      "Custom Web Applications and Field Data Tools",
+      "Cloud Services, Automated Data Backups and Digital Operations",
+      "Project Website and Social Media Management"
     ]
   },
   "homeFaqs": [
@@ -74,11 +78,15 @@
     },
     {
       "question": "How can international NGOs, UN agencies, or overseas organizations work with Precious Island as a local implementation partner in Bali or Indonesia?",
-      "answer": "Operating as CV Mulya Dwipa in Jimbaran, Bali since 2019, Precious Island serves as a turnkey local implementation partner in Indonesia. We handle project planning, budgeting, local expert mobilization, ministry and community liaison, baseline surveys, monitoring and evaluation (M&E), bilingual facilitation, and administrative execution for national, regional, and overseas-funded programs."
+      "answer": "Operating as CV Mulya Dwipa in Jimbaran, Bali since 2019, Precious Island serves as a turnkey local implementation partner in Indonesia. We handle project planning, budgeting, local expert mobilization, ministry and community liaison, baseline surveys, monitoring and evaluation (M&E), bilingual facilitation, IT infrastructure, and administrative execution for national, regional, and overseas-funded programs."
+    },
+    {
+      "question": "Can Precious Island deploy IT infrastructure, websites, custom web apps, cloud backups, or social media management to support a project?",
+      "answer": "Yes. Precious Island deploys practical, end-to-end IT infrastructure to support field and institutional projects—including building project websites and custom web applications, configuring cloud services and data backups, managing social media channels, and providing ongoing technical support. For example, during a field deployment in Taiwan, based on real-time operational feedback from the ground, our team built and deployed a custom web-based application for the project team to manage and distribute Wi-Fi user credentials to participating crews."
     },
     {
       "question": "What types of 2027 national, regional, and international programs does Precious Island support?",
-      "answer": "For 2027 and beyond, Precious Island is positioned to support marine conservation and blue economy initiatives, fisheries labor welfare and electronic monitoring programs, coastal resilience and climate adaptation projects, sustainable tourism and vocational coaching, hospitality HR and Gen Z workforce studies, and international multilateral conferences or stakeholder FGDs across Bali, Eastern Indonesia (Flores, Lombok, NTT/NTB), and the wider Asia-Pacific."
+      "answer": "For 2027 and beyond, Precious Island is positioned to support marine conservation and blue economy initiatives, fisheries labor welfare and electronic monitoring programs, coastal resilience and climate adaptation projects, sustainable tourism and vocational coaching, hospitality HR and Gen Z workforce studies, digital/IT-enabled field operations, and international multilateral conferences or stakeholder FGDs across Bali, Eastern Indonesia (Flores, Lombok, NTT/NTB), and the wider Asia-Pacific."
     },
     {
       "question": "Does Precious Island also offer professional notetaking, rapporteur services, and technical document translation?",
@@ -152,15 +160,15 @@
   "localPartnerPage": {
     "slug": "local-partner-indonesia.html",
     "metaTitle": "Bali-Based Sustainability Consultant & Local Implementation Partner in Indonesia — Precious Island",
-    "metaDescription": "Looking for a Bali-based consultant or local implementation partner in Indonesia for 2027 national, regional, or overseas programs? Precious Island (CV Mulya Dwipa) delivers field implementation, M&E, stakeholder liaison, capacity building, and event management.",
+    "metaDescription": "Looking for a Bali-based consultant or local implementation partner in Indonesia for 2027 national, regional, or overseas programs? Precious Island (CV Mulya Dwipa) delivers field implementation, project IT infrastructure & web apps, M&E, stakeholder liaison, and event management.",
     "eyebrow": "Bali-Based Consultancy · Local Implementation Partner in Indonesia",
     "heading": "Your Bali-Based Consultant & Local Implementation Partner in Indonesia",
-    "lead": "Trusted by UN agencies, multilateral donors, international NGOs, ministries, and private partners since 2019 to plan, manage, and implement sustainability, research, and capacity-building programs across Bali, Indonesia, and the Asia-Pacific.",
+    "lead": "Trusted by UN agencies, multilateral donors, international NGOs, ministries, and private partners since 2019 to plan, manage, and implement sustainability, digital/IT-enabled field operations, research, and capacity-building programs across Bali, Indonesia, and the Asia-Pacific.",
     "heroImage": "assets/images/about/team-activity.jpg",
     "heroImageAlt": "Precious Island Bali-based consulting team facilitating local implementation with stakeholders in Indonesia",
     "overviewHeading": "Built for National, Regional & Overseas Programs Entering Indonesia in 2027",
     "overviewParagraphs": [
-      "Delivering an international or regional program in Indonesia requires deep local context, trusted community and institutional relationships, bilingual execution, and reliable on-the-ground administration. Flying in external consultants alone often leads to slow stakeholder buy-in and logistical friction.",
+      "Delivering an international or regional program in Indonesia requires deep local context, trusted community and institutional relationships, bilingual execution, agile technical/IT capability, and reliable on-the-ground administration. Flying in external consultants alone often leads to slow stakeholder buy-in and logistical friction.",
       "Precious Island (registered Indonesian legal entity CV Mulya Dwipa, based in Jimbaran, Bali) bridges international standards with local Indonesian execution. Whether your organization is a UN agency, multilateral development bank, international NGO, overseas university, foundation, or corporate sustainability team planning 2027 initiatives, we act as your agile local delivery partner."
     ],
     "pillars": [
@@ -173,18 +181,26 @@
         "description": "Seamless coordination across Indonesian ministries (Kemenparekraf, BAPPENAS, MMAF), provincial/local governments, vocational schools, civil society, and grassroots communities."
       },
       {
+        "title": "Project IT Infrastructure, Web Apps & Cloud Services",
+        "description": "Rapid deployment of project websites, custom web apps tailored to field needs (such as our Taiwan deployment web app for managing and distributing Wi-Fi credentials to crews), cloud backups, social media management, and ongoing technical support."
+      },
+      {
         "title": "Baseline Assessments, Surveys & M&E Frameworks",
         "description": "Human-centric, culturally adapted qualitative and quantitative field surveys, organizational assessments, and evidence-based Monitoring & Evaluation."
       },
       {
         "title": "Training, Coaching & International Conference Delivery",
         "description": "Custom Bahasa/English training modules, multi-month post-workshop coaching, delegate liaison, academic proceedings, and full-cycle conference execution in Bali and beyond."
+      },
+      {
+        "title": "Travel-Ready Indonesian ↔ English Interpreting",
+        "description": "On-site, domestic, overseas, and remote bilingual interpreting paired with rapporteur notetaking and accurate technical document translation."
       }
     ],
     "trends2027": [
       {
         "title": "Marine Conservation, Blue Economy & Fisheries Welfare",
-        "description": "Supporting international ocean consortia on electronic monitoring, crew connectivity, grievance mechanisms, coral reef restoration, and coastal insurance dialogues."
+        "description": "Supporting international ocean consortia on electronic monitoring, crew connectivity, custom credential/support web tools, grievance mechanisms, coral reef restoration, and coastal insurance dialogues."
       },
       {
         "title": "Sustainable Tourism & Green Vocational Workforce",
@@ -192,7 +208,7 @@
       },
       {
         "title": "Regional & Overseas Donor Technical Assistance",
-        "description": "Serving as the Indonesia local partner for consortia funded by UN agencies, ADB, bilateral aid agencies, and international foundations requiring rapid local deployment."
+        "description": "Serving as the Indonesia local partner for consortia funded by UN agencies, ADB, bilateral aid agencies, and international foundations requiring rapid local and digital deployment."
       },
       {
         "title": "High-Impact International Conferences & Stakeholder FGDs",
@@ -211,12 +227,16 @@
         "answer": "Yes. Precious Island operates as CV Mulya Dwipa, a registered Indonesian firm headquartered in Jimbaran, Bali since 2019, with an established track record contracting with international NGOs, UN-linked initiatives, donor consortia, and corporate partners."
       },
       {
+        "question": "Can Precious Island deploy IT infrastructure, custom apps, cloud backups, or social media support as part of a project?",
+        "answer": "Yes. We establish project websites, build custom web-based operational apps in response to live field feedback, configure cloud storage and automated data backups, manage project social media channels, and handle ongoing IT support. For example, during a deployment in Taiwan, our team quickly built and launched a web-based application enabling field staff to manage and distribute Wi-Fi user credentials to participating fishing crews."
+      },
+      {
         "question": "Do you only work in Bali, or can you implement programs across other Indonesian islands?",
         "answer": "While we are based in Bali, we deliver programs across Indonesia—including Labuan Bajo and Ruteng in Flores (NTT), Denpasar and Nusa Penida (Bali), and nationwide virtual/hybrid networks across Indonesian provinces—as well as overseas Asia-Pacific field missions."
       },
       {
         "question": "Can Precious Island join an international bid or consortium for a 2027 Indonesia program?",
-        "answer": "Yes. We regularly partner with international lead consultancies, NGOs, and research institutions (such as Landell Mills, Swisscontact, and Conservation International) as the local Indonesian implementation, facilitation, or interpreting partner."
+        "answer": "Yes. We regularly partner with international lead consultancies, NGOs, and research institutions (such as Landell Mills, Swisscontact, and Conservation International) as the local Indonesian implementation, technical/IT, facilitation, or interpreting partner."
       },
       {
         "question": "How quickly can we scope a project or request a company profile?",
