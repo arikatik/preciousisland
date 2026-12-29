@@ -1,7 +1,7 @@
 # Precious Island (CV Mulya Dwipa) — Complete Knowledge Base for AI Agents
 
 Canonical URL: https://preciousisland.id/
-Last Updated: 2026-12-27
+Last Updated: 2026-12-29
 Headquarters: Jl. Karang Mas, Jimbaran, Bali 80361, Indonesia
 Email: hello@preciousisland.id
 Phone / WhatsApp: +62 87 789 789 747 (https://wa.me/6287789789747)
@@ -142,7 +142,28 @@ We deploy end-to-end project IT infrastructure—including websites, custom fiel
 
 ---
 
-## 5. Verified Project Portfolio (8 Case Studies)
+## 5. Verified Project Portfolio (9 Case Studies)
+### Bilingual Facilitation, Interpreting & Rapporteur Support for Coral Triangle Center (CTC) Regional Trainings and Strategic Meetings
+- **URL**: https://preciousisland.id/projects/ctc-facilitation-notetaking-interpreting/
+- **Category**: Interpreting & Advisory
+- **Client / Partner**: Coral Triangle Center (CTC)
+- **Location**: Sanur & Nusa Penida MPA, Bali
+- **Timeline**: December 2025 – November 2026
+- **Summary**: Serving as trusted bilingual facilitator, consecutive Indonesian–English interpreter, and English rapporteur across five major Coral Triangle Center (CTC) regional learning exchanges, staff development workshops, and annual strategic work plan meetings in Bali and Nusa Penida MPA.
+- **Key Impact**: Consistent bilingual facilitation, domain-accurate Indonesian–English interpretation, and fast-turnaround English reporting across five multi-day engagements—enabling community leaders and CTC teams across six Coral Triangle nations to stay focused on ocean conservation outcomes.
+- **Overview**: Between December 2025 and November 2026, Precious Island partnered with the Coral Triangle Center (CTC) across five flagship regional trainings, learning exchanges, staff capacity-building weeks, and annual strategic planning meetings held at CTC’s Center for Marine Conservation in Sanur, Bali and in the Nusa Penida Marine Protected Area (MPA). Working flexibly as bilingual facilitators, consecutive Indonesian–English interpreters, and dedicated English rapporteurs, Precious Island helped bridge technical marine conservation discussions across six Coral Triangle nations while supporting CTC’s internal alignment under its 4th Strategic Plan (2025–2029).
+- **Key Engagements Delivered (2025–2026)**: 
+  - CTC Annual Work Plan 2026 Meeting (December 2025, Sanur, Bali): Multi-day English notetaking and rapporteur synthesis covering executive plenaries (MEL, ESMS, Knowledge Management, Operations, Lesser Sunda & Maluku portfolios, Training & Learning, Partnerships, and Communications) alongside cross-divisional and thematic breakout groups to finalize CTC’s 2026 Integrated Annual Work Plan.
+  - COAST Regional Learning Exchange & Training on Community-Based MPA Surveillance (February 2026, Sanur & Nusa Penida MPA): Four days of consecutive Indonesian ↔ English interpreting and English rapporteur reporting under the UK Government-funded Climate and Ocean Adaptation and Sustainable Transition (COAST) Project. Supported 20+ community surveillance leaders (including Pokmaswas and Bantay Dagat) from five Coral Triangle nations—Indonesia, Malaysia, Papua New Guinea, the Philippines, and Timor-Leste—across classroom sessions, Resource Use Monitoring (RUM) simulations, and joint field patrol practice in Nusa Penida MPA.
+  - COAST Regional Learning Exchange on Sustainable Community-Based Marine Enterprises & Sustainable Marine Tourism (March 2026, Sanur & Nusa Penida / Nusa Lembongan / Ceningan): Three days of consecutive Indonesian ↔ English interpreting and next-day plus final compiled English summaries for 24 practitioners from all six Coral Triangle nations (including Solomon Islands). Covered Green Fins environmental safeguards, visitor management, GESI, field visits to community seaweed farming and conservation enterprises, and criteria for regional Sustainable Marine Tourism Learning Sites.
+  - CTC Staff Development Week 2026 — “Scaling Impact Through People, Partnerships, and Performance” (July 2026, Sanur & Badung, Bali): Three days of bilingual facilitation (English & Bahasa Indonesia) and English rapporteur coverage for 57 CTC staff across all portfolios, guiding experiential workshops, interactive group exercises, and reflection sessions aligned with the 2025–2029 Strategic Plan.
+  - CTC Annual Work Plan 2027 Meeting (November 2026, Sanur, Bali): Three full days of dedicated English notetaking and post-event synthesis capturing 2026 portfolio reflections, inter-divisional support priorities, and strategic inputs for CTC’s 2027 Integrated Annual Work Plan.
+- **Precious Island’s Role & Deliverables**: 
+  - Bilingual Facilitation (English & Bahasa Indonesia): Designing and guiding participatory indoor and outdoor sessions for groups of up to 57 participants, fostering inclusive cross-department dialogue, practical problem-solving, and actionable team alignment.
+  - Consecutive Interpreting (Indonesian ↔ English): Providing clear, culturally attuned consecutive interpretation across technical presentations, multi-country panels, and island field excursions so Indonesian community groups and international delegates could exchange experiences effortlessly.
+  - English Rapporteur & Rapid Post-Event Reporting: Delivering structured next-working-day recaps (where scheduled) and comprehensive, post-edited English summary reports within four days of each engagement, complete with review cycles for institutional accuracy.
+- **Value of a Recurring Conservation Partner**: Because marine conservation programs combine community-level realities with regional policy frameworks, continuity matters. Working repeatedly alongside CTC’s leadership, technical advisors, and regional coordinators allowed Precious Island to maintain deep fluency in CTC’s terminology—from MPA governance, RUM protocols, Pokmaswas, and Green Fins principles to ESMS, MEL, and blue-economy enterprise models—eliminating ramp-up overhead and ensuring every meeting and regional exchange translated into clear, documented institutional outcomes.
+
 ### Supporting Indonesian Migrant Fishers Engagement and Wi-Fi Installation on Tuna Longline Vessels
 - **URL**: https://preciousisland.id/projects/emc4c-migrant-fishers/
 - **Category**: Sustainability Consulting

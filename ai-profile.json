@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-29",
   "organization": {
     "name": "Precious Island",
     "legalName": "CV Mulya Dwipa",
@@ -111,6 +111,23 @@
     "sitemap": "https://preciousisland.id/sitemap.xml"
   },
   "caseStudies": [
+    {
+      "slug": "ctc-facilitation-notetaking-interpreting",
+      "url": "https://preciousisland.id/projects/ctc-facilitation-notetaking-interpreting/",
+      "title": "Bilingual Facilitation, Interpreting & Rapporteur Support for Coral Triangle Center (CTC) Regional Trainings and Strategic Meetings",
+      "category": "Interpreting & Advisory",
+      "client": "Coral Triangle Center (CTC)",
+      "location": "Sanur & Nusa Penida MPA, Bali",
+      "dateRange": "December 2025 – November 2026",
+      "year": 2026,
+      "summary": "Serving as trusted bilingual facilitator, consecutive Indonesian–English interpreter, and English rapporteur across five major Coral Triangle Center (CTC) regional learning exchanges, staff development workshops, and annual strategic work plan meetings in Bali and Nusa Penida MPA.",
+      "tags": [
+        "Marine Conservation",
+        "Bilingual Facilitation",
+        "Consecutive Interpreting",
+        "Rapporteur & Notetaking"
+      ]
+    },
     {
       "slug": "emc4c-migrant-fishers",
       "url": "https://preciousisland.id/projects/emc4c-migrant-fishers/",
