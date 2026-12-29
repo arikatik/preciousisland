@@ -142,7 +142,7 @@ We deploy end-to-end project IT infrastructure—including websites, custom fiel
 
 ---
 
-## 5. Verified Project Portfolio (9 Case Studies)
+## 5. Verified Project Portfolio (10 Case Studies)
 ### Bilingual Facilitation, Interpreting & Rapporteur Support for Coral Triangle Center (CTC) Regional Trainings and Strategic Meetings
 - **URL**: https://preciousisland.id/projects/ctc-facilitation-notetaking-interpreting/
 - **Category**: Interpreting & Advisory
@@ -215,6 +215,24 @@ We deploy end-to-end project IT infrastructure—including websites, custom fiel
   - HR managers, staff, or leaders involved in hiring, training, and people development in Bali.
   - Executives of organizations operating in Bali.
 - **Next Phase**: Moving forward, we continue collaborating with business entities in Bali eager to integrate Generation Z talent sustainably and productively. Survey findings and workshop dialogues further refine our cross-generational teamwork frameworks within Indonesia’s and Bali’s cultural context.
+
+### Simultaneous Indonesian–English Interpretation for Pacific Forum International Regional Security & WPS Workshops
+- **URL**: https://preciousisland.id/projects/pacific-forum-simultaneous-interpretation-bali/
+- **Category**: Interpreting & Advisory
+- **Client / Partner**: Pacific Forum International (in partnership with USINDOPACOM WPS)
+- **Location**: Bali
+- **Timeline**: November 2023 – April 2024
+- **Summary**: Providing real-time Indonesian–English simultaneous interpretation for two high-level Pacific Forum International and USINDOPACOM regional workshops in Bali convening Southeast Asian and Coral Triangle security agencies and civil society leaders.
+- **Key Impact**: Enabling candid, real-time bilingual dialogue between regional defense agencies, maritime law enforcement, and grassroots women’s and youth civil society leaders across two high-level Indo-Pacific workshops in Bali.
+- **Overview**: Pacific Forum International—a Honolulu-based foreign policy research institute—partnered with Precious Island to deliver real-time simultaneous Indonesian–English interpretation for two flagship regional workshops in Bali organized in collaboration with the U.S. Indo-Pacific Command (USINDOPACOM) Office of Women, Peace, and Security (WPS). Both multi-day dialogues brought together military, police, maritime law enforcement, government ministries, academic experts, and grassroots civil society organizations from across Southeast Asia and the Coral Triangle to co-design inclusive, gender-responsive regional security recommendations.
+- **Workshops Supported in Bali**: 
+  - Youth, Gender, and Preventing Violent Extremism (P/CVE) in Southeast Asia (29–30 November 2023, Bali): A closed-door workshop connecting security institutions—including Indonesia’s National Counter Terrorism Agency (BNPT), Densus 88, Royal Malaysia Police, SEARCCT, Philippine National Police, and Philippine Army—with Youth, Peace, and Security (YPS) advocates and women’s civil society organizations (SeRVE Indonesia, AMAN / Fatayat NU East Java, GNWP, INITIATE.MY, Nonviolent Peaceforce, Pilumbayan Inc., and academic partners) across plenaries and country-specific breakout sessions.
+  - Cross-Border Cooperation on WPS & Maritime Environmental Crimes in the Coral Triangle — Workshop #2 (23–25 April 2024, Sanur, Bali): Co-hosted with Coral Triangle Center (CTC), this hybrid workshop convened 32 defense, maritime law enforcement, and civil society leaders from Indonesia (Bakamla, PSDKP/MMAF, IOJI, Destructive Fishing Watch, BRIN, CTI-CFF, CTC), Timor-Leste (Ministry of Defense, PNTL, Ministry of Agriculture, Livestock, Fisheries and Forestry, Belun, Fundasaun Mahein), and Papua New Guinea (PNG Defence Force, Advancing PNG Women Leaders Network, Piku Biodiversity Network, SeaWomen of Melanesia) to address IUU fishing, oil and plastic pollution, customary marine governance, and gender-responsive maritime enforcement.
+- **Precious Island’s Role**: 
+  - Simultaneous Interpretation (Indonesian ↔ English): Delivered accurate, real-time simultaneous interpretation across keynote presentations, plenary panels, Q&A exchanges, and multi-country discussions so every delegate could contribute fully in their preferred language without slowing high-level proceedings.
+  - Specialized Policy & Security Fluency: Navigated nuanced technical terminology spanning Women, Peace, and Security (WPS), Youth, Peace, and Security (YPS), Preventing & Countering Violent Extremism (P/CVE), maritime law enforcement, IUU fishing, transnational convergence crimes, and customary ocean tenure systems.
+  - Confidentiality & Diplomatic Precision: Maintained strict discretion, impartiality, and cultural sensitivity suited to closed-door Track 1.5/2 security and civil–military dialogues.
+- **Impact**: High-stakes cross-border dialogues depend on trust and exact mutual understanding. By ensuring seamless communication between English-speaking international specialists and Bahasa Indonesia-speaking law enforcement officers and community leaders, Precious Island helped both Bali workshops produce actionable, gender-inclusive policy findings and strengthen lasting regional partnerships.
 
 ### AIS Forum Research & Development Conference 2023
 - **URL**: https://preciousisland.id/projects/ais-forum-rd-conference-2023/
