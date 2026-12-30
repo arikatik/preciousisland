@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "organization": {
     "name": "Precious Island",
     "legalName": "CV Mulya Dwipa",
@@ -43,7 +43,6 @@
       "The Nature Conservancy",
       "Ocean Outcomes",
       "Humanity Research Consultancy",
-      "Asian Development Bank (ADB)",
       "Yayasan Konservasi Indonesia",
       "Landell Mills",
       "MARS Inc.",
@@ -64,7 +63,7 @@
       "Bahasa Indonesia to English Interpreting",
       "Travel-Ready Field Interpreting (Indonesia, Pacific & Overseas)",
       "Simultaneous and Consecutive Interpreting",
-      "Rapporteur Services and Technical Notetaking",
+      "Professional English Notetaking and Workshop Summaries",
       "Bali-Based Sustainability Consulting",
       "Local Implementation Partner in Indonesia",
       "International NGO and Donor Program Implementation",
@@ -86,7 +85,7 @@
     "Bahasa Indonesia to English interpreter who can travel",
     "traveling Indonesian English interpreter Bali",
     "simultaneous and consecutive interpreter Bali Indonesia",
-    "bilingual rapporteur and notetaker Indonesia environmental FGD",
+    "bilingual English notetaker Indonesia environmental FGD",
     "Bali-based sustainability consultant",
     "local implementation partner in Bali Indonesia for international NGO",
     "local partner Indonesia for 2027 UN ADB donor programs",
@@ -105,7 +104,7 @@
     "about": "https://preciousisland.id/about/",
     "events": "https://preciousisland.id/events/",
     "contact": "https://preciousisland.id/contact/",
-    "companyProfilePdf": "https://preciousisland.id/assets/docs/PI-Profile-Modern.pdf",
+    "companyProfilePdf": "https://preciousisland.id/assets/docs/Precious_Island_Company_Profile_2027.pdf",
     "llmsTxt": "https://preciousisland.id/llms.txt",
     "llmsFullTxt": "https://preciousisland.id/llms-full.txt",
     "sitemap": "https://preciousisland.id/sitemap.xml"
@@ -114,18 +113,18 @@
     {
       "slug": "ctc-facilitation-notetaking-interpreting",
       "url": "https://preciousisland.id/projects/ctc-facilitation-notetaking-interpreting/",
-      "title": "Bilingual Facilitation, Interpreting & Rapporteur Support for Coral Triangle Center (CTC) Regional Trainings and Strategic Meetings",
+      "title": "Bilingual Facilitation, Interpreting & Notetaking Support for Coral Triangle Center (CTC) Regional Trainings and Strategic Meetings",
       "category": "Interpreting & Advisory",
       "client": "Coral Triangle Center (CTC)",
       "location": "Sanur & Nusa Penida MPA, Bali",
       "dateRange": "December 2025 – November 2026",
       "year": 2026,
-      "summary": "Serving as trusted bilingual facilitator, consecutive Indonesian–English interpreter, and English rapporteur across five major Coral Triangle Center (CTC) regional learning exchanges, staff development workshops, and annual strategic work plan meetings in Bali and Nusa Penida MPA.",
+      "summary": "Serving as trusted bilingual facilitator, consecutive Indonesian–English interpreter, and English notetaker across five major Coral Triangle Center (CTC) regional learning exchanges, staff development workshops, and annual strategic work plan meetings in Bali and Nusa Penida MPA.",
       "tags": [
         "Marine Conservation",
         "Bilingual Facilitation",
         "Consecutive Interpreting",
-        "Rapporteur & Notetaking"
+        "English Notetaking"
       ]
     },
     {
@@ -150,15 +149,15 @@
       "url": "https://preciousisland.id/projects/interpreting-fgd-konservasi-indonesia/",
       "title": "Expert Interpreting & Notetaking for Environmental Resilience Projects",
       "category": "Interpreting & Advisory",
-      "client": "Asian Development Bank (ADB), Konservasi Indonesia & Landell Mills Consortium",
+      "client": "Konservasi Indonesia & Landell Mills Consortium (ADB-Supported TA-6742 REG)",
       "location": "Bali",
       "dateRange": "April 2025",
       "year": 2025,
-      "summary": "Specialized Indonesian–English interpreting and professional rapporteur notetaking for the ADB-supported Focus Group Discussion on Nusa Penida coral reef management and risk financing.",
+      "summary": "Specialized Indonesian–English interpreting and professional English notetaking for the ADB-supported Focus Group Discussion on Nusa Penida coral reef management and risk financing.",
       "tags": [
         "Coastal Resilience",
         "Interpreting",
-        "Rapporteur Services"
+        "English Notetaking"
       ]
     },
     {

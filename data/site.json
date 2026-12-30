@@ -42,10 +42,10 @@
     ]
   },
   "companyProfile": {
-    "heading": "Download Our Latest Company Profile",
-    "subtitle": "Discover our commitment to sustainability and business innovation. Download our latest company profile now and join us in making a difference.",
-    "buttonLabel": "Download PDF",
-    "pdfUrl": "assets/docs/PI-Profile-Modern.pdf",
+    "heading": "Download Our 2027 Company Profile",
+    "subtitle": "Explore our sustainability consulting, local implementation, travel-ready interpreting, event management, and field IT capabilities in our 2027 Company Profile.",
+    "buttonLabel": "Download 2027 PDF",
+    "pdfUrl": "assets/docs/Precious_Island_Company_Profile_2027.pdf",
     "coverImage": "assets/images/brand/profile-cover.png"
   },
   "navigation": [
@@ -106,7 +106,7 @@
       { "name": "Pacific Forum", "logo": "assets/images/partners/pacific-forum.png" },
       { "name": "Yayasan Konservasi Indonesia", "logo": "assets/images/partners/yayasan-konservasi-indonesia.png" },
       { "name": "Landell Mills", "logo": "assets/images/partners/landell-mills.png" },
-      { "name": "Asian Development Bank (ADB)", "logo": "assets/images/partners/adb.png" },
+      { "name": "Ocean Outcomes", "logo": "assets/images/partners/ocean-outcomes.png" },
       { "name": "MARS Inc.", "logo": "assets/images/partners/mars-inc.png" },
       { "name": "The University of Queensland", "logo": "assets/images/partners/queensland-university.png" },
       { "name": "Coral Triangle Center (CTC)", "logo": "assets/images/partners/coral-triangle-center.png" }

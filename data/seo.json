@@ -39,7 +39,6 @@
       "The Nature Conservancy",
       "Ocean Outcomes",
       "Humanity Research Consultancy",
-      "Asian Development Bank (ADB)",
       "Yayasan Konservasi Indonesia",
       "Landell Mills",
       "MARS Inc.",
@@ -60,7 +59,7 @@
       "Bahasa Indonesia to English Interpreting",
       "Travel-Ready Field Interpreting (Indonesia, Pacific & Overseas)",
       "Simultaneous and Consecutive Interpreting",
-      "Rapporteur Services and Technical Notetaking",
+      "Professional English Notetaking and Workshop Summaries",
       "Bali-Based Sustainability Consulting",
       "Local Implementation Partner in Indonesia",
       "International NGO and Donor Program Implementation",
@@ -81,7 +80,7 @@
   "homeFaqs": [
     {
       "question": "Can Precious Island provide a Bahasa Indonesia to English interpreter who can travel domestically or internationally?",
-      "answer": "Yes. Precious Island provides specialized Indonesian ↔ English consecutive and simultaneous interpreters who travel across Bali, nationwide in Indonesia, and internationally for field engagements, ports, workshops, and conferences. For example, our team supports Conservation International, The Nature Conservancy, Ocean Outcomes, and Humanity Research Consultancy across the Marshall Islands, Taiwan, American Samoa, and Fiji, as well as ADB-backed environmental stakeholder FGDs in Bali."
+      "answer": "Yes. Precious Island provides specialized Indonesian ↔ English consecutive and simultaneous interpreters who travel across Bali, nationwide in Indonesia, and internationally for field engagements, ports, workshops, and conferences. For example, our team supports Conservation International, The Nature Conservancy, Ocean Outcomes, and Humanity Research Consultancy across the Marshall Islands, Taiwan, American Samoa, and Fiji, as well as environmental stakeholder FGDs in Bali."
     },
     {
       "question": "How can international NGOs, UN agencies, or overseas organizations work with Precious Island as a local implementation partner in Bali or Indonesia?",
@@ -96,17 +95,17 @@
       "answer": "For 2027 and beyond, Precious Island is positioned to support marine conservation and blue economy initiatives, fisheries labor welfare and electronic monitoring programs, coastal resilience and climate adaptation projects, sustainable tourism and vocational coaching, hospitality HR and Gen Z workforce studies, digital/IT-enabled field operations, and international multilateral conferences or stakeholder FGDs across Bali, Eastern Indonesia (Flores, Lombok, NTT/NTB), and the wider Asia-Pacific."
     },
     {
-      "question": "Does Precious Island also offer professional notetaking, rapporteur services, and technical document translation?",
-      "answer": "Yes. Alongside live Indonesian ↔ English interpreting, we deliver bilingual rapporteur services, workshop summary reports, transcription, and accurate English–Bahasa Indonesia translation for technical documents, crew agreements, training modules, and policy briefs."
+      "question": "Does Precious Island also offer professional notetaking, workshop summaries, and technical document translation?",
+      "answer": "Yes. Alongside live Indonesian ↔ English interpreting, we deliver professional English and bilingual notetaking, workshop summary reports, transcription, and accurate English–Bahasa Indonesia translation for technical documents, crew agreements, training modules, and policy briefs."
     }
   ],
   "interpreterPage": {
     "slug": "interpreter-bali-indonesia",
     "metaTitle": "Bahasa Indonesia to English Interpreter (Bali, Indonesia & Travel-Ready) — Precious Island",
-    "metaDescription": "Hire a travel-ready Bahasa Indonesia ↔ English interpreter based in Bali, Indonesia. Experienced in international field missions (Pacific, Asia, nationwide Indonesia), UN/ADB stakeholder FGDs, marine conservation, rapporteur notetaking, and technical translation.",
+    "metaDescription": "Hire a travel-ready Bahasa Indonesia ↔ English interpreter based in Bali, Indonesia. Experienced in international field missions (Pacific, Asia, nationwide Indonesia), UN and multilateral stakeholder FGDs, marine conservation, professional English notetaking, and technical translation.",
     "eyebrow": "Travel-Ready Bilingual Interpreting · Bali, Indonesia & Overseas",
     "heading": "Bahasa Indonesia ↔ English Interpreter Who Can Travel",
-    "lead": "Specialized Indonesian–English interpreting, bilingual facilitation, rapporteur notetaking, and document translation—based in Bali and ready to travel across Indonesia, ASEAN, the Pacific, and overseas field sites.",
+    "lead": "Specialized Indonesian–English interpreting, bilingual facilitation, professional English notetaking, and document translation—based in Bali and ready to travel across Indonesia, ASEAN, the Pacific, and overseas field sites.",
     "heroImage": "assets/images/portfolio/emc4c-migrant-fishers.jpg",
     "heroImageAlt": "Precious Island Indonesian to English interpreter facilitating field engagement with crews and international partners",
     "overviewHeading": "Clear Cross-Cultural Communication — On-Site, Offshore & Worldwide",
@@ -124,8 +123,8 @@
         "description": "Real-time Indonesian ↔ English interpreting for high-level UN/ministry conferences, technical advisory panels, stakeholder FGDs, Q&A sessions, and confidential one-on-one interviews."
       },
       {
-        "title": "Rapporteur, Notetaking & Workshop Summaries",
-        "description": "Structured bilingual minute-taking, action-item tracking, and publication-ready Workshop Summary reports for donor-funded projects (such as ADB technical assistance)."
+        "title": "English Notetaking & Workshop Summaries",
+        "description": "Structured English and bilingual minute-taking, action-item tracking, and publication-ready Workshop Summary reports for donor-funded projects and regional trainings."
       },
       {
         "title": "Technical Translation & Remote Crew Support",
@@ -136,7 +135,7 @@
       "Marine Conservation, Fisheries & Blue Economy",
       "Migrant Worker Welfare & Grievance Mechanisms",
       "Climate Resilience, Coastal Ecosystems & Risk Financing",
-      "Multilateral Development Banks (ADB, UN / UNDP) & Donor FGDs",
+      "Multilateral Development Banks (UN / UNDP) & Donor FGDs",
       "Sustainable Tourism, Hospitality & Vocational Education",
       "Corporate ESG, Supply Chain Audits & Cross-Cultural HR"
     ],
@@ -156,7 +155,7 @@
       },
       {
         "question": "Can you combine interpreting with professional notetaking and a written workshop summary?",
-        "answer": "Yes. Many institutional clients book our combined Bilingual Interpreting + Rapporteur package so every presentation, breakout discussion, stakeholder input, and action item is accurately documented in English and/or Bahasa Indonesia."
+        "answer": "Yes. Many institutional clients book our combined Bilingual Interpreting + Notetaking package so every presentation, breakout discussion, stakeholder input, and action item is accurately documented in English and/or Bahasa Indonesia."
       },
       {
         "question": "Do you support hybrid or remote Indonesian–English interpreting as well?",
@@ -201,7 +200,7 @@
       },
       {
         "title": "Travel-Ready Indonesian ↔ English Interpreting",
-        "description": "On-site, domestic, overseas, and remote bilingual interpreting paired with rapporteur notetaking and accurate technical document translation."
+        "description": "On-site, domestic, overseas, and remote bilingual interpreting paired with professional English notetaking and accurate technical document translation."
       }
     ],
     "trends2027": [
@@ -215,11 +214,11 @@
       },
       {
         "title": "Regional & Overseas Donor Technical Assistance",
-        "description": "Serving as the Indonesia local partner for consortia funded by UN agencies, ADB, bilateral aid agencies, and international foundations requiring rapid local and digital deployment."
+        "description": "Serving as the Indonesia local partner for consortia funded by UN agencies, multilateral donors, bilateral aid agencies, and international foundations requiring rapid local and digital deployment."
       },
       {
         "title": "High-Impact International Conferences & Stakeholder FGDs",
-        "description": "Delivering multi-country research conferences, policy dialogues, and hybrid workshops in Bali with delegate liaison, interpreting, and rapporteur documentation."
+        "description": "Delivering multi-country research conferences, policy dialogues, and hybrid workshops in Bali with delegate liaison, interpreting, and professional English notetaking documentation."
       }
     ],
     "proofSlugs": [
